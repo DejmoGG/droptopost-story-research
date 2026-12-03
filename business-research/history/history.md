@@ -118,6 +118,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-11-27-A1-2 | 2026-11-27 | A1 | Builder of Bangkok tower that fell in quake: Chinese director jailed 3 years for Thai nominee ownership | China Railway No. 10 (Thailand), Chuanling Zhang, State Audit Office building | 2025-03-28 → 2026-11-18 | new |
 | 2026-11-27-A2-1 | 2026-11-27 | A2 | Founder bought closed Kraft yogurt plant with SBA loan; Chobani now $20bn, $3.8bn revenue | Hamdi Ulukaya, Chobani | 2005-08 → 2026-08 | new |
 | 2026-11-27-A3-1 | 2026-11-27 | A3 | 'Business supermarket' owns ~25 food factories, franchises 1,100+ stores, record profit | Kobe Bussan, Gyomu Super | FY2025 → 2026 guidance | new |
+| 2026-12-03-A1-1 | 2026-12-03 | A1 | 'AI supercomputer' crypto-mining Ponzi: owner gets 12 years, $24M from 400+ investors | Brent Kovar, Profit Connect, Jennifer Dorsey | 2018–2021 → 2026-11-30 | new |
+| 2026-12-03-A1-2 | 2026-12-03 | A1 | Life-settlements firm can't file Q3, discloses SEC and SDNY inquiries; stock −27% in a week | Abacus Global Management, Abacus Life, Morpheus Research, Coventry First | 2025-06 → 2026-11-30 | new |
+| 2026-12-03-A3-1 | 2026-12-03 | A3 | Chinese family firm builds diaper factories in Africa, No. 1 on the continent, 23% net margin | Softcare, Sunda International, Shen Yanchang, Yang Yanjuan | 2004 → 2026-08-19 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -168,3 +171,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-11-27 | Upwind $400M after 'rejecting Datadog' | offer disputed; routine round |
 | 2026-11-27 | Anthropic Nasdaq IPO | routine market news |
 | 2026-11-27 | Banco Master first charge | still not confirmed |
+| 2026-12-03 | Forbes 30 Under 30 Hall of Shame | roundup of already-shown cases |
+| 2026-12-03 | mIQroTech / Meade Lewis plea | small; sentencing Jan 2027 |
+| 2026-12-03 | Main Street Health (Inc. 5000 No. 1) | revenue not disclosed; revisit |
+| 2026-12-03 | Yuen Kee dumpling HK IPO | lists 7 Dec; wait for numbers |
+| 2026-12-03 | Korean 7.8bn won fugitive (SBS) | page blocked, no second source |
+| 2026-12-03 | Banco Master first charge | still not confirmed |
