@@ -144,3 +144,8 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W48 (27 Nov) | Mothership / Korea Herald / Korea Times / J-CAST / Yahoo JP via domain search (B) | 8 | 0 | 0 | pending |
 | 2026-W48 (27 Nov) | English / Japanese / Korean / German pattern searches | 5 | 0 | 0 | pending |
 | 2026-W48 (27 Nov) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | pending |
+| 2026-W49 (3 Dec) | Dexerto / Inc / Fox / NBC / CP24 via search (B) | 6 | 0 | 0 | pending |
+| 2026-W49 (3 Dec) | Mothership / Korea Herald / Korea Times / SCMP / Sixth Tone / Global Times via domain search (B) | 1 | 0 | 0 | pending |
+| 2026-W49 (3 Dec) | China.com / 163 / HK01 / Sing Tao / Maeil / Nate (ZH/KO pattern + outlet) (B) | 8 | 0 | 0 | pending |
+| 2026-W49 (3 Dec) | Japanese pattern searches (HASHOUT, Chunichi, J-CAST) | 3 | 1 | 0 | pending |
+| 2026-W49 (3 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | pending |

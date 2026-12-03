@@ -1,0 +1,23 @@
+{
+ "round": "3 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-03-B-1",
+   "sort": 2026120398,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "This month (X post ~15 Nov 2026)",
+   "evidence": "Low",
+   "headline": "An old couple's little Chinese restaurant was named No. 1 in the region by a famous blogger. Nobody asked them. The queues closed it.",
+   "what": "According to an X user (@rktswkt1031), a neighbourhood machi-chuka run by an elderly couple was placed, without permission, at No. 1 on a well-known blogger's 'machi-chuka you must visit in Kanto' ranking. From the next day there was a long queue before opening, and the regulars who relied on the shop's delivery could no longer be served.",
+   "twist": "The honour broke what it praised: the couple couldn't serve the people the shop existed for. They talked it over and decided to close (per the post, as summarised by HASHOUT).",
+   "why": "Being crowned the best and losing everything because of it.",
+   "result": "Closure (claim from one X post; shop name, blogger and closure date unknown).",
+   "dates": "Ranking and queues: unknown · X post ~15 Nov 2026",
+   "proof": [
+    {"label": "HASHOUT (summary of the X post)", "url": "https://hashout.jp/?p=14443"}
+   ],
+   "note": "Entertainment 7 · Narrative 8 · Business 7 · Evidence 3 · Freshness 8. Single source; needs the shop name, the blogger's post and a second source before it can be a pick. Original footage not found."
+  }
+ ]
+}
