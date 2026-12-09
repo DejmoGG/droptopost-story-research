@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-03](business-research/reports/2026-12-03.md) (3 stories: Profit Connect 'AI supercomputer' Ponzi owner gets 12 years, Abacus life-settlements firm can't file accounts as SEC/SDNY ask questions, Softcare's Africa diaper empire)
-- **Report B — DropToPost audience:** [2026-12-03](droptopost-research/reports/2026-12-03.md) (no pick today; 1 candidate)
+- **Report A — Business & investment:** [2026-12-09](business-research/reports/2026-12-09.md) (1 story: Uncle Nearest whiskey founders Fawn and Keith Weaver indicted over alleged $250M fraud and fake barrel sales)
+- **Report B — DropToPost audience:** [2026-12-09](droptopost-research/reports/2026-12-09.md) (no pick today; 1 candidate: Korean restaurant asks Ttoganjip to cut it, then advertises the cut)
 
 ## All reports
 - [Report A archive](business-research/reports/)
