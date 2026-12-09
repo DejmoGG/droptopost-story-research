@@ -149,3 +149,8 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W49 (3 Dec) | China.com / 163 / HK01 / Sing Tao / Maeil / Nate (ZH/KO pattern + outlet) (B) | 8 | 0 | 0 | pending |
 | 2026-W49 (3 Dec) | Japanese pattern searches (HASHOUT, Chunichi, J-CAST) | 3 | 1 | 0 | pending |
 | 2026-W49 (3 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | pending |
+| 2026-W50 (9 Dec) | Dexerto / US local TV / Mothership / SCMP / Asiae via domain search (B) | 5 (all known or old) | 0 | 0 | pending |
+| 2026-W50 (9 Dec) | Korean pattern + outlets (Sports Kyunghyang, iMBC, Ilgan, MT, supple, Insight) (B) | 2 | 1 | 0 | pending |
+| 2026-W50 (9 Dec) | Chinese-language pattern searches (163, ctdsb, LTN/UDN) (B) | 3 | 0 | 0 | pending |
+| 2026-W50 (9 Dec) | Japanese pattern + outlets (J-CAST, HASHOUT, coki) (B) | 2 | 0 | 0 | pending |
+| 2026-W50 (9 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | pending |

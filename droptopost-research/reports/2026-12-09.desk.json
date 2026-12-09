@@ -1,0 +1,27 @@
+{
+ "round": "9 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-09-B-1",
+   "sort": 2026120998,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "Recent (episode 4 Dec 2026, posters ~5-6 Dec)",
+   "evidence": "Medium",
+   "headline": "A restaurant begged a famous YouTuber to cut it from his show so locals could still get a table. The next day it hung a banner bragging about it.",
+   "what": "Comedian Pungja's food show Ttoganjip (Studio Suje, 1.26M subscribers) filmed at a restaurant on Yeongjong Island, Incheon. According to Pungja, the owner asked the day after filming for the segment to be cut entirely, worried crowds would stop the shop looking after local residents. Episode 114 aired on 4 Dec without it.",
+   "twist": "Within a day, posters appeared in the restaurant and the building's lift: 'The restaurant a 1.26M YouTuber visited, but they say it won't air?' and 'the place that even cut a 1.26M YouTuber's video, only for Yeongjong residents', with photos from the shoot. Netizens called it contradictory; the restaurant says not airing was agreed with the production team. Outcome unknown.",
+   "why": "Turning down fame, then using the refusal as the advert.",
+   "result": "Unknown (no sales or follow-up reported).",
+   "dates": "Filming ~Nov 2026 · episode 4 Dec 2026 · posters reported 5-7 Dec 2026",
+   "proof": [
+    {"label": "iMBC Entertainment", "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527274"},
+    {"label": "Sports Kyunghyang (EN)", "url": "https://sports.khan.co.kr/en/article/202612061134007"},
+    {"label": "Ilgan Sports", "url": "https://isplus.com/article/view/isp202612070161"},
+    {"label": "Money Today (EN)", "url": "https://www.mt.co.kr/en/entertainment/2026/12/07/2026120710344930968"},
+    {"label": "supple", "url": "https://supple.kr/news/cmxcn7mdbvrb6dgw04ur42wxo"}
+   ],
+   "note": "Entertainment 7 · Narrative 7 · Business 8 · Evidence 6 · Freshness 10. No payoff yet (beat 5 missing); restaurant name and full statement not found. Footage: Ttoganjip EP.114 on Studio Suje (direct link not found); poster photos via community posts reproduced by supple/iMBC."
+  }
+ ]
+}
