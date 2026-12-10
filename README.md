@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-09](business-research/reports/2026-12-09.md) (1 story: Uncle Nearest whiskey founders Fawn and Keith Weaver indicted over alleged $250M fraud and fake barrel sales)
-- **Report B — DropToPost audience:** [2026-12-09](droptopost-research/reports/2026-12-09.md) (no pick today; 1 candidate: Korean restaurant asks Ttoganjip to cut it, then advertises the cut)
+- **Report A — Business & investment:** [2026-12-10](business-research/reports/2026-12-10.md) (4 stories: SEC sues FIDE president Turlov's Freedom Holding over ~$4B of allegedly phantom US shares · short seller says SoftBank fees flatter Arm's revenue · BUILT protein bars, garage to $2.8B Hershey deal · Higgsfield AI video's claimed $1.5B run-rate)
+- **Report B — DropToPost audience:** [2026-12-10](droptopost-research/reports/2026-12-10.md) (pick 8.5: Nanjing billionaire's free noodle shop empties its street; shop and whole row padlocked)
 
 ## All reports
 - [Report A archive](business-research/reports/)
