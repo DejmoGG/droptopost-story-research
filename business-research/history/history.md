@@ -122,6 +122,10 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-03-A1-2 | 2026-12-03 | A1 | Life-settlements firm can't file Q3, discloses SEC and SDNY inquiries; stock −27% in a week | Abacus Global Management, Abacus Life, Morpheus Research, Coventry First | 2025-06 → 2026-11-30 | new |
 | 2026-12-03-A3-1 | 2026-12-03 | A3 | Chinese family firm builds diaper factories in Africa, No. 1 on the continent, 23% net margin | Softcare, Sunda International, Shen Yanchang, Yang Yanjuan | 2004 → 2026-08-19 | new |
 | 2026-12-09-A1-1 | 2026-12-09 | A1 | Uncle Nearest founders indicted: alleged $250M fraud, fake barrel sales to own entity, revenue ~3x real sales | Fawn Weaver, Keith Weaver, Uncle Nearest, Quill and Cask, MarcyPen, Farm Credit Mid-America | 2018 → 2026-12-07 | new |
+| 2026-12-10-A1-1 | 2026-12-10 | A1 | SEC sues FIDE president's Nasdaq broker: customer statements showed ~$4B of US shares allegedly never bought | Timur Turlov, Freedom Holding, Freedom Broker, FIDE | 2019 → 2026-12-04 | new |
+| 2026-12-10-A1-2 | 2026-12-10 | A1 | Short seller alleges SoftBank's ~$800M/yr consulting fee inflates Arm revenue; stock −10% then closes up | Arm Holdings, SoftBank, Hunterbrook, Graphcore, Ampere, Rene Haas | 2025 → 2026-12-04 | new |
+| 2026-12-10-A2-1 | 2026-12-10 | A2 | Protein bar from a Utah garage (2018) → Hershey pays $2.8B + $400M earn-out | Nick Greer, BUILT Brands, Built Puff, Hershey | 2018 → 2026-12-03 | new |
+| 2026-12-10-A3-1 | 2026-12-10 | A3 | AI video app with no own models claims $1.5B run-rate; valuation talks near $15B | Higgsfield, Alex Mashrabov, Higgsfield Earn | 2024 → 2026-12-07 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -183,3 +187,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-09 | $9M PCH sweepstakes ring (9 charged) | familiar scam type |
 | 2026-12-09 | Saint Francis Ministries sentencing | one snippet, unconfirmed |
 | 2026-12-09 | Banco Master first charge | still not confirmed |
+| 2026-12-10 | ShiShi Trade Group forex Ponzi (SDNY) | small, familiar type |
+| 2026-12-10 | PlayerUnknown Productions bankruptcy | gaming news, no twist |
+| 2026-12-10 | Korean real-estate YouTuber auction Ponzi | amounts conflict |
+| 2026-12-10 | Banco Master first charge | still not confirmed |
