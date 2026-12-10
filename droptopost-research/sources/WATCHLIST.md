@@ -154,3 +154,9 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W50 (9 Dec) | Chinese-language pattern searches (163, ctdsb, LTN/UDN) (B) | 3 | 0 | 0 | pending |
 | 2026-W50 (9 Dec) | Japanese pattern + outlets (J-CAST, HASHOUT, coki) (B) | 2 | 0 | 0 | pending |
 | 2026-W50 (9 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | pending |
+| 2026-W50 (10 Dec) | The Paper / ifeng / 163 / BJNews / Ming Pao (ZH outlet + pattern) (B) | 3 | 1 | 1 | pending |
+| 2026-W50 (10 Dec) | Dexerto / Mothership / Daily Dot / Today / NBC via domain search (B) | 6 | 0 | 0 | pending |
+| 2026-W50 (10 Dec) | J-CAST / Yahoo JP / HASHOUT (JA pattern + outlets) (B) | 4 | 0 | 0 | pending |
+| 2026-W50 (10 Dec) | Korean pattern + outlets (WowTV, Nate, Asiae) (B) | 3 | 0 | 0 | pending |
+| 2026-W50 (10 Dec) | LTN / UDN / ETtoday / HK01 (ZH traditional) (B) | 3 | 0 | 0 | pending |
+| 2026-W50 (10 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | pending |

@@ -1,0 +1,29 @@
+{
+ "round": "10 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-10-B-1",
+   "sort": 2026121098,
+   "tier": "pick",
+   "score": 8.5,
+   "freshness": "This month (opened 8 Oct; rules changed 13 Nov; shop and row padlocked 1-5 Dec 2026)",
+   "evidence": "High",
+   "headline": "A billionaire opened a noodle shop where every bowl is free. Two months later, the shop and every shop next to it are padlocked.",
+   "what": "On 8 Oct 2026 a wealthy Nanjing businessman (reported as Mr Zhang) opened the Zero-Yuan Noodle Shop on Yinxiang street: free vegetarian noodles for anyone, no donations. Queue videos spread and two branches gave away 2,000-3,000+ bowls a day; he says he expects about 10M yuan a year in losses, paid himself.",
+   "twist": "Neighbouring restaurants emptied: one fell from about 3,000 yuan a day to a few hundred; a 15-year-old 6.9-yuan noodle shop posted a for-transfer notice. Zhang paid one ramen shop 10,000 yuan and promised compensation within 200 m. On 13 Nov a crowd and police at the door; free bowls limited to four groups. From 1 Dec the shop never reopened, and reporters found the whole row of neighbouring shops padlocked; property staff said no tenant renewed. The owner calls it a pause and gives no reason.",
+   "why": "Someone gave away free food and it killed a whole street.",
+   "result": "Yinxiang branch paused indefinitely since ~1 Dec; neighbouring row all closed, leases not renewed (property staff via Kankan News/BJNews); 10,000 yuan paid to one ramen shop (verified, multiple outlets); second branch still open.",
+   "dates": "Opened 8 Oct 2026 · complaints ~10-12 Nov · crowd/police and four-group rule 13 Nov · shut from 1 Dec · row found padlocked 3-5 Dec 2026",
+   "proof": [
+    {"label": "The Paper (15-year neighbour)", "url": "https://www.thepaper.cn/newsDetail_forward_34464765"},
+    {"label": "ifeng (10,000 yuan payment)", "url": "https://news.ifeng.com/c/8xr4ylpMdfR"},
+    {"label": "Guangming (four groups)", "url": "https://m.gmw.cn/2026-11/14/content_1304586014.htm"},
+    {"label": "SCMP", "url": "https://www.scmp.com/news/people-culture/trending-china/article/3374760/free-meals-all-charitable-china-noodle-shop-spark-concerns-nearby-eateries"},
+    {"label": "ifeng (closure, row padlocked)", "url": "https://finance.ifeng.com/c/8ybHBGSPBqZ"},
+    {"label": "Beijing News", "url": "https://www.bjnews.com.cn/detail/1796391909169560.html"},
+    {"label": "163 video (founder promises compensation)", "url": "https://m.163.com/v/video/VTAPM2HPV.html"}
+   ],
+   "note": "Entertainment 9 · Narrative 8 · Business 8 · Evidence 8 · Freshness 8. Content test passes through viral queue videos and neighbours' on-camera complaints; the founding act is charity, not a post. You may have seen the November coverage; the December shutdown is new. Opener: queue under the 零元面馆 sign, cut to the padlocked row (Kankan News 4 Dec clip; direct link not found)."
+  }
+ ]
+}

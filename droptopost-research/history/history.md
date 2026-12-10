@@ -88,6 +88,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-11-27-B-1 | 2026-11-27 | B | Actress Wu Yue calls out AI face-and-voice clone selling skincare; account banned; brand apologises and refunds all orders | Wu Yue (吴越), 花姐美肤日记, 欣芝妍, Deng Yaping, Guo Jingjing | 2026-10-18 → 11-26 | new |
 | 2026-12-03-B-1 | 2026-12-03 | B | Old couple's machi-chuka ranked No. 1 by blogger without permission; queues push out delivery regulars; couple closes | machi-chuka (name unknown), @rktswkt1031, HASHOUT | X post ~2026-11-15 | new |
 | 2026-12-09-B-1 | 2026-12-09 | B | Restaurant asks Ttoganjip/Pungja to cut it 'for local regulars', then hangs banner advertising the cut | Ttoganjip (또간집), Pungja (풍자), Studio Suje, Yeongjong Island restaurant (name unknown) | 2026-12-04 → 12-07 | new |
+| 2026-12-10-B-1 | 2026-12-10 | B | Billionaire's free 'Zero-Yuan' noodle shop empties its street; shop and whole row padlocked two months later | 零元面馆 Zero-Yuan Noodle Shop (Nanjing Yinxiang), Mr Zhang, Yinxiang commercial street | 2026-10-08 → 12-05 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -114,3 +115,6 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-09 | Coco Fwens S$6,000 promo, almost zero response | no turn |
 | 2026-12-09 | Chongqing LED sign over social-insurance back-pay | one video page, no details |
 | 2026-12-09 | Woolworths Olive chatbot refund | date unclear, no escalation |
+| 2026-12-10 | Harimaya Honten 'holy closure' meme | no content turn |
+| 2026-12-10 | Heebab ₩50M ad-fee impersonation claim | one source, resolved in a day |
+| 2026-12-10 | Brillies eyewear 83 cloned sites | no payoff |
