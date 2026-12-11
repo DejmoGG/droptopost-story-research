@@ -126,6 +126,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-10-A1-2 | 2026-12-10 | A1 | Short seller alleges SoftBank's ~$800M/yr consulting fee inflates Arm revenue; stock −10% then closes up | Arm Holdings, SoftBank, Hunterbrook, Graphcore, Ampere, Rene Haas | 2025 → 2026-12-04 | new |
 | 2026-12-10-A2-1 | 2026-12-10 | A2 | Protein bar from a Utah garage (2018) → Hershey pays $2.8B + $400M earn-out | Nick Greer, BUILT Brands, Built Puff, Hershey | 2018 → 2026-12-03 | new |
 | 2026-12-10-A3-1 | 2026-12-10 | A3 | AI video app with no own models claims $1.5B run-rate; valuation talks near $15B | Higgsfield, Alex Mashrabov, Higgsfield Earn | 2024 → 2026-12-07 | new |
+| 2026-12-11-A1-1 | 2026-12-11 | A1 | Airline grounds all scheduled flights; auditor quits over >₹4,000 crore of unverifiable transactions | SpiceJet, Kalyaniwalla & Mistry, SpiceXpress | 2026-12-05 → 12-07 | new |
+| 2026-12-11-A1-2 | 2026-12-11 | A1 | Radio 'money guru' steered clients to Lubbock firm's notes; owners get 25 and 15 years, $54M restitution | Ferrum Capital, Joshua Allen, Michael Cox, Brooklynn Chandler Willy | 2018 → 2026-12-10 | new |
+| 2026-12-11-A3-1 | 2026-12-11 | A3 | 50 bikes in a garage → 250K motorbikes rented to couriers banks reject; Uber-led round at $1.2B | Mottu, Uber, Rubens Zanelatto | 2020 → 2026-12-08 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -191,3 +194,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-10 | PlayerUnknown Productions bankruptcy | gaming news, no twist |
 | 2026-12-10 | Korean real-estate YouTuber auction Ponzi | amounts conflict |
 | 2026-12-10 | Banco Master first charge | still not confirmed |
+| 2026-12-11 | Henry Paul Regan 15-year Ponzi sentence | familiar type, no twist |
+| 2026-12-11 | Jotform 20-year bootstrap | not fresh; revenue estimates only |
+| 2026-12-11 | Rewrite ¥1 property sales (Japan) | no verified financials |
+| 2026-12-11 | Banco Master first charge | still not confirmed |
