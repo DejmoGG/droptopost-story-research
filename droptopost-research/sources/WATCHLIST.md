@@ -160,3 +160,9 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W50 (10 Dec) | Korean pattern + outlets (WowTV, Nate, Asiae) (B) | 3 | 0 | 0 | pending |
 | 2026-W50 (10 Dec) | LTN / UDN / ETtoday / HK01 (ZH traditional) (B) | 3 | 0 | 0 | pending |
 | 2026-W50 (10 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | pending |
+| 2026-W50 (11 Dec) | English AI-backlash pattern searches → Retail Times / LBC / Dexerto / Sussex Express (B) | 4 | 2 | 0 | pending |
+| 2026-W50 (11 Dec) | Dexerto / Daily Dot / SFGATE / Today / NBC / CBS via domain search (B) | 3 | 0 | 0 | pending |
+| 2026-W50 (11 Dec) | Korea Herald / Korea Times / Asiae + Korean pattern (B) | 2 | 0 | 0 | pending |
+| 2026-W50 (11 Dec) | ETtoday / UDN / LTN (ZH traditional) (B) | 2 | 0 | 0 | pending |
+| 2026-W50 (11 Dec) | Mothership / SCMP / Sixth Tone / Chinese outlets / J-CAST / SoraNews24 (B) | 1 | 0 | 0 | pending |
+| 2026-W50 (11 Dec) | Channel A: platform-filtered search + feeds (feeds refused) | 1 | 0 | 0 | pending |

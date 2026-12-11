@@ -1,0 +1,71 @@
+{
+ "round": "11 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-11-B-1",
+   "sort": 2026121198,
+   "tier": "candidate",
+   "score": 7.5,
+   "freshness": "Recent (5-8 Dec 2026)",
+   "evidence": "Medium",
+   "headline": "Parents paid to take their kids to meet Santa. Santa was a silent cartoon on a screen inside a box.",
+   "what": "Door to the North Pole, a paid immersive Christmas experience in Eastbourne, England, opened on 5 Dec 2026. A family posted on TikTok that they paid about £90 (other outlets: about £110) and the Santa their children met was a computer-generated character on a screen with no working sound. The clip spread under 'AI slop' headlines.",
+   "twist": "Organisers first blamed a 'major technical failure' on 5 Dec, then clarified that Santa is a digitally animated character by design, made that clearer on the website and changed the pricing. Everyone from that morning was offered or received a full refund, kept their gifts and got a free cuddly toy (organisers, as reported).",
+   "why": "Kids queue for Santa and the door opens on a mute cartoon.",
+   "result": "Refunds for 5 Dec morning visitors (self-reported by organisers); pricing changed (self-reported); revenue impact unknown.",
+   "dates": "Opened and viral 5 Dec 2026; organisers' response about 6-8 Dec 2026.",
+   "proof": [
+    {
+     "label": "Sussex Express",
+     "url": "https://www.sussexexpress.co.uk/business/eastbourne-immersive-christmas-experience-faces-backlash-for-ai-slop-9498106"
+    },
+    {
+     "label": "Dexerto",
+     "url": "https://www.dexerto.com/tiktok/christmas-event-organizers-respond-to-viral-backlash-as-families-actually-meet-ai-santa-3435197/"
+    },
+    {
+     "label": "Kotaku",
+     "url": "https://kotaku.com/christmas-event-promised-santa-claus-instead-featured-ai-santa-trapped-in-his-cube-2001006649"
+    },
+    {
+     "label": "We Got This Covered",
+     "url": "https://wegotthiscovered.com/news/family-claims-they-paid-110-for-their-kids-to-meet-santa-at-an-english-christmas-event-then-a-silent-cgi-santa-greeted-them/"
+    }
+   ],
+   "note": "Entertainment 8 · Narrative 6 · Business 7 · Evidence 7 · Freshness 9. Candidate, not a pick: no real escalation, refunds are the payoff. Original TikTok not found directly (embedded in Dexerto)."
+  },
+  {
+   "id": "2026-12-11-B-2",
+   "sort": 2026121197,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "This month (cancelled about 24 Nov 2026)",
+   "evidence": "High",
+   "headline": "The poster promised a glowing Christmas village. Visitors found five stalls in a cold warehouse with buckets catching the rain.",
+   "what": "The Kernow Christmas Market in Pool, Cornwall, was advertised with AI-generated images of lit, decorated stalls. Visitors and traders (reportedly £300 each; LBC says £30) found a largely bare warehouse, about five stalls, no lights or music and a leaking roof. Scam accusations spread.",
+   "twist": "Organiser David Rowland said he made the images with AI because it was 'so easy to do' and only meant 'a rough idea', and blamed the venue. Around 24 Nov he cancelled all current and future 2026 bookings and promised full refunds, calling it a 'lesson learned'.",
+   "why": "The picture next to the reality is instantly funny.",
+   "result": "All 2026 bookings cancelled, refunds promised (organiser statement, reported by LBC, Boing Boing, Yahoo); refund cost unknown.",
+   "dates": "Opened about mid Nov 2026; bookings cancelled about 24 Nov 2026.",
+   "proof": [
+    {
+     "label": "LBC",
+     "url": "https://www.lbc.co.uk/article/christmas-market-cancel-ai-generated-ad-5HjdnYb_2/"
+    },
+    {
+     "label": "Boing Boing",
+     "url": "https://boingboing.net/2026/11/25/grim-threadbare-christmas-market-cancelled-after-failing-to-live-up-to-ai-slop-promo.html"
+    },
+    {
+     "label": "Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/festive-market-cancels-bookings-ai-060214158.html"
+    },
+    {
+     "label": "Dexerto",
+     "url": "https://www.dexerto.com/entertainment/christmas-market-forced-to-cancel-after-backlash-over-ai-winter-wonderland-3431164/"
+    }
+   ],
+   "note": "Entertainment 7 · Narrative 6 · Business 8 · Evidence 8 · Freshness 7. Candidate, not a pick. You may have seen Willy's Chocolate Experience (2024): same shape, familiar formula."
+  }
+ ]
+}

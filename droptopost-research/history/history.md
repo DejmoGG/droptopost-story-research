@@ -89,6 +89,8 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-03-B-1 | 2026-12-03 | B | Old couple's machi-chuka ranked No. 1 by blogger without permission; queues push out delivery regulars; couple closes | machi-chuka (name unknown), @rktswkt1031, HASHOUT | X post ~2026-11-15 | new |
 | 2026-12-09-B-1 | 2026-12-09 | B | Restaurant asks Ttoganjip/Pungja to cut it 'for local regulars', then hangs banner advertising the cut | Ttoganjip (또간집), Pungja (풍자), Studio Suje, Yeongjong Island restaurant (name unknown) | 2026-12-04 → 12-07 | new |
 | 2026-12-10-B-1 | 2026-12-10 | B | Billionaire's free 'Zero-Yuan' noodle shop empties its street; shop and whole row padlocked two months later | 零元面馆 Zero-Yuan Noodle Shop (Nanjing Yinxiang), Mr Zhang, Yinxiang commercial street | 2026-10-08 → 12-05 | new |
+| 2026-12-11-B-1 | 2026-12-11 | B | Paid Santa experience's Santa is a silent CGI figure in a box; 'technical failure' excuse, refunds, price change | Door to the North Pole (Eastbourne) | 2026-12-05 → 12-08 | new |
+| 2026-12-11-B-2 | 2026-12-11 | B | AI poster promised a glowing Christmas market; visitors found a leaking warehouse; all 2026 bookings cancelled | Kernow Christmas Market (Pool, Cornwall), David Rowland, Rowland Attractions, Pool Market | 2026-11 → 11-24 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -118,3 +120,6 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-10 | Harimaya Honten 'holy closure' meme | no content turn |
 | 2026-12-10 | Heebab ₩50M ad-fee impersonation claim | one source, resolved in a day |
 | 2026-12-10 | Brillies eyewear 83 cloned sites | no payoff |
+| 2026-12-11 | Pickle AI agent app blocked by Korean platforms | no protagonist or payoff yet; watch FTC |
+| 2026-12-11 | Kajang eatery owner vs livestreamer | spat, no consequence |
+| 2026-12-11 | Let's Glow SF AI-art backlash | no turn |
