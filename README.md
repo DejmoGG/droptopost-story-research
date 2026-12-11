@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-10](business-research/reports/2026-12-10.md) (4 stories: SEC sues FIDE president Turlov's Freedom Holding over ~$4B of allegedly phantom US shares · short seller says SoftBank fees flatter Arm's revenue · BUILT protein bars, garage to $2.8B Hershey deal · Higgsfield AI video's claimed $1.5B run-rate)
-- **Report B — DropToPost audience:** [2026-12-10](droptopost-research/reports/2026-12-10.md) (pick 8.5: Nanjing billionaire's free noodle shop empties its street; shop and whole row padlocked)
+- **Report A — Business & investment:** [2026-12-11](business-research/reports/2026-12-11.md) (3 stories: SpiceJet grounds all scheduled flights and its auditor quits over >₹4,000 crore it couldn't verify · Ferrum Capital Ponzi owners get 25 and 15 years after a radio money guru steered clients in · Mottu, 50 garage bikes → 250K rented to couriers, Uber-led $1.2B round)
+- **Report B — DropToPost audience:** [2026-12-11](droptopost-research/reports/2026-12-11.md) (no pick today; 2 candidates: Eastbourne's silent CGI Santa (7.5) · Kernow Christmas Market's AI poster vs leaking warehouse (7))
 
 ## All reports
 - [Report A archive](business-research/reports/)
