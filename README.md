@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-11](business-research/reports/2026-12-11.md) (3 stories: SpiceJet grounds all scheduled flights and its auditor quits over >₹4,000 crore it couldn't verify · Ferrum Capital Ponzi owners get 25 and 15 years after a radio money guru steered clients in · Mottu, 50 garage bikes → 250K rented to couriers, Uber-led $1.2B round)
-- **Report B — DropToPost audience:** [2026-12-11](droptopost-research/reports/2026-12-11.md) (no pick today; 2 candidates: Eastbourne's silent CGI Santa (7.5) · Kernow Christmas Market's AI poster vs leaking warehouse (7))
+- **Report A — Business & investment:** [2026-12-12](business-research/reports/2026-12-12.md) (1 story: World Liberty Financial borrowed against its own WLFI token; token fell ~70% in a weekend and a $105M Dolomite pool ran dry · A2 and A3 empty today)
+- **Report B — DropToPost audience:** [2026-12-12](droptopost-research/reports/2026-12-12.md) (**pick 8.5:** Isaac Toast part-timer's toast-shift video hits 20M views, sales double, chain switches off delivery · 1 candidate: Hibab ₩50M ad-fee post was an impersonation (7))
 
 ## All reports
 - [Report A archive](business-research/reports/)
