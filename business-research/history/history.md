@@ -129,6 +129,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-11-A1-1 | 2026-12-11 | A1 | Airline grounds all scheduled flights; auditor quits over >₹4,000 crore of unverifiable transactions | SpiceJet, Kalyaniwalla & Mistry, SpiceXpress | 2026-12-05 → 12-07 | new |
 | 2026-12-11-A1-2 | 2026-12-11 | A1 | Radio 'money guru' steered clients to Lubbock firm's notes; owners get 25 and 15 years, $54M restitution | Ferrum Capital, Joshua Allen, Michael Cox, Brooklynn Chandler Willy | 2018 → 2026-12-10 | new |
 | 2026-12-11-A3-1 | 2026-12-11 | A3 | 50 bikes in a garage → 250K motorbikes rented to couriers banks reject; Uber-led round at $1.2B | Mottu, Uber, Rubens Zanelatto | 2020 → 2026-12-08 | new |
+| 2026-12-12-A1-1 | 2026-12-12 | A1 | Trump-family crypto firm borrowed against its own WLFI token; token −~70% in a weekend, $105M Dolomite pool runs dry | World Liberty Financial, WLFI, USD1, Dolomite, Bitquery | 2026-11-27 → 12-01 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -198,3 +199,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-11 | Jotform 20-year bootstrap | not fresh; revenue estimates only |
 | 2026-12-11 | Rewrite ¥1 property sales (Japan) | no verified financials |
 | 2026-12-11 | Banco Master first charge | still not confirmed |
+| 2026-12-12 | Kim Dae-hee law-firm head indicted, Samsung OHT tech leak | no loss figure, China link unproven |
+| 2026-12-12 | Nscale pauses Anthropic Monarch data centre | financing story, no collapse yet |
+| 2026-12-12 | SEC v. Viacheslav Slabenko fake CDs | follow-up, secondary source |
+| 2026-12-12 | Banco Master first charge | still not confirmed |
