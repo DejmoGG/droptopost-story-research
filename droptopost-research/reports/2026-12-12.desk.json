@@ -1,0 +1,75 @@
+{
+ "round": "12 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-12-B-1",
+   "sort": 2026121298,
+   "tier": "pick",
+   "score": 8.5,
+   "freshness": "Recent (25 Nov - 12 Dec 2026, still unfolding)",
+   "evidence": "High",
+   "headline": "A part-timer filmed herself making toast. Twenty million people watched, and a 900-store chain had to switch off delivery.",
+   "what": "A part-timer with four years at one Isaac Toast shop in Incheon posted a 15-minute first-person video of her shift on her YouTube channel on 25 Nov 2026. It passed 10 million views in about 9 days and 20 million by 11-12 Dec (about 29 million with a second video, reported). Store owners say daily sales roughly doubled; head office says chain-wide daily sales in early December were about 27% above November.",
+   "twist": "The rush broke the shops: the griddle takes eight slices at a time, ingredients ran out before 2 pm, and the chain paused Baemin and Coupang Eats orders at most of its ~900 stores. Other part-timers posted pleas to stop ordering. Head office paid the creator 5 million won and sent 70 million won of red ginseng to ~800 franchisees; staff complained shop-floor workers got nothing. A fan game appeared and an unrelated stock, ISAAC Engineering, hit its daily limit on the name alone.",
+   "why": "Someone's calm, ordinary work video made a country hungry, and the people at the other griddles paid for it.",
+   "result": "Store sales about 2x (reported via owners); chain +27% vs Nov average (self-reported by head office; menu and season also helped); 5M won bonus and 70M won ginseng (self-reported); delivery paused at most stores (verified, several outlets). Views are not customers; the video's share of the surge is unknown.",
+   "dates": "Video 25 Nov 2026; bonus ~5 Dec; ginseng 9 Dec; delivery paused ~11-12 Dec (no restart date found).",
+   "proof": [
+    {
+     "label": "Korea JoongAng Daily (delivery paused)",
+     "url": "https://www.koreajoongangdaily.com/business/one-viral-video-too-many-sandwiches-isaac-toast-hits-pause-on-deliveries-after-order-overload/13019341"
+    },
+    {
+     "label": "Korea JoongAng Daily (queues)",
+     "url": "https://www.koreajoongangdaily.com/korea/no-flashy-edits-just-hard-work-isaac-toast-workers-viral-video-has-customers-lining-up/13018476"
+    },
+    {
+     "label": "Seoul Economic Daily (bonus)",
+     "url": "https://en.sedaily.com/society/2026/12/05/isaac-toast-gives-part-timer-5-million-won-after-video-hits"
+    },
+    {
+     "label": "Hankyung (ginseng)",
+     "url": "https://www.hankyung.com/article/2026121017377"
+    },
+    {
+     "label": "Asiae (stop ordering)",
+     "url": "https://view.asiae.co.kr/article/2026121010481746905"
+    },
+    {
+     "label": "Channel A clip (footage)",
+     "url": "https://www.youtube.com/watch?v=h24S2_fZqoo"
+    }
+   ],
+   "note": "Entertainment 8 · Narrative 8 · Business 10 · Evidence 8 · Freshness 9. Original video URL not found (channel name confirmed by all outlets); news clips carry the footage. Opener: her hands laying eight slices on the griddle, cut to a Baemin 'not taking orders' screen. Dropped on 3 Dec at 6M views as feel-good; the overload and staff backlash since are the new development."
+  },
+  {
+   "id": "2026-12-12-B-2",
+   "sort": 2026121297,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "Recent (6-9 Dec 2026)",
+   "evidence": "High",
+   "headline": "A restaurant owner posted that a famous eating YouTuber wanted 50 million won to film at her place. The YouTuber had never called.",
+   "what": "A restaurant owner posted on Threads that someone from mukbang YouTuber Hibab's channel (1.74M subscribers) offered to film there, with 30M and 50M won ad packages. The post spread and Hibab was flooded with abuse.",
+   "twist": "On 7 Dec Hibab's agency head said it was impersonation: the channel never contacts restaurants first and the price list was far off. He phoned the owner, who realised it was a scam and apologised; no legal action.",
+   "why": "The villain everyone piled on turned out to be the second victim.",
+   "result": "No money lost (as reported); owner apologised; no legal action. Revenue impact unknown.",
+   "dates": "Post ~6 Dec 2026; agency statement 7 Dec; coverage 8-9 Dec.",
+   "proof": [
+    {
+     "label": "Herald Business",
+     "url": "https://biz.heraldcorp.com/article/10962514"
+    },
+    {
+     "label": "Seoul Shinmun",
+     "url": "https://seoul.co.kr/news/society/2026/12/09/20261209500006"
+    },
+    {
+     "label": "NewDaily",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/09/2026120950224.html"
+    }
+   ],
+   "note": "Entertainment 6 · Narrative 7 · Business 8 · Evidence 8 · Freshness 9. Weak ending (a phone call and an apology)."
+  }
+ ]
+}

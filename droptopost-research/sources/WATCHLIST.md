@@ -166,3 +166,8 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W50 (11 Dec) | ETtoday / UDN / LTN (ZH traditional) (B) | 2 | 0 | 0 | pending |
 | 2026-W50 (11 Dec) | Mothership / SCMP / Sixth Tone / Chinese outlets / J-CAST / SoraNews24 (B) | 1 | 0 | 0 | pending |
 | 2026-W50 (11 Dec) | Channel A: platform-filtered search + feeds (feeds refused) | 1 | 0 | 0 | pending |
+| 2026-W50 (12 Dec) | Korean pattern searches → Money Today / Korea JoongAng Daily / Asiae / Herald (B) | 2 | 2 | 1 | pending |
+| 2026-W50 (12 Dec) | Dexerto / Daily Dot / SFGATE / Today / NBC / CBS / Inc. via domain search (B) | 2 | 0 | 0 | pending |
+| 2026-W50 (12 Dec) | Mothership / SCMP / ABC AU (B) | 3 | 0 | 0 | pending |
+| 2026-W50 (12 Dec) | Chinese / Japanese / Taiwanese pattern + outlet searches (B) | 7 | 0 | 0 | pending |
+| 2026-W50 (12 Dec) | Channel A: platform-filtered search + feeds (feeds hung) | 1 | 0 | 0 | pending |

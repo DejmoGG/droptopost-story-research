@@ -91,6 +91,8 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-10-B-1 | 2026-12-10 | B | Billionaire's free 'Zero-Yuan' noodle shop empties its street; shop and whole row padlocked two months later | 零元面馆 Zero-Yuan Noodle Shop (Nanjing Yinxiang), Mr Zhang, Yinxiang commercial street | 2026-10-08 → 12-05 | new |
 | 2026-12-11-B-1 | 2026-12-11 | B | Paid Santa experience's Santa is a silent CGI figure in a box; 'technical failure' excuse, refunds, price change | Door to the North Pole (Eastbourne) | 2026-12-05 → 12-08 | new |
 | 2026-12-11-B-2 | 2026-12-11 | B | AI poster promised a glowing Christmas market; visitors found a leaking warehouse; all 2026 bookings cancelled | Kernow Christmas Market (Pool, Cornwall), David Rowland, Rowland Attractions, Pool Market | 2026-11 → 11-24 | new |
+| 2026-12-12-B-1 | 2026-12-12 | B | Part-timer's first-person toast-shift video (20M+ views) doubles store sales; chain pauses delivery at most of ~900 stores; staff beg customers to stop ordering | Isaac Toast, 이순채 (YouTube channel), ISAAC Engineering | 2026-11-25 → 12-12 | new |
+| 2026-12-12-B-2 | 2026-12-12 | B | Owner posts that mukbang YouTuber wanted ₩50M ad fee; agency says impersonation; owner apologises | Hibab (히밥), Cho Il-ho | 2026-12-06 → 12-09 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -123,3 +125,6 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-11 | Pickle AI agent app blocked by Korean platforms | no protagonist or payoff yet; watch FTC |
 | 2026-12-11 | Kajang eatery owner vs livestreamer | spat, no consequence |
 | 2026-12-11 | Let's Glow SF AI-art backlash | no turn |
+| 2026-12-12 | Scarlet & Sam supplier video backlash | no business consequence |
+| 2026-12-12 | Boon Keng aquarium arowana loan | no content turn |
+| 2026-12-12 | Hoshino Coffee pancake apology | giant chain, blog sources |
