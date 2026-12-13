@@ -130,6 +130,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-11-A1-2 | 2026-12-11 | A1 | Radio 'money guru' steered clients to Lubbock firm's notes; owners get 25 and 15 years, $54M restitution | Ferrum Capital, Joshua Allen, Michael Cox, Brooklynn Chandler Willy | 2018 → 2026-12-10 | new |
 | 2026-12-11-A3-1 | 2026-12-11 | A3 | 50 bikes in a garage → 250K motorbikes rented to couriers banks reject; Uber-led round at $1.2B | Mottu, Uber, Rubens Zanelatto | 2020 → 2026-12-08 | new |
 | 2026-12-12-A1-1 | 2026-12-12 | A1 | Trump-family crypto firm borrowed against its own WLFI token; token −~70% in a weekend, $105M Dolomite pool runs dry | World Liberty Financial, WLFI, USD1, Dolomite, Bitquery | 2026-11-27 → 12-01 | new |
+| 2026-12-13-A1-1 | 2026-12-13 | A1 | Prosecutors say Super Micro insiders hair-dried serial stickers onto dummy servers while $2.5B of Nvidia servers went to China; new indictment adds missile-parts CEO tied to Megaspeed | Super Micro, Wally Liaw (Yih-Shyan Liaw), Steven Chang, Willy Sun, Shuwei Shao, Megaspeed | 2024 → 2026-03-19 → 12-08 | new |
+| 2026-12-13-A1-2 | 2026-12-13 | A1 | Tokyo AI startup's sales were up to 90% its own ad money in a circle; bankrupt 9 months after IPO; ex-CFO gets 2.5 years | alt Inc. (オルツ), AI GIJIROKU, Kazutaka Yonekura, Yusuke Hioki | 2021–2025 → 2026-12-08 | new |
+| 2026-12-13-A1-3 | 2026-12-13 | A1 | Nasdaq microcap loses $950M in a day; SEC says co-CEO secretly sold while WhatsApp 'investment clubs' (alleged deepfakes) pumped it | Ostin Technology Group, Lai Kui Sen, Yan Zhao | 2025-06-26 → 2026-12-08 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -203,3 +206,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-12 | Nscale pauses Anthropic Monarch data centre | financing story, no collapse yet |
 | 2026-12-12 | SEC v. Viacheslav Slabenko fake CDs | follow-up, secondary source |
 | 2026-12-12 | Banco Master first charge | still not confirmed |
+| 2026-12-13 | Multitaskr / Jose Frausto ADU charges | one local source, no loss figure |
+| 2026-12-13 | Sunday Supper cheese-free mozzarella stick | revenue too small |
+| 2026-12-13 | Pavanvarenya Chagarlamudi $1M crypto scheme | too small |
+| 2026-12-13 | Banco Master first charge | still not confirmed |
