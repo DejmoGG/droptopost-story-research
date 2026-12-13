@@ -171,3 +171,10 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W50 (12 Dec) | Mothership / SCMP / ABC AU (B) | 3 | 0 | 0 | pending |
 | 2026-W50 (12 Dec) | Chinese / Japanese / Taiwanese pattern + outlet searches (B) | 7 | 0 | 0 | pending |
 | 2026-W50 (12 Dec) | Channel A: platform-filtered search + feeds (feeds hung) | 1 | 0 | 0 | pending |
+| 2026-W50 (13 Dec) | Dexerto / Daily Dot / SFGATE / Today / NBC / CBS / Fox Business via domain search (B) | 4 | 1 | 0 | pending |
+| 2026-W50 (13 Dec) | ETtoday / SETN / TVBS / HK01 (ZH traditional) (B) | 3 | 0 | 0 | pending |
+| 2026-W50 (13 Dec) | Korean pattern + Insight/Wikitree/Korea Times (B) | 2 | 0 | 0 | pending |
+| 2026-W50 (13 Dec) | Mothership / SCMP / Sixth Tone / Stuff / NZ Herald (B) | 3 | 0 | 0 | pending |
+| 2026-W50 (13 Dec) | Japanese pattern + J-CAST / Yahoo Japan (B) | 2 | 0 | 0 | pending |
+| 2026-W50 (13 Dec) | Chinese pattern + Sina/163 (B) | 1 | 0 | 0 | pending |
+| 2026-W50 (13 Dec) | Channel A: platform-filtered search (feeds unreachable) | 1 | 0 | 0 | pending |

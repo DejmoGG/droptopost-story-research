@@ -1,0 +1,26 @@
+{
+ "round": "13 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-13-B-1",
+   "sort": 2026121398,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "This month (late Oct - early Dec 2026)",
+   "evidence": "Medium",
+   "headline": "A 24-year-old chef sold $25 steak dinners by lowering them from his apartment window on a rope. The internet loved it. One neighbour didn't.",
+   "what": "In late October 2026 chef Chianli Hang and five friends started Some Guy's House in a second-floor apartment at 119 McKibbin Street, Brooklyn: book online, wait on the sidewalk, and a $25 steak dinner comes down on a homemade pulley. Clips spread and food influencers came to film it.",
+   "twist": "The attention brought six 311 complaints in about a week and two Department of Health warnings to the landlord; Hang says the landlord told him one person filed most of them (his account). It shut down after about two weeks and refunded the next two weeks of bookings.",
+   "why": "Dinner on a rope from a stranger's window is instantly watchable, and everyone wants to know who killed it.",
+   "result": "Closed (verified: Bushwick Daily, Dexerto, SBS). Revenue unknown; views not measured.",
+   "dates": "Launched late Oct 2026; closed after about two weeks (exact date not found); coverage late Nov - early Dec.",
+   "proof": [
+    {"label": "Bushwick Daily", "url": "https://bushwickdaily.com/food-and-drink/six-311-complaints-in-a-week-end-mckibbin-streets-sticker-and-steak-window/"},
+    {"label": "Dexerto (shut down)", "url": "https://www.dexerto.com/food/viral-steak-pop-up-shut-down-after-beef-with-neighbor-over-food-lowered-from-apartment-window-3427133/"},
+    {"label": "Dexerto (launch)", "url": "https://www.dexerto.com/entertainment/viral-steak-restaurant-serves-customers-straight-out-of-their-apartment-window-3423854/"},
+    {"label": "SBS News", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008840229"}
+   ],
+   "note": "Entertainment 8 · Narrative 6 · Business 7 · Evidence 6 · Freshness 7. No turn after the turn yet (closure is the expected consequence); original TikTok/Instagram footage not found here. Watch for a relaunch."
+  }
+ ]
+}

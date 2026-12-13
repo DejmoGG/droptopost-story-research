@@ -93,6 +93,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-11-B-2 | 2026-12-11 | B | AI poster promised a glowing Christmas market; visitors found a leaking warehouse; all 2026 bookings cancelled | Kernow Christmas Market (Pool, Cornwall), David Rowland, Rowland Attractions, Pool Market | 2026-11 → 11-24 | new |
 | 2026-12-12-B-1 | 2026-12-12 | B | Part-timer's first-person toast-shift video (20M+ views) doubles store sales; chain pauses delivery at most of ~900 stores; staff beg customers to stop ordering | Isaac Toast, 이순채 (YouTube channel), ISAAC Engineering | 2026-11-25 → 12-12 | new |
 | 2026-12-12-B-2 | 2026-12-12 | B | Owner posts that mukbang YouTuber wanted ₩50M ad fee; agency says impersonation; owner apologises | Hibab (히밥), Cho Il-ho | 2026-12-06 → 12-09 | new |
+| 2026-12-13-B-1 | 2026-12-13 | B | Chef lowers $25 steak dinners from Brooklyn apartment window by pulley; goes viral; six 311 complaints in a week, shut after ~2 weeks | Some Guy's House, Chianli Hang, 119 McKibbin Street (Bushwick) | 2026-10 → ~12-01 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -128,3 +129,6 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-12 | Scarlet & Sam supplier video backlash | no business consequence |
 | 2026-12-12 | Boon Keng aquarium arowana loan | no content turn |
 | 2026-12-12 | Hoshino Coffee pancake apology | giant chain, blog sources |
+| 2026-12-13 | Sushiro Thailand larva video, conveyor belts stopped | giant chain, no second turn |
+| 2026-12-13 | The Ivy lobster salad / Nicky Hilton nanny | celebrity mention, bystander |
+| 2026-12-13 | Korean teen part-timers secretly closing shop | no content turn |
