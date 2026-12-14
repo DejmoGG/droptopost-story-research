@@ -94,6 +94,8 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-12-B-1 | 2026-12-12 | B | Part-timer's first-person toast-shift video (20M+ views) doubles store sales; chain pauses delivery at most of ~900 stores; staff beg customers to stop ordering | Isaac Toast, 이순채 (YouTube channel), ISAAC Engineering | 2026-11-25 → 12-12 | new |
 | 2026-12-12-B-2 | 2026-12-12 | B | Owner posts that mukbang YouTuber wanted ₩50M ad fee; agency says impersonation; owner apologises | Hibab (히밥), Cho Il-ho | 2026-12-06 → 12-09 | new |
 | 2026-12-13-B-1 | 2026-12-13 | B | Chef lowers $25 steak dinners from Brooklyn apartment window by pulley; goes viral; six 311 complaints in a week, shut after ~2 weeks | Some Guy's House, Chianli Hang, 119 McKibbin Street (Bushwick) | 2026-10 → ~12-01 | new |
+| 2026-12-14-B-1 | 2026-12-14 | B | Taiwan beef-noodle kit brand sold via YouTuber group-buys stops; owner unreachable; suppliers at factory, police called | 藍海饌 (Lan Hai Zhuan), 張哲銘 (Chang Che-ming), Joeman, 蔡阿嘎, 狄志為 | 2026-12-11 → 12-12 | new |
+| 2026-12-14-B-2 | 2026-12-14 | B | YouTuber's Osaka café loses grandmother's name: someone filed the same trademark one day earlier | 喫茶レイ (Kissa Ray), Ryucrew (関西弁CA) | 2026-05 → 12-10 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -132,3 +134,6 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-13 | Sushiro Thailand larva video, conveyor belts stopped | giant chain, no second turn |
 | 2026-12-13 | The Ivy lobster salad / Nicky Hilton nanny | celebrity mention, bystander |
 | 2026-12-13 | Korean teen part-timers secretly closing shop | no content turn |
+| 2026-12-14 | 烤雞特攻隊 typhoon-bet chicken giveaway | third food story; re-check after 20 Dec |
+| 2026-12-14 | HK Layback Cafe wrong-store review bomb | review-bomb → support formula |
+| 2026-12-14 | Singapore bakery GrabFood refund scams | no ending (Kok Sen type) |

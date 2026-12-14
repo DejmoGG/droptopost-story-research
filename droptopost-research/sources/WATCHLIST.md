@@ -178,3 +178,11 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W50 (13 Dec) | Japanese pattern + J-CAST / Yahoo Japan (B) | 2 | 0 | 0 | pending |
 | 2026-W50 (13 Dec) | Chinese pattern + Sina/163 (B) | 1 | 0 | 0 | pending |
 | 2026-W50 (13 Dec) | Channel A: platform-filtered search (feeds unreachable) | 1 | 0 | 0 | pending |
+| 2026-W51 (14 Dec) | Chinese-traditional pattern searches → ETtoday / UDN / EBC / FTV / 4gTV (B) | 2 | 1 | 0 | pending |
+| 2026-W51 (14 Dec) | Japanese pattern → yutura / J-CAST / Yahoo JP (B) | 2 | 1 | 0 | pending |
+| 2026-W51 (14 Dec) | Chinese pattern → HK01 / HKET / QQ (B) | 2 | 0 | 0 | pending |
+| 2026-W51 (14 Dec) | Korean pattern → Nate / Wikitree / WowTV (B) | 3 (all known) | 0 | 0 | pending |
+| 2026-W51 (14 Dec) | Dexerto / Daily Dot / SFGATE / Today / NBC / CBS / Fox Business via domain search (B) | 2 | 0 | 0 | pending |
+| 2026-W51 (14 Dec) | Mothership / SCMP / Global Times / Sixth Tone via domain search (B) | 0 | 0 | 0 | pending |
+| 2026-W51 (14 Dec) | English pattern searches → Malay Mail / blogTO / SmartCompany / LBC (B) | 5 | 0 | 0 | pending |
+| 2026-W51 (14 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |

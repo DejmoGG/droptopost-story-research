@@ -1,0 +1,48 @@
+{
+ "round": "14 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-14-B-1",
+   "sort": 2026121498,
+   "tier": "candidate",
+   "score": 7.5,
+   "freshness": "Breaking (11-12 Dec 2026)",
+   "evidence": "Medium-High",
+   "headline": "Taiwan's biggest YouTubers sold his beef-noodle kits to their fans. Then the owner disappeared, and his suppliers showed up at the factory to take their ingredients back.",
+   "what": "Lan Hai Zhuan, a frozen beef-noodle meal-kit brand from a factory in Shulin, New Taipei, grew through influencer group-buys run by Joeman, Tsai A-Ga, Wu Dan-ru and others (as reported). On 11 Dec 2026 a notice signed by its former employees said owner Chang Che-ming, an ex-nightclub PR man, could not be reached, payments were unsettled and operations had stopped.",
+   "twist": "Unpaid suppliers went to the factory to remove goods and police were called. Group-buy host Di Zhi-wei says some hosts are owed over NT$1M and is organising a self-help group. No payoff yet: the owner is still missing; gambling-debt rumours are unverified.",
+   "why": "Famous faces sold it to millions of fans, and now nobody can find the man behind it.",
+   "result": "Stopped operating (verified via employees' notice reported by UDN, EBC, FTV, ETtoday). Hosts' losses over NT$1M for some (Di Zhi-wei's claim). Revenue unknown.",
+   "dates": "Payout problems from about Oct 2026 (host's account); stopped 11 Dec 2026; suppliers at factory and self-help group 12 Dec.",
+   "proof": [
+    {"label": "UDN", "url": "https://udn.com/news/story/7270/9935741"},
+    {"label": "EBC", "url": "https://news.ebc.net.tw/news/society/585218"},
+    {"label": "FTV", "url": "https://finance.ftvnews.com.tw/news/detail/2026C12F04M1"},
+    {"label": "ETtoday (owner profile)", "url": "https://www.ettoday.net/news/20261212/3287586.htm"},
+    {"label": "4gTV (suppliers, police)", "url": "https://www.4gtv.tv/article/2026121205000012"},
+    {"label": "NOWnews (influencers)", "url": "https://www.nownews.com/news/6900192"}
+   ],
+   "note": "Entertainment 7 · Narrative 7 · Business 9 · Evidence 7 · Freshness 10. No payoff yet (owner not found, no charges). Original footage not found here; FTV and 4gTV news video at the links."
+  },
+  {
+   "id": "2026-12-14-B-2",
+   "sort": 2026121497,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "Recent (announced about 9-10 Dec 2026)",
+   "evidence": "Medium-High",
+   "headline": "She named her café after her grandmother's old coffee shop. She filed the trademark. Someone else had filed the same name one day earlier.",
+   "what": "Ryucrew, a flight-attendant YouTuber with about 360,000 subscribers, opened Kissa Ray in Tenjinbashi, Osaka, in May 2026, reviving the name of her grandmother's Showa-era coffee shop. On a customer's advice she filed a trademark in late May.",
+   "twist": "Her patent attorney found another person had filed the same name one day earlier. The café trades as Kissa Ray until 28 Dec and reopens under a new name around mid-January 2027. Who filed first is unknown.",
+   "why": "Losing your grandmother's name to a stranger by 24 hours is instantly painful.",
+   "result": "Rename confirmed (her own video and yutura). Sales unknown.",
+   "dates": "Opened May 2026; filing late May; announced about 9-10 Dec 2026; last day under the name 28 Dec.",
+   "proof": [
+    {"label": "yutura", "url": "https://yutura.net/news/archives/173170"},
+    {"label": "Ryucrew announcement video", "url": "https://www.youtube.com/watch?v=v-a8ec49JXM"},
+    {"label": "X summary", "url": "https://x.com/ria_love_log/status/2131013059074289740"}
+   ],
+   "note": "Entertainment 7 · Narrative 7 · Business 8 · Evidence 8 · Freshness 9. Becomes a pick if the earlier filer turns out to be a squatter who watched her channel."
+  }
+ ]
+}
