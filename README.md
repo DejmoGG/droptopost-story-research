@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-13](business-research/reports/2026-12-13.md) (3 stories, all A1: Super Micro "dummy server" Nvidia smuggling case adds missile-parts CEO · alt Inc. AI startup with up to 90% fake sales, ex-CFO jailed · Ostin $950M one-day crash, SEC sues · A2 and A3 empty today)
-- **Report B — DropToPost audience:** [2026-12-13](droptopost-research/reports/2026-12-13.md) (**No pick today** · 1 candidate: Brooklyn chef's pulley-from-the-window steak dinners go viral, then six 311 complaints shut it down (7))
+- **Report A — Business & investment:** [2026-12-14](business-research/reports/2026-12-14.md) (1 story, A1: bankrupt Character.AI plans to sell 21 million US users' chats to a buyer formed a day before it was picked; 42 attorneys general object · A2 and A3 empty today)
+- **Report B — DropToPost audience:** [2026-12-14](droptopost-research/reports/2026-12-14.md) (**No pick today** · 2 candidates: Taiwan beef-noodle kit sold by top YouTubers stops as its owner vanishes (7.5) · Osaka YouTuber's café loses her grandmother's name to a trademark filed one day earlier (7))
 
 ## All reports
 - [Report A archive](business-research/reports/)
