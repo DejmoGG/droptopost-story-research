@@ -133,6 +133,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-13-A1-1 | 2026-12-13 | A1 | Prosecutors say Super Micro insiders hair-dried serial stickers onto dummy servers while $2.5B of Nvidia servers went to China; new indictment adds missile-parts CEO tied to Megaspeed | Super Micro, Wally Liaw (Yih-Shyan Liaw), Steven Chang, Willy Sun, Shuwei Shao, Megaspeed | 2024 → 2026-03-19 → 12-08 | new |
 | 2026-12-13-A1-2 | 2026-12-13 | A1 | Tokyo AI startup's sales were up to 90% its own ad money in a circle; bankrupt 9 months after IPO; ex-CFO gets 2.5 years | alt Inc. (オルツ), AI GIJIROKU, Kazutaka Yonekura, Yusuke Hioki | 2021–2025 → 2026-12-08 | new |
 | 2026-12-13-A1-3 | 2026-12-13 | A1 | Nasdaq microcap loses $950M in a day; SEC says co-CEO secretly sold while WhatsApp 'investment clubs' (alleged deepfakes) pumped it | Ostin Technology Group, Lai Kui Sen, Yan Zhao | 2025-06-26 → 2026-12-08 | new |
+| 2026-12-14-A1-1 | 2026-12-14 | A1 | Bankrupt Character.AI plans to sell 21M US accounts' chats to LLC formed a day before it was picked; 42 AGs object; Disney $20M licence | Character.AI, Character Technologies, Smirks and Pangs Acquisition LLC, Disney, Lucy Thomson | 2026-10-12 → 12-14 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -210,3 +211,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-13 | Sunday Supper cheese-free mozzarella stick | revenue too small |
 | 2026-12-13 | Pavanvarenya Chagarlamudi $1M crypto scheme | too small |
 | 2026-12-13 | Banco Master first charge | still not confirmed |
+| 2026-12-14 | Banco Master first charge | still not confirmed |
+| 2026-12-14 | Optimum (Altice USA) Chapter 11 | not filed yet, routine restructuring |
+| 2026-12-14 | AppLovin / Culper short report | allegations unverified, stock rose |
+| 2026-12-14 | Esos Rings / Michelle Bisnoff | ~$2M, sentencing Jan |
+| 2026-12-14 | Amos Food HK IPO filing | April filing, plain export model |
