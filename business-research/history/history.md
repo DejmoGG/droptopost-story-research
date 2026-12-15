@@ -134,6 +134,10 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-13-A1-2 | 2026-12-13 | A1 | Tokyo AI startup's sales were up to 90% its own ad money in a circle; bankrupt 9 months after IPO; ex-CFO gets 2.5 years | alt Inc. (オルツ), AI GIJIROKU, Kazutaka Yonekura, Yusuke Hioki | 2021–2025 → 2026-12-08 | new |
 | 2026-12-13-A1-3 | 2026-12-13 | A1 | Nasdaq microcap loses $950M in a day; SEC says co-CEO secretly sold while WhatsApp 'investment clubs' (alleged deepfakes) pumped it | Ostin Technology Group, Lai Kui Sen, Yan Zhao | 2025-06-26 → 2026-12-08 | new |
 | 2026-12-14-A1-1 | 2026-12-14 | A1 | Bankrupt Character.AI plans to sell 21M US accounts' chats to LLC formed a day before it was picked; 42 AGs object; Disney $20M licence | Character.AI, Character Technologies, Smirks and Pangs Acquisition LLC, Disney, Lucy Thomson | 2026-10-12 → 12-14 | new |
+| 2026-12-15-A1-1 | 2026-12-15 | A1 | Smart-ring CEO forged patent claim, faked cancer to stall investors; sentenced 7 years for $2M Ponzi | Esos Rings, Michelle Bisnoff, Michelle Silverstein | ~2019 → 2026-12-10 | new |
+| 2026-12-15-A1-2 | 2026-12-15 | A1 | Ex-Kakao Brain CEO indicted in custody; investors say ₩9bn of AI startup's ₩10bn seed went on gambling and loans | Kim Il-doo, Open Research, Kakao Brain | 2026-09 → 2026-11-06 | new |
+| 2026-12-15-A1-3 | 2026-12-15 | A1 | Malaysian gold-shop chain's 'no-risk' gold scheme: 29 outlets raided, less gold in vaults than handed over, influencer arrested | Kedai Emas Sri Semantan, Bank Negara Malaysia | ~2025-12 → 2026-12-15 | new |
+| 2026-12-15-A3-1 | 2026-12-15 | A3 | Second-hand platform closes its free marketplace, earns ¥20bn+ inspecting and reselling goods; HK IPO planned | Zhuanzhuan, Beijing Zhuanzhuan Spirit Technology, Huang Wei | 2025-09 → 2026-11 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -216,3 +220,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-14 | AppLovin / Culper short report | allegations unverified, stock rose |
 | 2026-12-14 | Esos Rings / Michelle Bisnoff | ~$2M, sentencing Jan |
 | 2026-12-14 | Amos Food HK IPO filing | April filing, plain export model |
+| 2026-12-15 | Character.AI sale ruling (UPDATE check) | hearing 14–16 Dec, no ruling yet |
+| 2026-12-15 | Ride FX teen AI video app (CNBC) | small, one outlet, sales fading |
+| 2026-12-15 | Michelle Simmons Philadelphia nonprofit | ~$1M, local |
+| 2026-12-15 | Hector Lopez Agudelo SEC ($5M) | small, familiar type |
+| 2026-12-15 | Seongnam online-mall CEO (₩1.1bn) | small, no named protagonist |
+| 2026-12-15 | Tanboer HK debut | result not indexed; plain apparel maker |
