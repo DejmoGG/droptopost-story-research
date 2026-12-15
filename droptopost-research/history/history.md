@@ -96,6 +96,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-13-B-1 | 2026-12-13 | B | Chef lowers $25 steak dinners from Brooklyn apartment window by pulley; goes viral; six 311 complaints in a week, shut after ~2 weeks | Some Guy's House, Chianli Hang, 119 McKibbin Street (Bushwick) | 2026-10 → ~12-01 | new |
 | 2026-12-14-B-1 | 2026-12-14 | B | Taiwan beef-noodle kit brand sold via YouTuber group-buys stops; owner unreachable; suppliers at factory, police called | 藍海饌 (Lan Hai Zhuan), 張哲銘 (Chang Che-ming), Joeman, 蔡阿嘎, 狄志為 | 2026-12-11 → 12-12 | new |
 | 2026-12-14-B-2 | 2026-12-14 | B | YouTuber's Osaka café loses grandmother's name: someone filed the same trademark one day earlier | 喫茶レイ (Kissa Ray), Ryucrew (関西弁CA) | 2026-05 → 12-10 | new |
+| 2026-12-15-B-1 | 2026-12-15 | B | Influencer claims €36 margherita in Rovaniemi; council chairman posts €13.80 receipt, orders a real €36 pizza; influencer apologises | Kotipizza Koskikatu (Rovaniemi), Eemeli Kajula | ~2026-11 late | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -137,3 +138,10 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-14 | 烤雞特攻隊 typhoon-bet chicken giveaway | third food story; re-check after 20 Dec |
 | 2026-12-14 | HK Layback Cafe wrong-store review bomb | review-bomb → support formula |
 | 2026-12-14 | Singapore bakery GrabFood refund scams | no ending (Kok Sen type) |
+| 2026-12-15 | Ulsan "deep-web galbi" owner's eerie promo reel | no payoff found yet; re-check |
+| 2026-12-15 | Chabaidao apple candy "pull it for staff" hot search | no response yet; giant chain; close to Isaac Toast |
+| 2026-12-15 | Kaohsiung herbal shop AI-recommended for mouse repair | no conflict |
+| 2026-12-15 | Blue Heron cheese shop AI cobbler | unverified |
+| 2026-12-15 | Koyasan shukubo Spanish influencer | business bystander |
+| 2026-12-15 | SUSURU "close this shop" skit | creator controversy |
+| 2026-12-15 | Mobile AL boutique shoplifting video | crime-wave type |

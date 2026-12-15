@@ -186,3 +186,10 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W51 (14 Dec) | Mothership / SCMP / Global Times / Sixth Tone via domain search (B) | 0 | 0 | 0 | pending |
 | 2026-W51 (14 Dec) | English pattern searches → Malay Mail / blogTO / SmartCompany / LBC (B) | 5 | 0 | 0 | pending |
 | 2026-W51 (14 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W51 (15 Dec) | Dexerto / Daily Dot / SFGATE / Today via domain search (B) | 1 | 1 | 0 | pending |
+| 2026-W51 (15 Dec) | WikiTree / Asiae / MT / Nate via domain search (B) | 5 | 0 | 0 | pending |
+| 2026-W51 (15 Dec) | Chinese pattern searches → 10jqka / Sina / The Paper (B) | 1 | 0 | 0 | pending |
+| 2026-W51 (15 Dec) | ETtoday / UDN / LTN / TVBS via domain search (B) | 1 | 0 | 0 | pending |
+| 2026-W51 (15 Dec) | Japanese pattern / J-CAST (B) | 3 | 0 | 0 | pending |
+| 2026-W51 (15 Dec) | English pattern searches (B) | 3 | 0 | 0 | pending |
+| 2026-W51 (15 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |

@@ -1,0 +1,24 @@
+{
+ "round": "15 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-15-B-1",
+   "sort": 2026121598,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "This month (late Nov 2026)",
+   "evidence": "Medium",
+   "headline": "A tourist told his followers he paid €36 for a plain pizza in Santa's home town. Then the city's top politician posted the receipt: €13.80.",
+   "what": "A travel influencer posted a TikTok saying he paid €36 for a pizza at the Kotipizza on Koskikatu in Rovaniemi, Finnish Lapland. Kaleva says it was an ordinary margherita. The outlet is run by a local couple who live off it, city council chairman Eemeli Kajula said.",
+   "twist": "Kajula answered on TikTok with the receipt: €13.80. Then he ordered what a real €36 pizza looks like, piled with toppings. The influencer deleted the video and apologised to the restaurant (Dexerto). Sales impact on the pizzeria unknown.",
+   "why": "A rip-off accusation in Santa's town, shut down in one receipt, and then a €36 pizza you have to see.",
+   "result": "Influencer's video deleted and apology to the restaurant (reported via Dexerto). Pizzeria sales impact unknown.",
+   "dates": "Influencer post and the politician's reply about late Nov 2026 (exact dates unknown); coverage about 30 Nov 2026.",
+   "proof": [
+    {"label": "Dexerto", "url": "https://www.dexerto.com/entertainment/politician-calls-out-travel-influencer-for-lying-about-the-price-of-his-pizza-on-tiktok-3431986"},
+    {"label": "Kaleva (Finnish)", "url": "https://www.kaleva.fi/rovaniemelainen-pitsayrittaja-paatyi-somekohun-koh/13780834"}
+   ],
+   "note": "Entertainment 7 · Narrative 7 · Business 7 · Evidence 7 · Freshness 8. The business itself didn't act; the politician did. Original footage not found (TikTok unreachable here); look on Kajula's TikTok."
+  }
+ ]
+}
