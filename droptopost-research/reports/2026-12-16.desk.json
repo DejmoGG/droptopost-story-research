@@ -1,0 +1,42 @@
+{
+ "round": "16 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-16-B-1",
+   "sort": 2026121698,
+   "tier": "candidate",
+   "score": 8,
+   "freshness": "Breaking (sentenced 14 Dec 2026)",
+   "evidence": "High",
+   "headline": "A food-stall owner put a S$1,000 bounty on a 16-year-old for a bad review. He had the wrong kid. The court just ordered him to pay that kid S$1,000.",
+   "what": "A teenager commented during Ministry of Spud's TikTok livestream that the potatoes weren't tasty, and a refund dispute followed at the Singapore pop-up stall. Days later the teen's friend posted a critical TikTok review. Co-owner Abdul Khalil bin Abdul Mohsen, 39, blamed the first teen and offered S$1,000 on TikTok and Instagram to anyone who could bring him the boy, plus S$500 for his parents' number.",
+   "twist": "The friend who actually wrote the review deleted it and apologised, but the owner kept going because the boy hadn't appeared on camera. TikTok removed the bounty post after about 15 minutes. On 14 Dec 2026 he was jailed 10 days and ordered to pay the teen S$1,000, the same as his bounty. A TikTok account in the stall's name apologised; the stall kept advertising December pop-ups.",
+   "why": "A bounty on a child over potatoes, the wrong child, and a sentence that hands the boy the exact bounty money.",
+   "result": "Co-owner jailed 10 days, S$1,000 compensation (verified, court reporting by AsiaOne, Mothership, Stomp, MustShareNews). Effect on stall sales unknown.",
+   "dates": "Livestream and refund dispute Nov 2025; critical review about 21 Nov 2025; sentenced 14 Dec 2026.",
+   "proof": [
+    {
+     "label": "Mothership",
+     "url": "https://mothership.sg/2026/12/ministry-of-spud-owner-jailed/"
+    },
+    {
+     "label": "AsiaOne",
+     "url": "https://www.asiaone.com/singapore/ministry-of-spud-jail-doxxing-teen-customer-bad-review"
+    },
+    {
+     "label": "Stomp",
+     "url": "https://www.stomp.sg/trending-now/ministry-spud-co-owner-doxxes-teen-and-offers-1000-reward-his-details-after-negative-review-jailed"
+    },
+    {
+     "label": "MustShareNews",
+     "url": "https://mustsharenews.com/stall-owner-doxxing-teen/"
+    },
+    {
+     "label": "Stall's TikTok (@ministryofspud01)",
+     "url": "https://www.tiktok.com/@ministryofspud01?lang=en"
+    }
+   ],
+   "note": "Entertainment 8 · Narrative 8 · Business 8 · Evidence 8 · Freshness 8. Not a pick only because the bounty post was removed and no copy was found; the stall's apology video would be the footage to look for. Same family as The Local Scoop (owner 8.5). The court bars identifying the boy."
+  }
+ ]
+}

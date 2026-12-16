@@ -193,3 +193,10 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W51 (15 Dec) | Japanese pattern / J-CAST (B) | 3 | 0 | 0 | pending |
 | 2026-W51 (15 Dec) | English pattern searches (B) | 3 | 0 | 0 | pending |
 | 2026-W51 (15 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W51 (16 Dec) | Mothership via domain search (B) | 5 | 1 | 0 | pending |
+| 2026-W51 (16 Dec) | WikiTree / Nate / Asiae (B) | 4 | 0 | 0 | pending |
+| 2026-W51 (16 Dec) | J-CAST / coki (Japanese pattern) (B) | 3 | 0 | 0 | pending |
+| 2026-W51 (16 Dec) | The Paper / china.com (Chinese pattern) (B) | 2 | 0 | 0 | pending |
+| 2026-W51 (16 Dec) | Dexerto / Today / SFGATE / NBC via domain search (B) | 1 | 0 | 0 | pending |
+| 2026-W51 (16 Dec) | English pattern searches (B) | 5 | 0 | 0 | pending |
+| 2026-W51 (16 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |

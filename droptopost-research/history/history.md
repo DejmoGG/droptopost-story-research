@@ -97,6 +97,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-14-B-1 | 2026-12-14 | B | Taiwan beef-noodle kit brand sold via YouTuber group-buys stops; owner unreachable; suppliers at factory, police called | 藍海饌 (Lan Hai Zhuan), 張哲銘 (Chang Che-ming), Joeman, 蔡阿嘎, 狄志為 | 2026-12-11 → 12-12 | new |
 | 2026-12-14-B-2 | 2026-12-14 | B | YouTuber's Osaka café loses grandmother's name: someone filed the same trademark one day earlier | 喫茶レイ (Kissa Ray), Ryucrew (関西弁CA) | 2026-05 → 12-10 | new |
 | 2026-12-15-B-1 | 2026-12-15 | B | Influencer claims €36 margherita in Rovaniemi; council chairman posts €13.80 receipt, orders a real €36 pizza; influencer apologises | Kotipizza Koskikatu (Rovaniemi), Eemeli Kajula | ~2026-11 late | new |
+| 2026-12-16-B-1 | 2026-12-16 | S$1,000 TikTok bounty on a 16-year-old wrongly blamed for a bad review; owner jailed 10 days, ordered to pay the teen S$1,000 | Ministry of Spud, Abdul Khalil bin Abdul Mohsen | 2025-11 → 2026-12-14 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -145,3 +146,8 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-15 | Koyasan shukubo Spanish influencer | business bystander |
 | 2026-12-15 | SUSURU "close this shop" skit | creator controversy |
 | 2026-12-15 | Mobile AL boutique shoplifting video | crime-wave type |
+| 2026-12-16 | Hoshino Coffee pancake apology | chain, one outlet |
+| 2026-12-16 | Delaware wedding venue cease-and-desist | nothing happened yet; pool |
+| 2026-12-16 | Chengdu noodle shop 'owner is scared' closure | Mo's Chicken formula, older |
+| 2026-12-16 | Paris Baguette part-timer rap | Isaac Toast copycat |
+| 2026-12-16 | Jeon Hyun-moo noodle-shop apology | celebrity, bystander |
