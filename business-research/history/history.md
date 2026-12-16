@@ -138,6 +138,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-15-A1-2 | 2026-12-15 | A1 | Ex-Kakao Brain CEO indicted in custody; investors say ₩9bn of AI startup's ₩10bn seed went on gambling and loans | Kim Il-doo, Open Research, Kakao Brain | 2026-09 → 2026-11-06 | new |
 | 2026-12-15-A1-3 | 2026-12-15 | A1 | Malaysian gold-shop chain's 'no-risk' gold scheme: 29 outlets raided, less gold in vaults than handed over, influencer arrested | Kedai Emas Sri Semantan, Bank Negara Malaysia | ~2025-12 → 2026-12-15 | new |
 | 2026-12-15-A3-1 | 2026-12-15 | A3 | Second-hand platform closes its free marketplace, earns ¥20bn+ inspecting and reselling goods; HK IPO planned | Zhuanzhuan, Beijing Zhuanzhuan Spirit Technology, Huang Wei | 2025-09 → 2026-11 | new |
+| 2026-12-16-A1-1 | 2026-12-16 | A1 | Tax-startup founder claimed to be a CPA (never was); revenue allegedly inflated ~900x; $13.3M from VCs paid for Anguilla wedding; arrested boarding a cruise | Shiloh Luckey, ComplYant | ~2020 → 2026-09 indictment | new |
+| 2026-12-16-A1-2 | 2026-12-16 | A1 | 'Forex fund' started at 15; slides showed $3K → $88M AUM; prosecutors say no trades, $5M+ from 70+ investors; arrested at 20 | Hector Lopez-Agudelo, ShiShi Trade Group | 2022-09 → 2026-12-09 | new |
+| 2026-12-16-A1-3 | 2026-12-16 | A1 | TV real-estate auction expert with YouTube channel and academy allegedly took ~₩40bn from ~200 investors, many his students | unnamed lecturer 'A' (Korean auction academy) | 2019-01 → 2026-11-03 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -226,3 +229,10 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-15 | Hector Lopez Agudelo SEC ($5M) | small, familiar type |
 | 2026-12-15 | Seongnam online-mall CEO (₩1.1bn) | small, no named protagonist |
 | 2026-12-15 | Tanboer HK debut | result not indexed; plain apparel maker |
+| 2026-12-16 | EDTX $139M bond-trading indictment (5 defendants) | names not confirmable; re-check |
+| 2026-12-16 | SDNY $400M Manhattan real-estate financier | not confirmable; re-check |
+| 2026-12-16 | Character.AI sale order (UPDATE check) | no sale order reported |
+| 2026-12-16 | Kedai Emas Sri Semantan charges (UPDATE check) | no charges yet |
+| 2026-12-16 | Rogo / Cognition / ClickHouse / Perplexity rounds | routine funding news |
+| 2026-12-16 | Hefei Kuxin, Yuen Kee Food HK debuts | no striking mechanism |
+| 2026-12-16 | St. Francis (Kansas) nonprofit CEO sentenced | local, $5M |
