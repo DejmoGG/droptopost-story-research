@@ -141,6 +141,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-16-A1-1 | 2026-12-16 | A1 | Tax-startup founder claimed to be a CPA (never was); revenue allegedly inflated ~900x; $13.3M from VCs paid for Anguilla wedding; arrested boarding a cruise | Shiloh Luckey, ComplYant | ~2020 → 2026-09 indictment | new |
 | 2026-12-16-A1-2 | 2026-12-16 | A1 | 'Forex fund' started at 15; slides showed $3K → $88M AUM; prosecutors say no trades, $5M+ from 70+ investors; arrested at 20 | Hector Lopez-Agudelo, ShiShi Trade Group | 2022-09 → 2026-12-09 | new |
 | 2026-12-16-A1-3 | 2026-12-16 | A1 | TV real-estate auction expert with YouTube channel and academy allegedly took ~₩40bn from ~200 investors, many his students | unnamed lecturer 'A' (Korean auction academy) | 2019-01 → 2026-11-03 | new |
+| 2026-12-17-A1-1 | 2026-12-17 | A1 | Car buy-to-let scheme raised ~£88M; investors' money not backed by the promised cars; jets, Bentley; two directors convicted | Buy2Let Cars, Raedex Consortium, PayGo Cars, Reginald Larry-Cole, Scott Martin | 2012–2021 → 2026-12-14 | new |
+| 2026-12-17-A1-2 | 2026-12-17 | A1 | WH Smith's 'accounting error' (~£30M overstated US profit, shares ~−40%, CEO quit) becomes US fraud charges against two ex-North America execs; company not charged after self-reporting | WH Smith, WH Smith North America, Kevin Gotthard, Stuart Michell, Carl Cowling | 2023 → 2025-08 → 2026-12-15 | new |
+| 2026-12-17-A1-3 | 2026-12-17 | A1 | Manhattan tower developer charged with racketeering: forged documents and fake guarantees allegedly took $400M+ from investors | SMI-USA, Jia Ju 'Tom' Tao, Knights Genesis | ? → 2026-12-14 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -236,3 +239,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-16 | Rogo / Cognition / ClickHouse / Perplexity rounds | routine funding news |
 | 2026-12-16 | Hefei Kuxin, Yuen Kee Food HK debuts | no striking mechanism |
 | 2026-12-16 | St. Francis (Kansas) nonprofit CEO sentenced | local, $5M |
+| 2026-12-17 | EDTX $139M bond-trading (re-check) | only older SEC civil judgment found; dropped |
+| 2026-12-17 | Partners Group / Grizzly short report | routine, −5% |
+| 2026-12-17 | ERock / AppLovin short reports | routine |
+| 2026-12-17 | Kedai Emas Sri Semantan (UPDATE check) | more arrests, no charges yet |
+| 2026-12-17 | Atomberg IPO | loss-making plain listing |
+| 2026-12-17 | Exa / Perplexity / Rogo rounds | routine funding news |
