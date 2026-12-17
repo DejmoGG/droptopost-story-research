@@ -1,0 +1,79 @@
+{
+ "round": "17 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-17-B-1",
+   "sort": 2026121798,
+   "tier": "candidate",
+   "score": 7.5,
+   "freshness": "This month (23–24 Nov 2026)",
+   "evidence": "Medium-High",
+   "headline": "One unverified post said the owner's husband worked for ICE. The next day her baristas walked out. The day after that, her coffee shop was permanently closed.",
+   "what": "Tasa Coffee Roasters, a Latino-focused café in Chicago's West Humboldt Park, was hit by social media posts alleging that owner Jackie Marquez's husband works for ICE. Boycott calls spread, the baristas walked out on 23 Nov, and a 'permanently closed' sign went up on 24 Nov.",
+   "twist": "No outlet could confirm the claim; the couple neither confirmed nor denied it. Marquez said she is the sole owner and disagrees with current immigration policy, and asked people not to blame her staff. The shop was vandalised with eggs. A 2025 TV interview had shown the couple as co-owners.",
+   "why": "A neighbourhood café gone in two days over a rumour about the owner's husband, and nobody can say whether it was true.",
+   "result": "Closed (verified, Sun-Times, WBEZ, Fox 32, Daily Coffee News). The ICE claim is unverified.",
+   "dates": "Posts about 22–23 Nov 2026; walkout 23 Nov; closed 24 Nov; latest coverage 25 Nov.",
+   "proof": [
+    {
+     "label": "Chicago Sun-Times (allegation)",
+     "url": "https://chicago.suntimes.com/immigration/2026/11/23/tasa-coffee-roaster-west-humboldt-immigration-ice-dhs-social-media-worker-walkout"
+    },
+    {
+     "label": "Chicago Sun-Times (closed)",
+     "url": "https://chicago.suntimes.com/food-drink/2026/11/24/tasa-coffee-roasters-west-humboldt-park-permanently-closed-ice"
+    },
+    {
+     "label": "WBEZ",
+     "url": "https://www.wbez.org/food-drink/2026/11/24/tasa-coffee-roasters-west-humboldt-park-permanently-closed-ice"
+    },
+    {
+     "label": "Fox 32",
+     "url": "https://fox32chicago.com/news/chicago-coffee-shop-closes-after-boycott-calls-over-ice-allegations"
+    },
+    {
+     "label": "Daily Coffee News",
+     "url": "https://dailycoffeenews.com/2026/11/25/chicago-specialty-coffee-shop-closes-amid-alleged-ice-connection/"
+    }
+   ],
+   "note": "Entertainment 7 · Narrative 7 · Business 8 · Evidence 7 · Freshness 7. Politically charged: never present the ICE claim as true. Original trigger post not found (platforms blocked from this machine)."
+  },
+  {
+   "id": "2026-12-17-B-2",
+   "sort": 2026121797,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "Last 90 days (20–23 Nov 2026)",
+   "evidence": "High",
+   "headline": "A million-follower livestreamer cut open 181 jin of apples to sell them on camera. She was in the wrong orchard. The farmer found out by scrolling short videos.",
+   "what": "The livestream account 'Mum's Orchard' was invited by grower Chang to stream from his orchard in Sayu town, Zhaotong, Yunnan. Chang didn't show up, and the streamer walked into neighbour Chen's orchard and cut apples on camera. Chen recognised his trees in a short video, posted his own clip on 20 Nov and called the police; officials weighed 181 jin of damaged apples.",
+   "twist": "Chen says the streamer first offered only 6,000 yuan. An unrelated small shop with the same name, run by Zhao Feiyan and her apple-farming mother, was flooded with abuse; she refused to rename it and added 'not the orchard-trespassing one' to the name. On 22 Nov the operator apologised in person and paid compensation; the town called it a mistaken entry.",
+   "why": "Selling apples live from someone else's trees, with the owner watching it on his phone.",
+   "result": "Compensation paid (amount unknown); 181 jin damaged (official notice). Sales effects unknown.",
+   "dates": "Stream about mid-Nov 2026; farmer's video 20 Nov; settlement 22 Nov; official notice 23 Nov.",
+   "proof": [
+    {
+     "label": "Sina (official notice)",
+     "url": "https://news.sina.cn/2026-11-23/detail-inizskhn2326718.d.html"
+    },
+    {
+     "label": "Guangming Online",
+     "url": "https://m.gmw.cn/2026-11/23/content_1304588518.htm"
+    },
+    {
+     "label": "Beijing News",
+     "url": "https://m.bjnews.com.cn/detail/1795416563169314.html"
+    },
+    {
+     "label": "The Paper (same-name shop)",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34538948"
+    },
+    {
+     "label": "Yicai news video",
+     "url": "https://www.yicai.com/video/103450161.html"
+    }
+   ],
+   "note": "Entertainment 7 · Narrative 7 · Business 7 · Evidence 8 · Freshness 6. Official finding is a mistaken entry, not deliberate trespass. Original stream clip not found."
+  }
+ ]
+}

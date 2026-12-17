@@ -200,3 +200,10 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W51 (16 Dec) | Dexerto / Today / SFGATE / NBC via domain search (B) | 1 | 0 | 0 | pending |
 | 2026-W51 (16 Dec) | English pattern searches (B) | 5 | 0 | 0 | pending |
 | 2026-W51 (16 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W51 (17 Dec) | Today / CBS / SFGATE / Dexerto via domain search (B) | 4 | 1 | 0 | pending |
+| 2026-W51 (17 Dec) | The Paper / Sina / ifeng / ctdsb (Chinese pattern) (B) | 4 | 1 | 0 | pending |
+| 2026-W51 (17 Dec) | J-CAST (B) | 3 | 0 | 0 | pending |
+| 2026-W51 (17 Dec) | WikiTree / Nate (B) | 2 | 0 | 0 | pending |
+| 2026-W51 (17 Dec) | Mothership / Malay Mail / AsiaOne / HK01 (B) | 1 | 0 | 0 | pending |
+| 2026-W51 (17 Dec) | English pattern searches (B) | 3 | 0 | 0 | pending |
+| 2026-W51 (17 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
