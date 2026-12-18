@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-17](business-research/reports/2026-12-17.md) (3 stories · A1: Buy2Let Cars bosses convicted over £88M car-leasing scheme · WH Smith 'accounting error' becomes US fraud charges against two ex-North America execs · SMI-USA's Tom Tao charged in alleged $400M Manhattan tower fraud · A2 and A3 empty)
-- **Report B — DropToPost audience:** [2026-12-17](droptopost-research/reports/2026-12-17.md) (**No pick today** · 2 candidates: Chicago café closed within ~48 h of unverified ICE posts (7.5) · livestreamer cut apples in the wrong orchard, same-name shop abused (7))
+- **Report A — Business & investment:** [2026-12-18](business-research/reports/2026-12-18.md) (3 stories · A1: motocross champions' agent convicted over 'Jettson Donuts' transfers · Steve Smith-backed Bamboo app freezes, 10,579 customers now unsecured creditors · San Antonio CEO gets max 20 years for $69.5M Ponzi · A2 and A3 empty)
+- **Report B — DropToPost audience:** [2026-12-18](droptopost-research/reports/2026-12-18.md) (**No pick today** · 0 candidates: nothing reached 7)
 
 ## All reports
 - [Report A archive](business-research/reports/)
