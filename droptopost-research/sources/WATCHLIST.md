@@ -207,3 +207,11 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W51 (17 Dec) | Mothership / Malay Mail / AsiaOne / HK01 (B) | 1 | 0 | 0 | pending |
 | 2026-W51 (17 Dec) | English pattern searches (B) | 3 | 0 | 0 | pending |
 | 2026-W51 (17 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W51 (18 Dec) | Mothership (B) | 2 | 0 | 0 | |
+| 2026-W51 (18 Dec) | Dexerto / Inc. / Today / NBC / SFGATE via search (B) | 4 | 0 | 0 | |
+| 2026-W51 (18 Dec) | SCMP (B) | 2 | 0 | 0 | |
+| 2026-W51 (18 Dec) | J-CAST / hashout / DIME (B) | 2 | 0 | 0 | |
+| 2026-W51 (18 Dec) | udn / ETtoday / World Journal (B) | 1 | 0 | 0 | |
+| 2026-W51 (18 Dec) | WikiTree / Korean pattern (B) | 1 | 0 | 0 | |
+| 2026-W51 (18 Dec) | English pattern searches (B) | 6 | 0 | 0 | |
+| 2026-W51 (18 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |

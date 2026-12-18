@@ -159,3 +159,10 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-17 | Zhang Liang malatang same-name partnership | needs celebrity context |
 | 2026-12-17 | Kwai Fong yarn shop farewell rush | feel-good |
 | 2026-12-17 | Kenosha bar racist share / PortSwigger CEO post | ordinary backlash |
+| 2026-12-18 | Singapore stall fake food bloggers (~S$1,000) | small, no turn |
+| 2026-12-18 | Pura Vida Coffee Bar refuses TikTok reviewer | review → support formula |
+| 2026-12-18 | Ray Valentine Florals wrong-name hate | wrong-target formula, date unclear |
+| 2026-12-18 | Winchester grotto fake Santa / Lumina Sky drone show | year unconfirmed, type already shown |
+| 2026-12-18 | Dogar Motors owner apology | one outlet, unverifiable |
+| 2026-12-18 | The Farmer's Wife $22 grilled cheese closure | ~11 months old |
+| 2026-12-18 | Sweet Boutique anti-ICE cookies | 11 months old, political |
