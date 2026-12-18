@@ -144,6 +144,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-17-A1-1 | 2026-12-17 | A1 | Car buy-to-let scheme raised ~£88M; investors' money not backed by the promised cars; jets, Bentley; two directors convicted | Buy2Let Cars, Raedex Consortium, PayGo Cars, Reginald Larry-Cole, Scott Martin | 2012–2021 → 2026-12-14 | new |
 | 2026-12-17-A1-2 | 2026-12-17 | A1 | WH Smith's 'accounting error' (~£30M overstated US profit, shares ~−40%, CEO quit) becomes US fraud charges against two ex-North America execs; company not charged after self-reporting | WH Smith, WH Smith North America, Kevin Gotthard, Stuart Michell, Carl Cowling | 2023 → 2025-08 → 2026-12-15 | new |
 | 2026-12-17-A1-3 | 2026-12-17 | A1 | Manhattan tower developer charged with racketeering: forged documents and fake guarantees allegedly took $400M+ from investors | SMI-USA, Jia Ju 'Tom' Tao, Knights Genesis | ? → 2026-12-14 | new |
+| 2026-12-18-A1-1 | 2026-12-18 | A1 | Motocross champions' agent routed their money through 'Jettson Donuts' LLCs; jury convicts in under an hour | Lucas Mirtl, Jett Lawrence, Hunter Lawrence, Jettson Donuts LLC | 2024 → 2026-12-17 | new |
+| 2026-12-18-A1-2 | 2026-12-18 | A1 | Steve Smith-backed crypto/gold app freezes; 10,579 customers told they're unsecured creditors, ~A$28.3M at stake | Bamboo, Bamboo 61, Steve Smith, FTI Consulting | 2026-12-11 | new |
+| 2026-12-18-A1-3 | 2026-12-18 | A1 | Real-estate CEO's $69.5M Ponzi (345 investors, 17 offerings) gets statutory-max 20 years; ~$8.8M recovered | Devin Elder, DJE Texas Management Group | 2023-01 → 2026-12-16 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -245,3 +248,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-17 | Kedai Emas Sri Semantan (UPDATE check) | more arrests, no charges yet |
 | 2026-12-17 | Atomberg IPO | loss-making plain listing |
 | 2026-12-17 | Exa / Perplexity / Rogo rounds | routine funding news |
+| 2026-12-18 | Yuen Kee / Yuanji Dumpling HK IPO | standard franchise model, flat debut |
+| 2026-12-18 | Rewrite (Japan) ¥1 homes | 20–30 properties a year, too small |
+| 2026-12-18 | Cluely ARR retraction | March 2026, outside window |
+| 2026-12-18 | India ED ₹670 crore investment fraud probe | no protagonist, no arrest |
+| 2026-12-18 | Banco Master first charge | still not confirmed |
