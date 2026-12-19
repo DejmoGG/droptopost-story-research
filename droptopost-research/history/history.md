@@ -100,6 +100,8 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-16-B-1 | 2026-12-16 | B | S$1,000 TikTok bounty on a 16-year-old wrongly blamed for a bad review; owner jailed 10 days, ordered to pay the teen S$1,000 | Ministry of Spud, Abdul Khalil bin Abdul Mohsen | 2025-11 → 2026-12-14 | new |
 | 2026-12-17-B-1 | 2026-12-17 | B | Unverified posts say café owner's husband works for ICE; baristas walk out; shop 'permanently closed' within ~48 h | Tasa Coffee Roasters, Jackie Marquez (West Humboldt Park, Chicago) | 2026-11-23 → 24 | new |
 | 2026-12-17-B-2 | 2026-12-17 | B | Million-follower livestreamer cuts 181 jin of apples in the wrong orchard; farmer spots it on short video; same-name shop abused | 妈妈的果园 (Mum's Orchard), Zhao Feiyan, Sayu town (Zhaotong, Yunnan) | 2026-11-20 → 23 | new |
+| 2026-12-19-B-1 | 2026-12-19 | B | Restaurant fakes its own food-truck theft for a gift-card promo; Santa 'bodycam' reveal; police had no report; owners apologise | Ekiben, Steve Chu, Ephrem Abebe (Baltimore) | mid-Dec → 2026-12-17 | new |
+| 2026-12-19-B-2 | 2026-12-19 | B | Kumamoto crab izakaya bans Singaporeans over one cancelled booking; owner urges one-star reviews, wants to be lowest-rated in Japan | Taishu Kani Sakaba (Kumamoto) | 2026-12-14 → 18 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -166,3 +168,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-18 | Dogar Motors owner apology | one outlet, unverifiable |
 | 2026-12-18 | The Farmer's Wife $22 grilled cheese closure | ~11 months old |
 | 2026-12-18 | Sweet Boutique anti-ICE cookies | 11 months old, political |
+| 2026-12-19 | Keelung 30-second roast-chicken challenge review-bomb | range rule (3rd food), no payoff |
+| 2026-12-19 | Coloring Your Own TikTok clones | no turn/ending |
+| 2026-12-19 | 虎噗食多 'elderly mochi' joke → Google 'closed' | political decoding, unconfirmed |
+| 2026-12-19 | Leshan 鬼整鱼 closes Mondays | famous-overnight formula |

@@ -1,0 +1,46 @@
+{
+ "round": "19 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-19-B-1",
+   "sort": 2026121998,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "Recent (mid-Dec 2026)",
+   "evidence": "High",
+   "headline": "A restaurant said its food truck was stolen and asked the city to help find it. The thief in the 'bodycam' recovery video was Santa, and the police had no report.",
+   "what": "Ekiben, a Baltimore Asian-fusion mini-chain, posted footage of its food truck being driven off and promised gift cards for tips. People sent tips and searched. A 'bodycam' recovery video then revealed Santa as the thief: a stunt to sell holiday gift cards.",
+   "twist": "Baltimore police told FOX45 they had no record of the theft, and critics recalled that 22 Baltimore businesses, including Ekiben's own Fort Avenue store, were really burglarised on 1 Dec. Co-founders Steve Chu and Ephrem Abebe apologised: 'We won't joke like that again.'",
+   "why": "A city searched for a stolen truck that was never stolen.",
+   "result": "Public apology (verified by several local TV outlets). Gift-card sales from the stunt unknown.",
+   "dates": "Stunt mid-Dec 2026; apology reported 16-17 Dec 2026.",
+   "proof": [
+    {"label": "CBS Baltimore", "url": "https://www.cbsnews.com/baltimore/news/baltimores-ekiben-apologizes-after-fake-food-truck-theft-stunt-sparks-backlash/"},
+    {"label": "FOX45", "url": "https://foxbaltimore.com/news/local/baltimore-ekiben-restaurant-food-truck-theft-stunt"},
+    {"label": "WMAR", "url": "https://wmar2news.com/news/region/baltimore-city/ekiben-after-social-media-stunt-dec-17-2026"},
+    {"label": "Baltimore Fishbowl", "url": "https://baltimorefishbowl.com/stories/ekibens-food-truck-not-stolen-after-all-business-posts-video-recovering-vehicle-from-unusual-suspect/"}
+   ],
+   "note": "Entertainment 7 · Narrative 6 · Business 8 · Evidence 8 · Freshness 10. Candidate, not a pick: no payoff beyond an apology. A faked version of the KitKat theft shape. Original Instagram videos not opened (blocked)."
+  },
+  {
+   "id": "2026-12-19-B-2",
+   "sort": 2026121997,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "Recent (14-18 Dec 2026)",
+   "evidence": "Medium",
+   "headline": "A Japanese crab restaurant banned Singaporeans over one cancelled booking. When the one-star reviews came, the owner asked for more.",
+   "what": "On 14 Dec the owner of Taishu Kani Sakaba in Kumamoto posted a handwritten Instagram notice adding Singapore to the nationalities he won't serve (China, Taiwan and Malaysia were already banned), after a group of four cancelled a 7pm booking at 6pm with the crab already prepared.",
+   "twist": "He had earlier praised six well-mannered Singaporeans who made him reconsider. As one-star reviews poured in, he argued back on Google, urged more, and said he would like to be the lowest-rated restaurant in Japan.",
+   "why": "The internet's punishment is exactly what he says he wants.",
+   "result": "Unknown: no closure or policy change reported; reports differ on whether the post was removed.",
+   "dates": "Post 14 Dec 2026; coverage 16-18 Dec 2026.",
+   "proof": [
+    {"label": "Mothership", "url": "https://mothership.sg/2026/12/japan-restaurant-ban-singaporeans/"},
+    {"label": "Malay Mail", "url": "https://www.malaymail.com/news/singapore/2026/12/18/malaysians-already-banned-singaporeans-now-unwelcome-at-crab-restaurant-in-japan/247626"},
+    {"label": "Liberty Times", "url": "https://news.ltn.com.tw/news/world/breakingnews/5676132"}
+   ],
+   "note": "Entertainment 7 · Narrative 7 · Business 6 · Evidence 7 · Freshness 10. Candidate, not a pick: no ending yet. A nationality ban is discrimination; handle with care. No Japanese-language report found."
+  }
+ ]
+}

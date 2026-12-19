@@ -215,3 +215,11 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W51 (18 Dec) | WikiTree / Korean pattern (B) | 1 | 0 | 0 | |
 | 2026-W51 (18 Dec) | English pattern searches (B) | 6 | 0 | 0 | |
 | 2026-W51 (18 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W51 (19 Dec) | Mothership (B) | 2 | 1 (B-2) | 0 | |
+| 2026-W51 (19 Dec) | Today / Dexerto / SFGATE / CBS local (B) | 4 | 1 (B-1) | 0 | |
+| 2026-W51 (19 Dec) | ETtoday / udn / LTN / TVBS (B) | 4 | 0 | 0 | |
+| 2026-W51 (19 Dec) | J-CAST / Yahoo Japan (B) | 3 | 0 | 0 | |
+| 2026-W51 (19 Dec) | Chinese pattern (163 / ifeng) (B) | 1 | 0 | 0 | |
+| 2026-W51 (19 Dec) | Korean pattern (Nate / Newsis) (B) | 4 | 0 | 0 | |
+| 2026-W51 (19 Dec) | English pattern searches (B) | 5 | 0 | 0 | |
+| 2026-W51 (19 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
