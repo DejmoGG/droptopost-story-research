@@ -147,6 +147,11 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-18-A1-1 | 2026-12-18 | A1 | Motocross champions' agent routed their money through 'Jettson Donuts' LLCs; jury convicts in under an hour | Lucas Mirtl, Jett Lawrence, Hunter Lawrence, Jettson Donuts LLC | 2024 → 2026-12-17 | new |
 | 2026-12-18-A1-2 | 2026-12-18 | A1 | Steve Smith-backed crypto/gold app freezes; 10,579 customers told they're unsecured creditors, ~A$28.3M at stake | Bamboo, Bamboo 61, Steve Smith, FTI Consulting | 2026-12-11 | new |
 | 2026-12-18-A1-3 | 2026-12-18 | A1 | Real-estate CEO's $69.5M Ponzi (345 investors, 17 offerings) gets statutory-max 20 years; ~$8.8M recovered | Devin Elder, DJE Texas Management Group | 2023-01 → 2026-12-16 | new |
+| 2026-12-19-A1-1 | 2026-12-19 | A1 | HEX/PulseChain founder detained in Istanbul on Finnish Red Notice (tax fraud, assault); Turkey reports $7.15M cash, six cold wallets seized | Richard Heart, Richard James Schueler, HEX, PulseChain | 2026-10-14 | new |
+| 2026-12-19-A1-2 | 2026-12-19 | A1 | Fnatic sold out of administration in pre-pack (founder in buying group); ~3,600–4,000 crowdfunding fans told shares worth zero | Fnatic, Sannpa, Sam Mathews, Bootstrap Europe, Crowdcube, Anna Baumann | 2026-12-14 → 16 | new |
+| 2026-12-19-A1-3 | 2026-12-19 | A1 | Tim Hortons Mexico boss, ex-Oaxaca comptroller, arrested over alleged 500M-peso credit-union fraud | Juan José Gutiérrez Chapa, Tim Hortons México, Unión de Crédito Concreces | 2015–2021 → 2026-12-03 | new |
+| 2026-12-19-A2-1 | 2026-12-19 | A2 | 16-year-old's all-nighter AI video app takes $22,700 in a day, $94,400 total, now ~$400/day | Evan Coxon, Jack Heuser, Ride FX | 2026-09-27 → 2026-12-12 | new |
+| 2026-12-19-A3-1 | 2026-12-19 | A3 | Pays people to record chores in sensor gloves, sells data to robot labs; >$100M run-rate, $1.4B two months after Series B | Mecka AI, Sequoia | 2026-10 → 2026-12-08 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -253,3 +258,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-18 | Cluely ARR retraction | March 2026, outside window |
 | 2026-12-18 | India ED ₹670 crore investment fraud probe | no protagonist, no arrest |
 | 2026-12-18 | Banco Master first charge | still not confirmed |
+| 2026-12-19 | Europol 100-server trading-scam takedown | no protagonist, Nov |
+| 2026-12-19 | MTU ex-president arrest (Japan, ¥1.6bn) | May 2026, outside window |
+| 2026-12-19 | Cognition / Ramp / Eon mega-rounds | industry news, no mechanism |
+| 2026-12-19 | Raphe mPhibr unicorn | model not described |
+| 2026-12-19 | Sudheesh Nambiar Telegram plea; SDNY CFO 30 months | routine |
