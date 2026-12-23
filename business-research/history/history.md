@@ -152,6 +152,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-19-A1-3 | 2026-12-19 | A1 | Tim Hortons Mexico boss, ex-Oaxaca comptroller, arrested over alleged 500M-peso credit-union fraud | Juan José Gutiérrez Chapa, Tim Hortons México, Unión de Crédito Concreces | 2015–2021 → 2026-12-03 | new |
 | 2026-12-19-A2-1 | 2026-12-19 | A2 | 16-year-old's all-nighter AI video app takes $22,700 in a day, $94,400 total, now ~$400/day | Evan Coxon, Jack Heuser, Ride FX | 2026-09-27 → 2026-12-12 | new |
 | 2026-12-19-A3-1 | 2026-12-19 | A3 | Pays people to record chores in sensor gloves, sells data to robot labs; >$100M run-rate, $1.4B two months after Series B | Mecka AI, Sequoia | 2026-10 → 2026-12-08 | new |
+| 2026-12-23-A1-1 | 2026-12-23 | A1 | SFO raids parcel firm's HQ, arrests two over alleged parcel 'misbanding' that underpaid couriers; first public failure-to-prevent-fraud probe | Evri, Serious Fraud Office | 2026-12-16 → 17 | new |
+| 2026-12-23-A1-2 | 2026-12-23 | A1 | ADU builder took money from ~150 clients, built <50; CEO indicted, clients allegedly told to certify unfinished units complete | Multitaskr, Jose Frausto | 2024 → 2026-12-11 | new |
+| 2026-12-23-A3-1 | 2026-12-23 | A3 | $11M-seed AI voice-recorder startup: 600K devices, $200M run-rate, hardware as subscription funnel | Pocket, Akshay Narisetti, Gabriel Dymowski | 2026-06 → 2026-12-17 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -263,3 +266,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-19 | Cognition / Ramp / Eon mega-rounds | industry news, no mechanism |
 | 2026-12-19 | Raphe mPhibr unicorn | model not described |
 | 2026-12-19 | Sudheesh Nambiar Telegram plea; SDNY CFO 30 months | routine |
+| 2026-12-23 | Eden Community 'Shinsoria' metaverse solicitation (¥3.6bn, 7 arrested) | unregistered-solicitation only, ~70 |
+| 2026-12-23 | Henry Paul Regan 15 yrs; Carol Tooley Hall | routine |
+| 2026-12-23 | Purely Elizabeth → Ferrero ~$850M | Aug 2026, outside window |
+| 2026-12-23 | Lemme ~$1bn sale | celebrity brand, no journey |
+| 2026-12-23 | Rogo / ClickHouse / Baseten / OOAK rounds | industry news |
