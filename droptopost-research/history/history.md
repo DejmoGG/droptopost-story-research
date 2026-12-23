@@ -102,6 +102,8 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-17-B-2 | 2026-12-17 | B | Million-follower livestreamer cuts 181 jin of apples in the wrong orchard; farmer spots it on short video; same-name shop abused | 妈妈的果园 (Mum's Orchard), Zhao Feiyan, Sayu town (Zhaotong, Yunnan) | 2026-11-20 → 23 | new |
 | 2026-12-19-B-1 | 2026-12-19 | B | Restaurant fakes its own food-truck theft for a gift-card promo; Santa 'bodycam' reveal; police had no report; owners apologise | Ekiben, Steve Chu, Ephrem Abebe (Baltimore) | mid-Dec → 2026-12-17 | new |
 | 2026-12-19-B-2 | 2026-12-19 | B | Kumamoto crab izakaya bans Singaporeans over one cancelled booking; owner urges one-star reviews, wants to be lowest-rated in Japan | Taishu Kani Sakaba (Kumamoto) | 2026-12-14 → 18 | new |
+| 2026-12-23-B-1 | 2026-12-23 | B | Hot-pot prankster (rice back in shared cooker, sauces mixed, five-star review); loss ~NT$5K → father pays NT$5M settlement in one transfer; cat donation; free-tasting promo | Yuanlin hot-pot chain store (Changhua, Taiwan), unnamed 30-year-old man | mid-Nov → 2026-12-22 | new |
+| 2026-12-23-B-2 | 2026-12-23 | B | Blogger's six 'swapped live prawns' videos (~3M plays); shop's CCTV; court orders year-long apology and ¥1 | Shantou seafood restaurant, blogger 谷某, Jinping District People's Court | 2026-02 → 2026-12-09 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -172,3 +174,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-19 | Coloring Your Own TikTok clones | no turn/ending |
 | 2026-12-19 | 虎噗食多 'elderly mochi' joke → Google 'closed' | political decoding, unconfirmed |
 | 2026-12-19 | Leshan 鬼整鱼 closes Mondays | famous-overnight formula |
+| 2026-12-23 | Last Bite (SG) fake food bloggers ~S$1K | ordinary, no turn |
+| 2026-12-23 | Shabu-yo crab buffet sold out / stock existed | big chain, ordinary |
+| 2026-12-23 | Chipotle grill reversal | giant chain |
+| 2026-12-23 | Chengdu noodle shop celebrity visit | bystander |

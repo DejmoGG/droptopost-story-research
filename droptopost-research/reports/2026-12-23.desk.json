@@ -1,0 +1,71 @@
+{
+ "round": "23 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-23-B-1",
+   "sort": 2026122398,
+   "tier": "candidate",
+   "score": 8,
+   "freshness": "Breaking (settlement 21-22 Dec 2026)",
+   "evidence": "Medium",
+   "headline": "A man poured his half-eaten rice back into a restaurant's shared rice cooker and left a five-star review. Five weeks later his father wired the restaurant NT$5 million.",
+   "what": "In mid-November a 30-year-old man at a hot-pot chain store in Yuanlin, Changhua (Taiwan) mixed all the self-service sauces together, tipped his eaten rice back into the shared rice cooker and stuffed a passion fruit down the toilet, then posted a five-star Google review. The shop threw out the sauce bar, put its loss at about NT$5,000 and called the police.",
+   "twist": "The man never apologised; his father negotiated. The shop raised its claim from about NT$800,000 to NT$5,000,000 (lost business, goodwill, AI CCTV costs; benchmarked on Japan's Sushiro case). The father signed on 21 Dec and paid the full NT$5M in one transfer the next day. The shop posted the receipt, donated to a cat-rescue group and promised a free-tasting event at its new store.",
+   "why": "The most expensive bowl of rice in Taiwan, paid by someone who didn't eat it.",
+   "result": "NT$5,000,000 settlement paid (LTN, SETN, ETtoday, Chinatimes, TVBS). Donation amount differs by outlet. Sales effect unknown.",
+   "dates": "Prank mid-Nov 2026; settlement 21 Dec; payment 22 Dec 2026.",
+   "proof": [
+    {
+     "label": "LTN (paid in one go)",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/5680811"
+    },
+    {
+     "label": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261223/3293203.htm"
+    },
+    {
+     "label": "SETN",
+     "url": "https://www.setn.com/news/1960105"
+    },
+    {
+     "label": "Chinatimes",
+     "url": "https://www.chinatimes.com/realtimenews/20261221001757-260405"
+    },
+    {
+     "label": "TVBS video",
+     "url": "https://news.tvbs.com.tw/local/4068483"
+    }
+   ],
+   "note": "Entertainment 8 · Narrative 8 · Business 7 · Evidence 7 · Freshness 10. Candidate, not a pick: the shop's own post and CCTV clip couldn't be opened, and the chain isn't named in what was read. Private individual: don't name or show the man."
+  },
+  {
+   "id": "2026-12-23-B-2",
+   "sort": 2026122397,
+   "tier": "candidate",
+   "score": 7.5,
+   "freshness": "This month (ruling reported 9 Dec 2026)",
+   "evidence": "High",
+   "headline": "A food blogger posted six videos accusing a restaurant of swapping his live prawns for dead ones. The restaurant had CCTV of every step, and asked the court for one yuan.",
+   "what": "In February 2026 a blogger brought his own seafood to a Shantou restaurant to be cooked (¥153 in fees), decided from the prawns' tails that they'd been swapped, and posted six videos telling people to avoid the shop: close to 3 million plays.",
+   "twist": "The owner published unbroken kitchen CCTV; regulators found no swap. The shop sued and asked for ¥1. The Jinping District court ruled defamation: the blogger must keep an apology on his own account for a year, pay ¥1 and ¥10,000 of legal fees.",
+   "why": "The exposé became a year-long apology on the exposer's own channel.",
+   "result": "Court ruling (GMW, CTDSB). Sales effect unknown.",
+   "dates": "Videos Feb 2026; ruling reported 9 Dec 2026.",
+   "proof": [
+    {
+     "label": "GMW",
+     "url": "https://m.gmw.cn/2026-12/09/content_1304593443.htm"
+    },
+    {
+     "label": "GMW (second report)",
+     "url": "https://m.gmw.cn/2026-12/09/content_1304593479.htm"
+    },
+    {
+     "label": "CTDSB",
+     "url": "https://www.ctdsb.net/c1716_202612/2926563.html"
+    }
+   ],
+   "note": "Entertainment 7 · Narrative 8 · Business 8 · Evidence 8 · Freshness 8. Candidate, not a pick: the payoff is a court ruling; restaurant and blogger unnamed; videos taken down, CCTV not found."
+  }
+ ]
+}
