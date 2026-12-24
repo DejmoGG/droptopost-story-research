@@ -1,0 +1,42 @@
+{
+ "round": "24 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-24-B-1",
+   "sort": 2026122498,
+   "tier": "pick",
+   "score": 8.7,
+   "freshness": "Breaking (reversal 23 Dec 2026)",
+   "evidence": "Medium-High",
+   "headline": "A hot-pot shop posted proof that a prankster's father had paid it NT$5 million. A day later it admitted he paid NT$450,000, and the owner had added his own money to the bank screenshot.",
+   "what": "In mid-November a man at a hot-pot chain store in Yuanlin, Changhua (Taiwan) tipped his eaten rice back into the shared rice cooker, mixed every sauce at the sauce bar and stuffed a passion fruit down the toilet, all on CCTV. On 21-22 Dec the shop announced his father had paid NT$5,000,000 in one transfer, posted a bank deposit notice and donated to a cat-rescue group.",
+   "twist": "The public switched sides: the claim (NT$1M for AI CCTV, lost revenue, goodwill) was called greedy, the father said his son has a developmental condition (reported), and the shop's Google page was flooded with one-star reviews. On 23 Dec the owner admitted the family paid NT$450,000; the deposit screenshot included money the store manager put in himself so it would start with a 5. He called it a white lie to deter copycats, said he wanted the incident to blow up, apologised twice; the brand's official Threads apologised for publishing NT$5M without checking.",
+   "why": "The shop that won the internet faked the winning receipt, and the internet found out in 24 hours.",
+   "result": "Settlement actually paid: NT$450,000 (owner and brand statements via udn, Mirror Media, SETN, NOWnews). Donation NT$80,000 (owner). Revenue after the prank fell nearly half (shop claim, unverified). Rating change: not measured.",
+   "dates": "Prank mid-Nov 2026; NT$5M posts 21-22 Dec; reversal and apologies 23 Dec 2026.",
+   "proof": [
+    {
+     "label": "udn (NT$450K)",
+     "url": "https://udn.com/news/story/7321/9958888"
+    },
+    {
+     "label": "Mirror Media (owner: wanted it to blow up)",
+     "url": "https://www.mirrormedia.mg/story/20261223edi077"
+    },
+    {
+     "label": "SETN (one-star flood)",
+     "url": "https://setn.com/news/1960558"
+    },
+    {
+     "label": "NOWnews",
+     "url": "https://www.nownews.com/news/6903168"
+    },
+    {
+     "label": "EBC footage (shop CCTV)",
+     "url": "https://www.youtube.com/watch?v=Yydr7wROVlc"
+    }
+   ],
+   "note": "Entertainment 9 · Narrative 9 · Business 8 · Evidence 7 · Freshness 10. UPDATE of 2026-12-23-B-1. Opener: CCTV of rice tipped back into the cooker, cut to the NT$5,000,000 screenshot struck through to NT$450,000. Chain still unnamed; shop's Threads posts not opened. Never name or show the man."
+  }
+ ]
+}

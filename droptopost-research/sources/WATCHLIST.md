@@ -231,3 +231,10 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W52 (23 Dec) | Korean pattern (Khan / Daum / Insight / JoongAng) (B) | 4 | 0 | 0 | |
 | 2026-W52 (23 Dec) | English pattern searches (B) | 4 | 0 | 0 | |
 | 2026-W52 (23 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W52 (24 Dec) | ETtoday / udn / SETN / Mirror Media / NOWnews / Chinatimes / HK01 (B) | 5 | 1 (B-1, pick) | 1 | |
+| 2026-W52 (24 Dec) | Dexerto / Today / Daily Dot / Mothership / AsiaOne / Independent SG (B) | 8 | 0 | 0 | |
+| 2026-W52 (24 Dec) | Chinese pattern (163 / Sina / ifeng / GMW) (B) | 3 | 0 | 0 | |
+| 2026-W52 (24 Dec) | Japanese pattern (aggregators via search) (B) | 5 | 0 | 0 | |
+| 2026-W52 (24 Dec) | Korean pattern (fnnews / Insight / Nate) (B) | 4 | 0 | 0 | |
+| 2026-W52 (24 Dec) | English pattern searches (B) | 3 | 0 | 0 | |
+| 2026-W52 (24 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |

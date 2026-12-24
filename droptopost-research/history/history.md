@@ -104,6 +104,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-19-B-2 | 2026-12-19 | B | Kumamoto crab izakaya bans Singaporeans over one cancelled booking; owner urges one-star reviews, wants to be lowest-rated in Japan | Taishu Kani Sakaba (Kumamoto) | 2026-12-14 → 18 | new |
 | 2026-12-23-B-1 | 2026-12-23 | B | Hot-pot prankster (rice back in shared cooker, sauces mixed, five-star review); loss ~NT$5K → father pays NT$5M settlement in one transfer; cat donation; free-tasting promo | Yuanlin hot-pot chain store (Changhua, Taiwan), unnamed 30-year-old man | mid-Nov → 2026-12-22 | new |
 | 2026-12-23-B-2 | 2026-12-23 | B | Blogger's six 'swapped live prawns' videos (~3M plays); shop's CCTV; court orders year-long apology and ¥1 | Shantou seafood restaurant, blogger 谷某, Jinping District People's Court | 2026-02 → 2026-12-09 | new |
+| 2026-12-24-B-1 | 2026-12-24 | B | UPDATE of 2026-12-23-B-1: hot-pot shop's 'NT$5M paid' was NT$450K; owner topped up the bank screenshot himself; one-star flood; owner and brand apologise | Yuanlin hot-pot chain store (Changhua), unnamed prankster, brand's official Threads | 2026-11 → 2026-12-23 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -178,3 +179,8 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-23 | Shabu-yo crab buffet sold out / stock existed | big chain, ordinary |
 | 2026-12-23 | Chipotle grill reversal | giant chain |
 | 2026-12-23 | Chengdu noodle shop celebrity visit | bystander |
+| 2026-12-24 | Greek seminar AI agent refunded ~€3,000 via Stripe | single source, no named business |
+| 2026-12-24 | Gunsan milk-tea café owner 'social evil' rant | ordinary backlash |
+| 2026-12-24 | Tamarama Beach Kiosk / Reynolds & Jackman barista | celebrity bystander |
+| 2026-12-24 | Kwai Fong yarn shop (owner with cancer) | feel-good formula |
+| 2026-12-24 | Kyoto onigiri shop rages at critics | ordinary, aggregator only |
