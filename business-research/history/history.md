@@ -155,6 +155,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-23-A1-1 | 2026-12-23 | A1 | SFO raids parcel firm's HQ, arrests two over alleged parcel 'misbanding' that underpaid couriers; first public failure-to-prevent-fraud probe | Evri, Serious Fraud Office | 2026-12-16 → 17 | new |
 | 2026-12-23-A1-2 | 2026-12-23 | A1 | ADU builder took money from ~150 clients, built <50; CEO indicted, clients allegedly told to certify unfinished units complete | Multitaskr, Jose Frausto | 2024 → 2026-12-11 | new |
 | 2026-12-23-A3-1 | 2026-12-23 | A3 | $11M-seed AI voice-recorder startup: 600K devices, $200M run-rate, hardware as subscription funnel | Pocket, Akshay Narisetti, Gabriel Dymowski | 2026-06 → 2026-12-17 | new |
+| 2026-12-24-A1-1 | 2026-12-24 | A1 | Iron-ore trader's founder admits duplicate invoices and forged emails, says it's 'structured trade' not fraud; Glencore ~$480M hit, Jefferies fund sues $500M; managers recommend liquidation | Radiant World, Pinkesh Nahar, Glencore, Jefferies, LAM Trade Finance Group II, Mizuho | 2026-07 → 2026-12-22 | new |
+| 2026-12-24-A3-1 | 2026-12-24 | A3 | Cow collars rented per cow per month, steer cattle by phone; 2.5M collars, $5.3B valuation | Halter, Craig Piggott, Blackbird | 2026-12-15 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -271,3 +273,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-23 | Purely Elizabeth → Ferrero ~$850M | Aug 2026, outside window |
 | 2026-12-23 | Lemme ~$1bn sale | celebrity brand, no journey |
 | 2026-12-23 | Rogo / ClickHouse / Baseten / OOAK rounds | industry news |
+| 2026-12-24 | Asean HK trade centre co-founder Charles Liu (old SEC case), East Timor review | past civil case, ~68 |
+| 2026-12-24 | Su Yuanmiao extradited Tokyo → US (Myanmar scam group) | ~$370K, small |
+| 2026-12-24 | VideoVerse / Minute Media $250M deal collapse | Aug 2026, outside window |
+| 2026-12-24 | Helados La Azteca paleta business (CNBC) | no twist |
+| 2026-12-24 | Freebuff ad-funded AI tools | early, unproven |
