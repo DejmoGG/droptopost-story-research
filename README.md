@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-23](business-research/reports/2026-12-23.md) (3 stories · A1: SFO raids Evri, two arrested over alleged parcel 'misbanding' that underpaid couriers (first failure-to-prevent-fraud probe) · Multitaskr ADU builder's CEO indicted (~150 clients, <50 units built) · A2: none today · A3: Pocket's $11M-seed AI recorder at 600K devices, $200M run-rate)
-- **Report B — DropToPost audience:** [2026-12-23](droptopost-research/reports/2026-12-23.md) (**No pick today** · candidates: Taiwan hot-pot prankster's father pays NT$5M (8) · Shantou blogger's 'swapped prawns' videos vs shop's CCTV, court awards ¥1 (7.5))
+- **Report A — Business & investment:** [2026-12-24](business-research/reports/2026-12-24.md) (2 stories · A1: Radiant World founder admits duplicate iron-ore invoices, says it isn't fraud; Glencore ~$480M hit, liquidation recommended · A2: none today · A3: Halter rents cow collars per cow per month, 2.5M collars, $5.3B valuation)
+- **Report B — DropToPost audience:** [2026-12-24](droptopost-research/reports/2026-12-24.md) (**Pick 8.7:** UPDATE — the hot-pot shop's 'NT$5M paid' was NT$450K; owner topped up the screenshot himself; one-star flood and apologies · no other candidates)
 
 ## All reports
 - [Report A archive](business-research/reports/)
