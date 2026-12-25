@@ -1,0 +1,27 @@
+{
+ "round": "25 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-25-B-1",
+   "sort": 2026122598,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "This month (sales figures 17-18 Dec, KREAM joins 23 Dec 2026)",
+   "evidence": "Medium-High",
+   "headline": "A bubble-tea shop taped a closing notice to its door and stopped ordering stock. Students posted it online, and two weeks later the shop had cancelled its own closure.",
+   "what": "Amasvin, a Korean bubble-tea franchise founded in Busan in 2008, shrank from 250-300+ stores to about 100. In September two students opened an Instagram fan account; in December the closing notice of the Kyungpook National University north-gate store in Daegu, which was selling off its last stock, spread under #아마스빈되살리기 (revive Amasvin).",
+   "twist": "Customers posted visit proofs and usual orders; the Daegu owner reversed the closure. The operator says same-store sales on 1-15 Dec were up 100%+ year on year and delivery up 150%+; HQ bought new delivery trucks and started hiring. New franchise inquiries rose about sevenfold (reported) and resale platform KREAM joined with a voucher draw.",
+   "why": "A shop wrote its own goodbye, and strangers on the internet refused to let it leave.",
+   "result": "Same-store sales 1-15 Dec: +100%+ YoY (company). Delivery: +150% (company). Franchise inquiries: ~7x (reported). Profit: unknown. Overlaps the Isaac Toast wave; posts not proven to be the only cause.",
+   "dates": "Fan account Sep 2026 · movement early Dec · figures 17-18 Dec · KREAM joins 23 Dec 2026",
+   "proof": [
+    {"label": "Kyeonggi Ilbo", "url": "https://www.kyeonggi.com/article/20261218580065"},
+    {"label": "Wikitree (sales doubled)", "url": "https://www.wikitree.co.kr/articles/1184279"},
+    {"label": "Wikitree (KREAM joins)", "url": "https://www.wikitree.co.kr/articles/1185650"},
+    {"label": "YTN", "url": "https://www.ytn.co.kr/_ln/0134_202612211647282696"},
+    {"label": "Korean Center (closure reversed, inquiries x7)", "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1455911"}
+   ],
+   "note": "Entertainment 6 · Narrative 6 · Business 8 · Evidence 8 · Freshness 9. Feel-good 'customers rally' formula the owner has rated 5-5.5 before; shown only because the figures are concrete and the closing notice is a fresh beat 2. Original door notice and fan account not found (Instagram unreachable). No pick today."
+  }
+ ]
+}

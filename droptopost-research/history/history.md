@@ -105,6 +105,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-23-B-1 | 2026-12-23 | B | Hot-pot prankster (rice back in shared cooker, sauces mixed, five-star review); loss ~NT$5K → father pays NT$5M settlement in one transfer; cat donation; free-tasting promo | Yuanlin hot-pot chain store (Changhua, Taiwan), unnamed 30-year-old man | mid-Nov → 2026-12-22 | new |
 | 2026-12-23-B-2 | 2026-12-23 | B | Blogger's six 'swapped live prawns' videos (~3M plays); shop's CCTV; court orders year-long apology and ¥1 | Shantou seafood restaurant, blogger 谷某, Jinping District People's Court | 2026-02 → 2026-12-09 | new |
 | 2026-12-24-B-1 | 2026-12-24 | B | UPDATE of 2026-12-23-B-1: hot-pot shop's 'NT$5M paid' was NT$450K; owner topped up the bank screenshot himself; one-star flood; owner and brand apologise | Yuanlin hot-pot chain store (Changhua), unnamed prankster, brand's official Threads | 2026-11 → 2026-12-23 | new |
+| 2026-12-25-B-1 | 2026-12-25 | B | Bubble-tea chain shrinks to ~100 stores; a Daegu store's closing notice spreads on Instagram; #revive movement; closure reversed; same-store sales +100%, franchise inquiries ~7x | Amasvin (아마스빈), BK Company, Kyungpook National University north-gate store, KREAM | 2026-09 → 2026-12-23 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |

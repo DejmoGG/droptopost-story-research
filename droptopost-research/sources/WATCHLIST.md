@@ -238,3 +238,9 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W52 (24 Dec) | Korean pattern (fnnews / Insight / Nate) (B) | 4 | 0 | 0 | |
 | 2026-W52 (24 Dec) | English pattern searches (B) | 3 | 0 | 0 | |
 | 2026-W52 (24 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W52 (25 Dec) | Korean pattern / outlets (fnnews / Wikitree / Kyeonggi / YTN) (B) | 3 | 1 (B-1, candidate) | 0 | |
+| 2026-W52 (25 Dec) | Chinese pattern (Sina / GMW / ifeng / Red Star / HK01) (B) | 8 | 0 | 0 | |
+| 2026-W52 (25 Dec) | Japanese pattern (J-CAST / hashout / Nlab) (B) | 1 | 0 | 0 | |
+| 2026-W52 (25 Dec) | Mothership / Sing Tao / The Standard HK (B) | 5 | 0 | 0 | |
+| 2026-W52 (25 Dec) | English pattern searches (FPJ / Yahoo / Khaosod / local US) (B) | 7 | 0 | 0 | |
+| 2026-W52 (25 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
