@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-24](business-research/reports/2026-12-24.md) (2 stories · A1: Radiant World founder admits duplicate iron-ore invoices, says it isn't fraud; Glencore ~$480M hit, liquidation recommended · A2: none today · A3: Halter rents cow collars per cow per month, 2.5M collars, $5.3B valuation)
-- **Report B — DropToPost audience:** [2026-12-24](droptopost-research/reports/2026-12-24.md) (**Pick 8.7:** UPDATE — the hot-pot shop's 'NT$5M paid' was NT$450K; owner topped up the screenshot himself; one-star flood and apologies · no other candidates)
+- **Report A — Business & investment:** [2026-12-25](business-research/reports/2026-12-25.md) (1 story · A1: Kyoto 'national project' server investment — ~5,000 investors, ~¥25bn (lawyers' estimate), police officers spoke at its seminars, one server; ex-Hanshin player apologises 21 Dec · A2: none today · A3: none today)
+- **Report B — DropToPost audience:** [2026-12-25](droptopost-research/reports/2026-12-25.md) (**No pick today** · Candidate 7: a bubble-tea store's closing notice spreads online, the closure is reversed and chain sales double)
 
 ## All reports
 - [Report A archive](business-research/reports/)
