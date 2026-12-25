@@ -157,6 +157,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-23-A3-1 | 2026-12-23 | A3 | $11M-seed AI voice-recorder startup: 600K devices, $200M run-rate, hardware as subscription funnel | Pocket, Akshay Narisetti, Gabriel Dymowski | 2026-06 → 2026-12-17 | new |
 | 2026-12-24-A1-1 | 2026-12-24 | A1 | Iron-ore trader's founder admits duplicate invoices and forged emails, says it's 'structured trade' not fraud; Glencore ~$480M hit, Jefferies fund sues $500M; managers recommend liquidation | Radiant World, Pinkesh Nahar, Glencore, Jefferies, LAM Trade Finance Group II, Mizuho | 2026-07 → 2026-12-22 | new |
 | 2026-12-24-A3-1 | 2026-12-24 | A3 | Cow collars rented per cow per month, steer cattle by phone; 2.5M collars, $5.3B valuation | Halter, Craig Piggott, Blackbird | 2026-12-15 | new |
+| 2026-12-25-A1-1 | 2026-12-25 | A1 | 'National project' server investment: ~5,000 investors, ~¥25bn (lawyers' estimate), real police officers spoke at seminars, one server; ex-Hanshin player's apology press conference | Clear Sky (合同会社クリアースカイ), Kentaro Sekimoto (関本賢太郎) | 2026-02 → 2026-12-21 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -278,3 +279,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-24 | VideoVerse / Minute Media $250M deal collapse | Aug 2026, outside window |
 | 2026-12-24 | Helados La Azteca paleta business (CNBC) | no twist |
 | 2026-12-24 | Freebuff ad-funded AI tools | early, unproven |
+| 2026-12-25 | Alderley Group loan-note collapse (Worsley) | no new development, conflicting loss figures |
+| 2026-12-25 | Eden Community (エデンコミュニティー) ¥3.6bn unregistered solicitation | one regional source; watch for fraud charge |
+| 2026-12-25 | Qdama (钱大妈) no-overnight-meat chain | flat revenue, IPO lapsed |
+| 2026-12-25 | Pure precious-metals marketplace $12.5M | ordinary |
