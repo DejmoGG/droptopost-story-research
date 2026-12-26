@@ -158,6 +158,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-24-A1-1 | 2026-12-24 | A1 | Iron-ore trader's founder admits duplicate invoices and forged emails, says it's 'structured trade' not fraud; Glencore ~$480M hit, Jefferies fund sues $500M; managers recommend liquidation | Radiant World, Pinkesh Nahar, Glencore, Jefferies, LAM Trade Finance Group II, Mizuho | 2026-07 → 2026-12-22 | new |
 | 2026-12-24-A3-1 | 2026-12-24 | A3 | Cow collars rented per cow per month, steer cattle by phone; 2.5M collars, $5.3B valuation | Halter, Craig Piggott, Blackbird | 2026-12-15 | new |
 | 2026-12-25-A1-1 | 2026-12-25 | A1 | 'National project' server investment: ~5,000 investors, ~¥25bn (lawyers' estimate), real police officers spoke at seminars, one server; ex-Hanshin player's apology press conference | Clear Sky (合同会社クリアースカイ), Kentaro Sekimoto (関本賢太郎) | 2026-02 → 2026-12-21 | new |
+| 2026-12-26-A1-1 | 2026-12-26 | A1 | Shanghai steel trader loses ¥14M+ over six months to a fake group chairman's entourage; police say 6 of 9 suspects were day-paid actors, 'foreign buyer' fooled his translator | Songjiang police, 'Mr Li' (李某), 'Mr Qian' (钱老板), 王某 | 2025-12 → 2026-08-23 | new |
+| 2026-12-26-A1-2 | 2026-12-26 | A1 | Ex-TV announcer allegedly sold zero-sales medical startup to PE fund for ¥1.63bn, claiming ¥800M/yr; arrested | MTU, Takuya Hara (原拓也), J-STAR | 2025-02 → 2026-05-13 | new |
+| 2026-12-26-A3-1 | 2026-12-26 | A3 | Dumpling chain from a 5 m² stall: 4,773 shops, 87% of revenue from selling filling/wrappers to franchisees; HK IPO flat | Yuen Kee Food (袁记食品, 袁记云饺), Yuan Lianghong (袁亮宏) | 2026-12-07 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -283,3 +286,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-25 | Eden Community (エデンコミュニティー) ¥3.6bn unregistered solicitation | one regional source; watch for fraud charge |
 | 2026-12-25 | Qdama (钱大妈) no-overnight-meat chain | flat revenue, IPO lapsed |
 | 2026-12-25 | Pure precious-metals marketplace $12.5M | ordinary |
+| 2026-12-26 | Kankyō Keiei Sōgō Kenkyūsho ex-president, ¥1.1bn DBJ loan fraud (Jul 2026) | older; keep for fake-revenue compilation |
+| 2026-12-26 | Roberts / Davis investment fraud sentencing (23 Dec) | one local source |
+| 2026-12-26 | Rahul Narvekar (ex-NDTV CEO) ₹4 crore | small |
+| 2026-12-26 | Lemme ~$1B sale | celebrity brand, second-hand figures |
