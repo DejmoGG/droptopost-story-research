@@ -106,6 +106,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-23-B-2 | 2026-12-23 | B | Blogger's six 'swapped live prawns' videos (~3M plays); shop's CCTV; court orders year-long apology and ¥1 | Shantou seafood restaurant, blogger 谷某, Jinping District People's Court | 2026-02 → 2026-12-09 | new |
 | 2026-12-24-B-1 | 2026-12-24 | B | UPDATE of 2026-12-23-B-1: hot-pot shop's 'NT$5M paid' was NT$450K; owner topped up the bank screenshot himself; one-star flood; owner and brand apologise | Yuanlin hot-pot chain store (Changhua), unnamed prankster, brand's official Threads | 2026-11 → 2026-12-23 | new |
 | 2026-12-25-B-1 | 2026-12-25 | B | Bubble-tea chain shrinks to ~100 stores; a Daegu store's closing notice spreads on Instagram; #revive movement; closure reversed; same-store sales +100%, franchise inquiries ~7x | Amasvin (아마스빈), BK Company, Kyungpook National University north-gate store, KREAM | 2026-09 → 2026-12-23 | new |
+| 2026-12-26-B-1 | 2026-12-26 | B | Zhengzhou takeaway BBQ shop (¥600K, half borrowed) killed by ~1,000 paid one-star reviews; police say a rival paid ~¥5,000 via piecework groups; 2 detained; Meituan delists rival | 霹雳火 Pili Huo (Zhengzhou), Mr Song, Meituan | 2026-06 → 2026-12-23 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -185,3 +186,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-24 | Tamarama Beach Kiosk / Reynolds & Jackman barista | celebrity bystander |
 | 2026-12-24 | Kwai Fong yarn shop (owner with cancer) | feel-good formula |
 | 2026-12-24 | Kyoto onigiri shop rages at critics | ordinary, aggregator only |
+| 2026-12-26 | Qingdao lamb-BBQ sign mounted backwards | no outcome found |
+| 2026-12-26 | Engaru station soba okami quits on X, shop closes | sad closure, no turn |
+| 2026-12-26 | Pura Vida Coffee Bar refuses 'mid' creator | critic→support formula |
+| 2026-12-26 | Sapporo curry shop invites Tamaki | politician cameo |

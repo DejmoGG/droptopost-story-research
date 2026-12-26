@@ -244,3 +244,9 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W52 (25 Dec) | Mothership / Sing Tao / The Standard HK (B) | 5 | 0 | 0 | |
 | 2026-W52 (25 Dec) | English pattern searches (FPJ / Yahoo / Khaosod / local US) (B) | 7 | 0 | 0 | |
 | 2026-W52 (25 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W52 (26 Dec) | Chinese pattern searches → ifeng / GMW / Xinhua / 36Kr (B) | 8 | 1 | 0 | |
+| 2026-W52 (26 Dec) | Japanese pattern (J-CAST / Hokkaido Shimbun / hashout) (B) | 3 | 0 | 0 | |
+| 2026-W52 (26 Dec) | Mothership via domain search (B) | 7 | 0 | 0 | |
+| 2026-W52 (26 Dec) | English pattern searches (Inc / Dexerto / Fast Company / local US) (B) | 8 | 0 | 0 | |
+| 2026-W52 (26 Dec) | Korean / Taiwanese pattern searches (B) | 2 | 0 | 0 | |
+| 2026-W52 (26 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |

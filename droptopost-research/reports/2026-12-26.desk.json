@@ -1,0 +1,46 @@
+{
+ "round": "26 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-26-B-1",
+   "sort": 2026122698,
+   "tier": "candidate",
+   "score": 7.5,
+   "freshness": "This month (CCTV report ~13 Dec, Meituan statement 14 Dec, follow-ups 22-23 Dec 2026)",
+   "evidence": "High",
+   "headline": "A man borrowed ¥300,000 to open a barbecue shop. It took in ¥10,000 a day, until about 1,000 one-star reviews arrived. Police say the shop down the road paid about ¥5,000 for them.",
+   "what": "Mr Song opened Pili Huo, a takeaway barbecue shop in Zhengzhou, in June 2026 with ¥600,000 (half borrowed). In week two it did ~200 orders and over ¥10,000 a day. From week three, one-star reviews came daily (up to 50 a day, ~1,000 in all); the rating fell from 4.8 to 4.3, orders never recovered, and he closed in September.",
+   "twist": "Police say the reviews were bought through piecework chat groups at ¥3-5 each from strangers, mostly unemployed, and the payer was another local barbecue-takeaway business. Two suspects were detained for sabotaging business operations; Meituan delisted and blacklisted the rival and says it has dealt with 3,500+ businesses that paid to one-star competitors.",
+   "why": "A man watched his shop die one star at a time, then found out who was paying for it.",
+   "result": "Investment ¥600K (owner, via CCTV). Revenue >¥10K/day in week 2 (owner). ~1,000 fake reviews costing ~¥5,000 (police/CCTV). Rating 4.8 to 4.3. Closed Sep 2026. 2 detained (not convicted). Rival delisted (Meituan, 14 Dec). Compensation unknown.",
+   "dates": "Opened Jun 2026 · closed Sep 2026 · CCTV report ~13 Dec · Meituan statement 14 Dec · follow-ups 22-23 Dec 2026",
+   "proof": [
+    {
+     "label": "ifeng (¥600K, 2 detained)",
+     "url": "https://news.ifeng.com/c/8z3sJs1sJXl"
+    },
+    {
+     "label": "ifeng (¥5,000, wool groups)",
+     "url": "https://news.ifeng.com/c/8z46Gfas2ZL"
+    },
+    {
+     "label": "Guangming",
+     "url": "https://m.gmw.cn/2026-12/23/content_1304597559.htm"
+    },
+    {
+     "label": "Xinhua (Meituan statement)",
+     "url": "https://www.news.cn/tech/20261215/45690ff481cb4a89bd8d0080e587da9e/c.html"
+    },
+    {
+     "label": "The Paper",
+     "url": "https://m.thepaper.cn/newsDetail_forward_34756469"
+    },
+    {
+     "label": "Beijing Daily / CCTV News Weekly",
+     "url": "https://news.bjd.com.cn/2026/12/13/12065487.shtml"
+    }
+   ],
+   "note": "Entertainment 8 · Narrative 7 · Business 9 · Evidence 8 · Freshness 9. No public act by the owner (beat 2) and the turn is a police finding, so a candidate, not a pick. Original CCTV clip not found. Charges are not convictions. No pick today."
+  }
+ ]
+}
