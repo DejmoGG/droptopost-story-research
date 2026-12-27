@@ -161,6 +161,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-26-A1-1 | 2026-12-26 | A1 | Shanghai steel trader loses ¥14M+ over six months to a fake group chairman's entourage; police say 6 of 9 suspects were day-paid actors, 'foreign buyer' fooled his translator | Songjiang police, 'Mr Li' (李某), 'Mr Qian' (钱老板), 王某 | 2025-12 → 2026-08-23 | new |
 | 2026-12-26-A1-2 | 2026-12-26 | A1 | Ex-TV announcer allegedly sold zero-sales medical startup to PE fund for ¥1.63bn, claiming ¥800M/yr; arrested | MTU, Takuya Hara (原拓也), J-STAR | 2025-02 → 2026-05-13 | new |
 | 2026-12-26-A3-1 | 2026-12-26 | A3 | Dumpling chain from a 5 m² stall: 4,773 shops, 87% of revenue from selling filling/wrappers to franchisees; HK IPO flat | Yuen Kee Food (袁记食品, 袁记云饺), Yuan Lianghong (袁亮宏) | 2026-12-07 | new |
+| 2026-12-27-A1-1 | 2026-12-27 | A1 | Hurun-listed founder of 'travel buddy' app allegedly raised ¥50M+ from acquaintances (82 days, 15% guaranteed); stopped at Pudong airport, creditors say formally arrested | Moyu Travel (墨鱼旅行), Ma Liping (马丽萍) | 2026-11-04 → 2026-12-11 | new |
+| 2026-12-27-A1-2 | 2026-12-27 | A1 | Property loan-note vehicle raised £155M from 2,000+ savers, administrators found £1,214.81; £155M claim and asset freeze vs four directors | Godwin Capital No 8, Godwin Group, Godwin Developments, MHA | 2025 → 2026-05-22 | new |
+| 2026-12-27-A3-1 | 2026-12-27 | A3 | 'Hotel chain with no hotels': pre-buys unsold rooms in independent hotels, resells under own brand; Sifted's fastest-growing in southern Europe | Hotiday, Vittorio Gargiulo | 2026-05-20 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -290,3 +293,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-26 | Roberts / Davis investment fraud sentencing (23 Dec) | one local source |
 | 2026-12-26 | Rahul Narvekar (ex-NDTV CEO) ₹4 crore | small |
 | 2026-12-26 | Lemme ~$1B sale | celebrity brand, second-hand figures |
+
+| 2026-12-27 | Rewrite (Japan, 1-yen property agency) | 20–30 deals a year, one source |
+| 2026-12-27 | Sung Moo Cho ($3.5M from elderly client, SEC 22 Dec) | small |
+| 2026-12-27 | Fukuoka metaverse investment, 7 arrested, ¥3.6bn | fraud not charged yet; watch |
+| 2026-12-27 | Xiamen 鲸鱼宝 withdrawals frozen | no protagonist |
