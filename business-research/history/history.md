@@ -293,7 +293,6 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-26 | Roberts / Davis investment fraud sentencing (23 Dec) | one local source |
 | 2026-12-26 | Rahul Narvekar (ex-NDTV CEO) ₹4 crore | small |
 | 2026-12-26 | Lemme ~$1B sale | celebrity brand, second-hand figures |
-
 | 2026-12-27 | Rewrite (Japan, 1-yen property agency) | 20–30 deals a year, one source |
 | 2026-12-27 | Sung Moo Cho ($3.5M from elderly client, SEC 22 Dec) | small |
 | 2026-12-27 | Fukuoka metaverse investment, 7 arrested, ¥3.6bn | fraud not charged yet; watch |
