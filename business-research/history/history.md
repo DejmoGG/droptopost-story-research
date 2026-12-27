@@ -163,6 +163,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-26-A3-1 | 2026-12-26 | A3 | Dumpling chain from a 5 m² stall: 4,773 shops, 87% of revenue from selling filling/wrappers to franchisees; HK IPO flat | Yuen Kee Food (袁记食品, 袁记云饺), Yuan Lianghong (袁亮宏) | 2026-12-07 | new |
 | 2026-12-27-A1-1 | 2026-12-27 | A1 | Hurun-listed founder of 'travel buddy' app allegedly raised ¥50M+ from acquaintances (82 days, 15% guaranteed); stopped at Pudong airport, creditors say formally arrested | Moyu Travel (墨鱼旅行), Ma Liping (马丽萍) | 2026-11-04 → 2026-12-11 | new |
 | 2026-12-27-A1-2 | 2026-12-27 | A1 | Property loan-note vehicle raised £155M from 2,000+ savers, administrators found £1,214.81; £155M claim and asset freeze vs four directors | Godwin Capital No 8, Godwin Group, Godwin Developments, MHA | 2025 → 2026-05-22 | new |
+| 2026-12-27-A1-3 | 2026-12-27 | A1 | Two HK luxury consignment shops shut overnight, Japanese owner unreachable; ~400 claim HK$51.2M; police fraud probe | Vootic, Obsessplanet, Exodia, Hideyasu Kunisato | 2026-11-15 → 2026-11 | new |
 | 2026-12-27-A3-1 | 2026-12-27 | A3 | 'Hotel chain with no hotels': pre-buys unsold rooms in independent hotels, resells under own brand; Sifted's fastest-growing in southern Europe | Hotiday, Vittorio Gargiulo | 2026-05-20 | new |
 
 ## Checked but not used

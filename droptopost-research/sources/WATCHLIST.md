@@ -250,3 +250,9 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W52 (26 Dec) | English pattern searches (Inc / Dexerto / Fast Company / local US) (B) | 8 | 0 | 0 | |
 | 2026-W52 (26 Dec) | Korean / Taiwanese pattern searches (B) | 2 | 0 | 0 | |
 | 2026-W52 (26 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W52 (27 Dec) | Chinese pattern searches (36Kr / Weibo / GMW / Hangzhou Net) (B) | 6 | 0 | 0 | |
+| 2026-W52 (27 Dec) | The Standard HK via domain search (B) | 3 | 0 | 0 | (1 handed to Report A) |
+| 2026-W52 (27 Dec) | Mothership / Sixth Tone / SCMP via domain search (B) | 7 | 0 | 0 | |
+| 2026-W52 (27 Dec) | Korean / Japanese / Taiwanese pattern searches (B) | 8 | 0 | 0 | |
+| 2026-W52 (27 Dec) | English pattern + outlet searches (Dexerto / Daily Dot / local US) (B) | 5 | 0 | 0 | |
+| 2026-W52 (27 Dec) | Channel A: feeds unreachable; x.com / weibo.com search (A) | 1 (footage only) | 0 | 0 | |
