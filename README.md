@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-26](business-research/reports/2026-12-26.md) (3 stories · A1: Shanghai con ring used day-paid actors as 'executives' and a 'foreign buyer', ¥14M lost; ex-TV announcer allegedly sold zero-sales medical startup to a PE fund for ¥1.63bn · A2: none today · A3: Yuen Kee dumplings, 4,773 shops, 87% of revenue from supplies sold to franchisees)
-- **Report B — DropToPost audience:** [2026-12-26](droptopost-research/reports/2026-12-26.md) (**No pick today** · Candidate 7.5: a Zhengzhou barbecue shop killed by ~1,000 paid one-star reviews; police say a rival paid ~¥5,000)
+- **Report A — Business & investment:** [2026-12-27](business-research/reports/2026-12-27.md) (4 stories · A1: Hurun-listed 'travel buddy' app founder stopped at Pudong airport, investors say ¥50M+ owed; Godwin Capital raised £155M, administrators found £1,214.81; two HK luxury consignment shops vanish, ~400 claim HK$51.2M · A2: none today · A3: Hotiday, the hotel chain that owns no hotels)
+- **Report B — DropToPost audience:** [2026-12-27](droptopost-research/reports/2026-12-27.md) (**No pick today** · no candidates ≥ 7; watching creator 村驴's malatang, pulled with 415,000 orders unfilled)
 
 ## All reports
 - [Report A archive](business-research/reports/)
