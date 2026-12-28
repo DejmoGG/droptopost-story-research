@@ -165,6 +165,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-27-A1-2 | 2026-12-27 | A1 | Property loan-note vehicle raised £155M from 2,000+ savers, administrators found £1,214.81; £155M claim and asset freeze vs four directors | Godwin Capital No 8, Godwin Group, Godwin Developments, MHA | 2025 → 2026-05-22 | new |
 | 2026-12-27-A1-3 | 2026-12-27 | A1 | Two HK luxury consignment shops shut overnight, Japanese owner unreachable; ~400 claim HK$51.2M; police fraud probe | Vootic, Obsessplanet, Exodia, Hideyasu Kunisato | 2026-11-15 → 2026-11 | new |
 | 2026-12-27-A3-1 | 2026-12-27 | A3 | 'Hotel chain with no hotels': pre-buys unsold rooms in independent hotels, resells under own brand; Sifted's fastest-growing in southern Europe | Hotiday, Vittorio Gargiulo | 2026-05-20 | new |
+| 2026-12-28-A1-1 | 2026-12-28 | A1 | Vellore finance firm promised 6–10% a month 'from the stock market', took ~₹5,900 crore from ~80,000–100,000 people; promoters absconded 2022; ED announces two more arrests | LNS International Financial Services, Mohanbabu, Janarthanan, Lakshmi Narayanan Sundaram | 2018–2022 → 2026-12-25 | new |
+| 2026-12-28-A1-2 | 2026-12-28 | A1 | 10%-a-month currency 'investment' took ₩7.8bn from 179 people; suspect hid nine years in mountain shelters, caught 7 months before statute of limitations | Gwangju Bukbu Police, unnamed 65-year-old (Gwangju 78억 사기) | 2015–2017 → 2026-12-02 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -298,3 +300,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-27 | Sung Moo Cho ($3.5M from elderly client, SEC 22 Dec) | small |
 | 2026-12-27 | Fukuoka metaverse investment, 7 arrested, ¥3.6bn | fraud not charged yet; watch |
 | 2026-12-27 | Xiamen 鲸鱼宝 withdrawals frozen | no protagonist |
+| 2026-12-28 | Cyanergy (Vic.) collapse referred to AFP, >A$1M offshore | ABC unreachable, no creditor totals; watch |
+| 2026-12-28 | SEC v. Broad Street Capital Markets / SRN Advisors ($68M ETF costs) | hard to explain, no protagonist |
+| 2026-12-28 | Korean '300,000-follower' influencer, ₩500M, lavish after prison | Nov, small |
+| 2026-12-28 | GROWTH VERSE Tokyo IPO | M&A roll-up, no exceptional mechanism |
