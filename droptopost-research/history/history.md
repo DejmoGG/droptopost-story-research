@@ -190,3 +190,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-26 | Engaru station soba okami quits on X, shop closes | sad closure, no turn |
 | 2026-12-26 | Pura Vida Coffee Bar refuses 'mid' creator | critic→support formula |
 | 2026-12-26 | Sapporo curry shop invites Tamaki | politician cameo |
+| 2026-12-28 | Mott 32 manager refuses Aris Yeager's queue-jump (HK) | restaurant a bystander to a possibly staged skit |
+| 2026-12-28 | Hualien dessert shop joins 'elders' mochi contest' meme, 1-star flood | needs election context, ordinary backlash |
+| 2026-12-28 | Teen part-timers secretly shut restaurant when busy (Korea) | no content turn, no payoff |
+| 2026-12-28 | Wanpi pet food blames platform AI for upskirt video | brand apology, no escalation |
