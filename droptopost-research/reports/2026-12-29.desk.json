@@ -1,0 +1,30 @@
+{
+ "round": "29 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-29-B-1",
+   "sort": 2026122998,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "This month (ABC report ~20 Dec 2026)",
+   "evidence": "Medium-High",
+   "headline": "A woman found a photo of herself and her friends in a restaurant's ad. One friend had a different face.",
+   "what": "Kinn Thai, a Thai restaurant in Canberra, posted a social-media ad using a real photo of diners. A customer in the photo noticed that one friend's face had been replaced with an AI-generated Asian woman's face, while her clothes and body stayed the same. The image reached the Facebook page Keep Canberra Human, and the ABC found more AI-altered posts: a guest removed from a table, near-identical images showing a woman in one and a man in the other.",
+   "twist": "The restaurant said its team used AI to add or remove people 'to create more variety', and that its staff photos mixed real staff with AI-generated ones; it denied any intent to alter anyone's ethnicity. It deleted the ad and its other AI images and apologised.",
+   "why": "You see yourself in an ad, except your friend isn't your friend any more.",
+   "result": "Bookings/sales: unknown. National coverage (ABC, Mediaweek). Payoff limited to deletion and apology.",
+   "dates": "Ad posted Dec 2026 (exact date unknown) · ABC report ~20 Dec 2026 · latest: apology ~20 Dec 2026",
+   "proof": [
+    {
+     "label": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864"
+    },
+    {
+     "label": "Mediaweek",
+     "url": "https://www.mediaweek.com.au/did-this-restaurant-ad-use-ai-to-change-a-woman-s-ethnicity-for-visual-variety"
+    }
+   ],
+   "note": "Entertainment 7 · Narrative 6 · Business 8 · Evidence 7 · Freshness 9. Candidate, not a pick: no payoff beyond deletion and apology. Original ad deleted; screenshots likely on Keep Canberra Human (not reachable from here). Don't say the restaurant intended to change ethnicity; it denies that."
+  }
+ ]
+}

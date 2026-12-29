@@ -264,3 +264,11 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W53 (28 Dec) | Japanese pattern (J-CAST / DIME / aggregators) (B) | 3 | 0 | 0 | |
 | 2026-W53 (28 Dec) | English pattern + outlet searches (Dexerto / Daily Dot / Distractify / local US / UK / AU) (B) | 8 | 0 | 0 | |
 | 2026-W53 (28 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W53 (29 Dec) | Taiwanese outlets (ETtoday / udn / Storm / China Times / CTWANT) (B) | 4 | 0 | 0 | |
+| 2026-W53 (29 Dec) | HK01 / Jiemian / The Paper (B) | 3 | 0 | 0 | |
+| 2026-W53 (29 Dec) | Mothership via domain search (B) | 3 | 0 | 0 | |
+| 2026-W53 (29 Dec) | Japanese (J-CAST / livedoor) (B) | 1 | 0 | 0 | |
+| 2026-W53 (29 Dec) | Korean pattern (Fnnews / Wikitree) (B) | 2 | 0 | 0 | |
+| 2026-W53 (29 Dec) | Chinese pattern (jrj / 36Kr / Sina / ifeng) (B) | 4 | 0 | 0 | |
+| 2026-W53 (29 Dec) | English pattern (AI backlash → ABC / Mediaweek; UK / US local) (B) | 3 | 1 | 0 | |
+| 2026-W53 (29 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |

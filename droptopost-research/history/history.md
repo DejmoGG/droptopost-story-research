@@ -107,6 +107,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-24-B-1 | 2026-12-24 | B | UPDATE of 2026-12-23-B-1: hot-pot shop's 'NT$5M paid' was NT$450K; owner topped up the bank screenshot himself; one-star flood; owner and brand apologise | Yuanlin hot-pot chain store (Changhua), unnamed prankster, brand's official Threads | 2026-11 → 2026-12-23 | new |
 | 2026-12-25-B-1 | 2026-12-25 | B | Bubble-tea chain shrinks to ~100 stores; a Daegu store's closing notice spreads on Instagram; #revive movement; closure reversed; same-store sales +100%, franchise inquiries ~7x | Amasvin (아마스빈), BK Company, Kyungpook National University north-gate store, KREAM | 2026-09 → 2026-12-23 | new |
 | 2026-12-26-B-1 | 2026-12-26 | B | Zhengzhou takeaway BBQ shop (¥600K, half borrowed) killed by ~1,000 paid one-star reviews; police say a rival paid ~¥5,000 via piecework groups; 2 detained; Meituan delists rival | 霹雳火 Pili Huo (Zhengzhou), Mr Song, Meituan | 2026-06 → 2026-12-23 | new |
+| 2026-12-29-B-1 | 2026-12-29 | B | Restaurant's AI-edited ad swaps a real diner's face for an AI-generated Asian woman; diner recognises it; 'visual variety', AI staff photos; deleted, apology | Kinn Thai Canberra, Keep Canberra Human | ~2026-12-20 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -194,3 +195,6 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-28 | Hualien dessert shop joins 'elders' mochi contest' meme, 1-star flood | needs election context, ordinary backlash |
 | 2026-12-28 | Teen part-timers secretly shut restaurant when busy (Korea) | no content turn, no payoff |
 | 2026-12-28 | Wanpi pet food blames platform AI for upskirt video | brand apology, no escalation |
+| 2026-12-29 | Tucheng McDonald's: manager comps customer who threw tea at worker | customer-rage clip, giant brand, no payoff (6.5); watch |
+| 2026-12-29 | 三五而栗 (Changsha) hires over-35s, viral, loses ¥1M, closes | no content turn after first viral moment (6.5) |
+| 2026-12-29 | Koyasan shōjin-ryōri padel-player apology re-flame | business a bystander |
