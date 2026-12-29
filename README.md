@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-28](business-research/reports/2026-12-28.md) (2 stories · A1: Vellore firm promised up to 10% a month, took ~₹5,900 crore from ~100,000 people, ED arrests two more; Korean suspect hid nine years in mountain shelters, caught 7 months before the statute of limitations · A2: none today · A3: none today)
-- **Report B — DropToPost audience:** [2026-12-28](droptopost-research/reports/2026-12-28.md) (**No pick today** · no candidates ≥ 7; still watching 村驴's malatang, 415,000 orders unfilled)
+- **Report A — Business & investment:** [2026-12-29](business-research/reports/2026-12-29.md) (3 stories · A1: BitMart liquidators say assets left its wallets without approval and the founder hasn't handed over the keys; Singapore gold-buyback seller with a S$1M Bentley, back after 10 years abroad, convicted · A2: bootstrapped lemlist founder cashes out a reported $55M in a $90M secondary, keeps control · A3: none today)
+- **Report B — DropToPost audience:** [2026-12-29](droptopost-research/reports/2026-12-29.md) (**No pick today** · 1 candidate (7): Canberra restaurant's AI-edited ad swapped a real diner's face; still watching 村驴's malatang)
 
 ## All reports
 - [Report A archive](business-research/reports/)
