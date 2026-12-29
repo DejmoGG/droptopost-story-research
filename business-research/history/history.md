@@ -167,6 +167,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-27-A3-1 | 2026-12-27 | A3 | 'Hotel chain with no hotels': pre-buys unsold rooms in independent hotels, resells under own brand; Sifted's fastest-growing in southern Europe | Hotiday, Vittorio Gargiulo | 2026-05-20 | new |
 | 2026-12-28-A1-1 | 2026-12-28 | A1 | Vellore finance firm promised 6–10% a month 'from the stock market', took ~₹5,900 crore from ~80,000–100,000 people; promoters absconded 2022; ED announces two more arrests | LNS International Financial Services, Mohanbabu, Janarthanan, Lakshmi Narayanan Sundaram | 2018–2022 → 2026-12-25 | new |
 | 2026-12-28-A1-2 | 2026-12-28 | A1 | 10%-a-month currency 'investment' took ₩7.8bn from 179 people; suspect hid nine years in mountain shelters, caught 7 months before statute of limitations | Gwangju Bukbu Police, unnamed 65-year-old (Gwangju 78억 사기) | 2015–2017 → 2026-12-02 | new |
+| 2026-12-29-A1-1 | 2026-12-29 | A1 | Court hands crypto exchange's parent to liquidators; they say assets left its wallets without approval and the founder hasn't handed over the keys | BitMart, GBM Global Holding, Sheldon Xia, Kenneth Krys | 2026-07 → 2026-12-27 | new |
+| 2026-12-29-A1-2 | 2026-12-29 | A1 | 'Guaranteed' gold-buyback seller with S$1M Bentley left Singapore in 2013, returned and was arrested in 2023, convicted Dec 2026 | Lee Song Teck, The Gold Guarantee Pte Ltd | 2011–2013 → 2026-12-17 | new |
+| 2026-12-29-A2-1 | 2026-12-29 | A2 | Bootstrapped cold-email tool's founder refused VC, then cashed out a reported $55M in a $90M secondary and kept control | lemlist, Guillaume Moubeche, Noteus Partners, Expedition Growth Capital, Charles Tenot | 2018 → 2026-12-10 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -304,3 +307,6 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-28 | SEC v. Broad Street Capital Markets / SRN Advisors ($68M ETF costs) | hard to explain, no protagonist |
 | 2026-12-28 | Korean '300,000-follower' influencer, ₩500M, lavish after prison | Nov, small |
 | 2026-12-28 | GROWTH VERSE Tokyo IPO | M&A roll-up, no exceptional mechanism |
+| 2026-12-29 | The Bold Apps (Czech, $10M ARR, 3 people) | one tracker + one article; watch |
+| 2026-12-29 | Kedai Emas Sri Semantan Kelantan managers arrested (UPDATE check) | no charges, not significant |
+| 2026-12-29 | CoinEx wind-down | planned closure, no scandal |
