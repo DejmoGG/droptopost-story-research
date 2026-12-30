@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-29](business-research/reports/2026-12-29.md) (3 stories · A1: BitMart liquidators say assets left its wallets without approval and the founder hasn't handed over the keys; Singapore gold-buyback seller with a S$1M Bentley, back after 10 years abroad, convicted · A2: bootstrapped lemlist founder cashes out a reported $55M in a $90M secondary, keeps control · A3: none today)
-- **Report B — DropToPost audience:** [2026-12-29](droptopost-research/reports/2026-12-29.md) (**No pick today** · 1 candidate (7): Canberra restaurant's AI-edited ad swapped a real diner's face; still watching 村驴's malatang)
+- **Report A — Business & investment:** [2026-12-30](business-research/reports/2026-12-30.md) (3 stories · A1: investors told their money ran Shopify stores, FBI suspects fake sales, promoter found dead in a pool, NBA player in the money trail; Thai septic-truck border influencer arrested over ~490M baht through his charity · A2: none today · A3: Plaud's Kickstarter AI recorder sold $280M before its first big VC round)
+- **Report B — DropToPost audience:** [2026-12-30](droptopost-research/reports/2026-12-30.md) (**No pick today** · 3 candidates: Dalian waitress kneels before a serial dead-fly extortionist (8); Delaware wedding venue sues bride over 20M-view TikToks (7.5); Taipei restaurant posts CCTV against NT$930K Hermès claim (7))
 
 ## All reports
 - [Report A archive](business-research/reports/)
