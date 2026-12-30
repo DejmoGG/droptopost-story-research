@@ -272,3 +272,10 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W53 (29 Dec) | Chinese pattern (jrj / 36Kr / Sina / ifeng) (B) | 4 | 0 | 0 | |
 | 2026-W53 (29 Dec) | English pattern (AI backlash → ABC / Mediaweek; UK / US local) (B) | 3 | 1 | 0 | |
 | 2026-W53 (29 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W53 (30 Dec) | Chinese pattern (The Paper / gmw / HK01 / ifeng) (B) | 4 | 1 | 0 | |
+| 2026-W53 (30 Dec) | English pattern (review lawsuit → Law Commentary / CoastTV) (B) | 4 | 1 | 0 | |
+| 2026-W53 (30 Dec) | Taiwanese outlets (ETtoday / TVBS / CTWANT) (B) | 5 | 1 | 0 | |
+| 2026-W53 (30 Dec) | Japanese pattern (J-CAST / blogs) (B) | 3 | 0 | 0 | |
+| 2026-W53 (30 Dec) | Korean (Asiae / Nate) (B) | 3 | 0 | 0 | |
+| 2026-W53 (30 Dec) | Mothership (B) | 3 | 0 | 0 | |
+| 2026-W53 (30 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |

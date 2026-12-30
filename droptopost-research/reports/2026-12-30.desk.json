@@ -1,0 +1,92 @@
+{
+ "round": "30 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-30-B-1",
+   "sort": 2026123098,
+   "tier": "candidate",
+   "score": 8,
+   "freshness": "Recent (20–24 Dec 2026)",
+   "evidence": "High",
+   "headline": "A waitress got down on her knees and sobbed in front of a customer. He turned out to be the one who should have been worried.",
+   "what": "On 20 Dec a man eating at Tuhai Chongqing hot pot in Dalian said the food made him ill and demanded compensation, but refused hospital or an ID check. A female employee knelt in front of him, crying. The next evening the shop itself posted the CCTV and audio, saying it suspected a scam; opinion split between pity for the worker and anger at the shop.",
+   "twist": "Dalian Shahekou police said the man, Wang, 38, was criminally detained for extortion, linked to 10+ similar cases; he admitted claiming to find flies in restaurant food. Another hot-pot owner says he brought his own dead fly, was paid 500 yuan, and came back the next day with a cotton-swab tip. Staff say the kneeling was to stall him until police arrived.",
+   "why": "Someone kneeling and begging a customer looks like abuse, until you find out who he was.",
+   "result": "Suspect criminally detained (police). Shop's sales/reviews: unknown.",
+   "dates": "Event 20 Dec 2026 · shop posts CCTV 21 Dec · police statement 22–23 Dec · latest 24 Dec 2026",
+   "proof": [
+    {
+     "label": "The Paper (police statement)",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34771761"
+    },
+    {
+     "label": "Guangming",
+     "url": "https://m.gmw.cn/2026-12/23/content_1304597715.htm"
+    },
+    {
+     "label": "HK01",
+     "url": "https://www.hk01.com/大國小事/60426005/大連火鍋店女員工下跪反轉-碰瓷男自帶死蒼蠅敲詐多間餐廳遭刑拘"
+    },
+    {
+     "label": "ifeng (shop CCTV)",
+     "url": "https://news.ifeng.com/c/8z3tnRltcQo"
+    }
+   ],
+   "note": "Entertainment 8 · Narrative 8 · Business 8 · Evidence 8 · Freshness 9. Candidate, not a pick: ends in a detention, no business payoff reported. Don't say the kneeling was definitely staged (staff: acting; owner: she broke down). Use police's '10+ cases', not the unconfirmed '25 restaurants'."
+  },
+  {
+   "id": "2026-12-30-B-2",
+   "sort": 2026123097,
+   "tier": "candidate",
+   "score": 7.5,
+   "freshness": "This month (suit filed 16 Dec 2026)",
+   "evidence": "Medium",
+   "headline": "A bride called her wedding a horror story on TikTok. 20 million views later, the venue sued her for Christmas.",
+   "what": "Vanessa Postles married at Seed & Sapling in Frankford, Delaware, on 17 Oct. Her three-part TikTok accused the owners of breaking the contract, fat-shaming guests and pointing a camera toward a bathroom. The series reportedly reached 14–20M views across platforms.",
+   "twist": "The owners, Steve and Michelle Benton, answered with their own video and texts, a cease-and-desist (20 Nov) and a settlement offer (2 Dec); they say they offered $5,000 and she asked $12,000. She deleted the videos. On 16 Dec the venue sued the couple for defamation. Outcome pending.",
+   "why": "The most important day of her life, a camera aimed at the bathroom, and a lawsuit in time for Christmas.",
+   "result": "Lawsuit pending in Delaware Superior Court. Bookings/reviews: unknown.",
+   "dates": "Wedding 17 Oct 2026 · suit filed 16 Dec 2026 · latest 16 Dec 2026",
+   "proof": [
+    {
+     "label": "Law Commentary",
+     "url": "https://www.lawcommentary.com/articles/delaware-wedding-venue-defamation-lawsuit-viral-tiktok"
+    },
+    {
+     "label": "CoastTV",
+     "url": "https://www.coasttv.com/news/viral-wedding-venue-dispute-in-frankford-escalates-into-legal-battle/article_e6f5376f-dd9e-4628-81b9-3799f5f9de0e.html"
+    }
+   ],
+   "note": "Entertainment 8 · Narrative 7 · Business 9 · Evidence 7 · Freshness 8. Candidate: no ending yet. Allegations on both sides; never state the camera claim as fact."
+  },
+  {
+   "id": "2026-12-30-B-3",
+   "sort": 2026123096,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "Last 90 days (12 Oct 2026)",
+   "evidence": "High",
+   "headline": "A CEO said a waiter ruined her Hermès bag with red wine and asked for NT$930,000. At midnight, the restaurant posted the tapes.",
+   "what": "Businesswoman and influencer Annie Miao said red wine was dripped on her Hermès bag at a Fujin Tree group yakiniku restaurant in Taipei in May, and went public, denying she had demanded NT$930K.",
+   "twist": "On 12 Oct the restaurant group released CCTV and the call recording: no server entered the private room in the three minutes in question, no one at her table saw it happen, and on the recording she raised a NT$930K plan. Opinion flipped. The group hired lawyers; no settlement yet.",
+   "why": "A luxury bag, a missing minute of footage, and a restaurant that hit back.",
+   "result": "Claim NT$930K (disputed); paid: unknown. Pending.",
+   "dates": "Meal May 2026 · restaurant statement 12 Oct 2026 · latest Oct 2026",
+   "proof": [
+    {
+     "label": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261013/3253505.htm"
+    },
+    {
+     "label": "TVBS",
+     "url": "https://news.tvbs.com.tw/life/4035274"
+    },
+    {
+     "label": "Business Today",
+     "url": "https://www.businesstoday.com.tw/article/category/183030/post/202610130004/"
+    }
+   ],
+   "note": "Entertainment 7 · Narrative 7 · Business 7 · Evidence 8 · Freshness 5. Same shape as B-1; pair them or pick one. Don't say she staged it."
+  }
+ ]
+}

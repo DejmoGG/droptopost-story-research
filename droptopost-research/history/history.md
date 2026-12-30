@@ -108,6 +108,9 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-25-B-1 | 2026-12-25 | B | Bubble-tea chain shrinks to ~100 stores; a Daegu store's closing notice spreads on Instagram; #revive movement; closure reversed; same-store sales +100%, franchise inquiries ~7x | Amasvin (아마스빈), BK Company, Kyungpook National University north-gate store, KREAM | 2026-09 → 2026-12-23 | new |
 | 2026-12-26-B-1 | 2026-12-26 | B | Zhengzhou takeaway BBQ shop (¥600K, half borrowed) killed by ~1,000 paid one-star reviews; police say a rival paid ~¥5,000 via piecework groups; 2 detained; Meituan delists rival | 霹雳火 Pili Huo (Zhengzhou), Mr Song, Meituan | 2026-06 → 2026-12-23 | new |
 | 2026-12-29-B-1 | 2026-12-29 | B | Restaurant's AI-edited ad swaps a real diner's face for an AI-generated Asian woman; diner recognises it; 'visual variety', AI staff photos; deleted, apology | Kinn Thai Canberra, Keep Canberra Human | ~2026-12-20 | new |
+| 2026-12-30-B-1 | 2026-12-30 | B | Hot-pot waitress kneels and sobs before a customer; shop posts CCTV; police: serial food-complaint extortionist, 10+ cases, brought his own dead flies | 土嗨重庆老火锅 (Tuhai, Dalian), Wang (38), Shahekou police | 2026-12-20 | new |
+| 2026-12-30-B-2 | 2026-12-30 | B | Bride's 'wedding venue horror story' TikToks (14–20M views); venue answers with receipts, then sues couple for defamation | Seed & Sapling (Frankford, Delaware), Vanessa Postles, Dave Postles, Steve Benton, Michelle Benton | 2026-10-17 → 2026-12-16 | new |
+| 2026-12-30-B-3 | 2026-12-30 | B | Influencer-CEO says wine ruined her Hermès bag, NT$930K; restaurant posts CCTV + call recording at midnight; opinion flips | 富錦樹 Fujin Tree, 苗安妮 Annie Miao, Hermès | 2026-05 → 2026-10-12 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -198,3 +201,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-29 | Tucheng McDonald's: manager comps customer who threw tea at worker | customer-rage clip, giant brand, no payoff (6.5); watch |
 | 2026-12-29 | 三五而栗 (Changsha) hires over-35s, viral, loses ¥1M, closes | no content turn after first viral moment (6.5) |
 | 2026-12-29 | Koyasan shōjin-ryōri padel-player apology re-flame | business a bystander |
+| 2026-12-30 | Hongdae ramen shop 'No speak Korean', Japanese-only orders | rude-shop backlash, needs context, no outcome (6.5); watch |
+| 2026-12-30 | Hoshino Coffee cleared half-eaten pancakes; apology burns more | chain, apology-backlash formula (6) |
+| 2026-12-30 | まちがった。〜人生〜 Kyoto onigiri owner vs critics | rude-reply formula (6) |
+| 2026-12-30 | 虎噗食多 Taipei mochi-contest post, Google 'permanently closed' | unclear ending (6) |
