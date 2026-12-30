@@ -170,6 +170,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-29-A1-1 | 2026-12-29 | A1 | Court hands crypto exchange's parent to liquidators; they say assets left its wallets without approval and the founder hasn't handed over the keys | BitMart, GBM Global Holding, Sheldon Xia, Kenneth Krys | 2026-07 → 2026-12-27 | new |
 | 2026-12-29-A1-2 | 2026-12-29 | A1 | 'Guaranteed' gold-buyback seller with S$1M Bentley left Singapore in 2013, returned and was arrested in 2023, convicted Dec 2026 | Lee Song Teck, The Gold Guarantee Pte Ltd | 2011–2013 → 2026-12-17 | new |
 | 2026-12-29-A2-1 | 2026-12-29 | A2 | Bootstrapped cold-email tool's founder refused VC, then cashed out a reported $55M in a $90M secondary and kept control | lemlist, Guillaume Moubeche, Noteus Partners, Expedition Growth Capital, Charles Tenot | 2018 → 2026-12-10 | new |
+| 2026-12-30-A1-1 | 2026-12-30 | A1 | Investors told their money ran Shopify stores; FBI suspects fake sales data; 24-year-old promoter found dead in a pool; NBA player in the money trail | Mohamed Coulibaly, Terance Mann, Jalen Carter, Nakobe Dean, FBI Philadelphia | 2026-07-31 → 2026-12-29 | new |
+| 2026-12-30-A1-2 | 2026-12-30 | A1 | Septic-truck border influencer (9M followers) arrested; ~490M baht through his charity, 46M frozen; claw-machine business | Gun Jompalang, Guntouch Pongpaiboonwet, Gun Jompalang Chuay Su Foundation, DSI | 2026-12-24 | new |
+| 2026-12-30-A3-1 | 2026-12-30 | A3 | Kickstarter AI recorder sold $280M in 2025 before its first big VC round; $73M Series A at $1B+; hardware + subscription | Plaud, Nathan Xu, Vertex Ventures, Carbide Ventures | 2023 → 2026-12-21 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -310,3 +313,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-29 | The Bold Apps (Czech, $10M ARR, 3 people) | one tracker + one article; watch |
 | 2026-12-29 | Kedai Emas Sri Semantan Kelantan managers arrested (UPDATE check) | no charges, not significant |
 | 2026-12-29 | CoinEx wind-down | planned closure, no scandal |
+| 2026-12-30 | FRich Quest (Japan, ¥20bn from 3,300 young investors) | 2023 arrests, no new development |
+| 2026-12-30 | Formicidae / Daniel Canubas (Rockville, 18 months) | too small |
+| 2026-12-30 | Gushwork ($100K → $10M ARR claim) | one tracker only |
+| 2026-12-30 | Helados La Azteca (CNBC Make It, $2.4M) | ordinary |
