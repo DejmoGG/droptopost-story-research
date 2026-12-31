@@ -1,0 +1,42 @@
+{
+ "round": "31 Dec 2026",
+ "stories": [
+  {
+   "id": "2026-12-31-B-1",
+   "sort": 2026123198,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "This month (15–17 Dec 2026)",
+   "evidence": "Medium",
+   "headline": "A 67-year-old filmed her own restaurant ads. People said they looked like a horror film. So she breakdanced.",
+   "what": "The owner of Daldong handmade galbi, a small pork-rib restaurant in Ulsan, South Korea, shoots her own grainy, oddly lit Instagram promo clips. Commenters said they looked like something from the dark web and nicknamed the place 'Dark Web Galbi'. She answered every joke comment seriously, which made the meme bigger.",
+   "twist": "Around 15–16 Dec she posted a clip of herself spinning on the floor with her legs hooked through a chair, captioned roughly 'thinking of quitting the galbi shop to see if I have another talent'. By 17 Dec it had 10.55M views and 300K+ likes (Newsis); commenters argued over whether it was AI. Effect on the restaurant: unknown.",
+   "why": "A 67-year-old doing a chair breakdance to sell ribs, after the internet called her ads horror films.",
+   "result": "Views 10.55M, likes 300K+ (Newsis, 17 Dec, reported). Followers 14,000+ (reported hearsay). Sales/visitors: unknown.",
+   "dates": "Meme ~Nov–early Dec 2026 · breakdance clip ~15–16 Dec · latest 17 Dec 2026",
+   "proof": [
+    {
+     "label": "News1",
+     "url": "https://www.news1.kr/society/general-society/6392292"
+    },
+    {
+     "label": "Nate / Newsis",
+     "url": "https://news.nate.com/view/20261216n34028"
+    },
+    {
+     "label": "Wikitree (horror-film ads)",
+     "url": "https://www.wikitree.co.kr/articles/1181849"
+    },
+    {
+     "label": "Financial News",
+     "url": "https://www.fnnews.com/news/202612171730424933"
+    },
+    {
+     "label": "YouTube report (third-party)",
+     "url": "https://www.youtube.com/watch?v=aZ5pSfxGxsw"
+    }
+   ],
+   "note": "Entertainment 7 · Narrative 6 · Business 8 · Evidence 7 · Freshness 9. Candidate, not a pick: no business payoff reported yet (no queue, sales or visitor figure). Confirm the owner's gender before scripting (reports differ). Don't claim the videos brought customers."
+  }
+ ]
+}

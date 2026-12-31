@@ -111,6 +111,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-30-B-1 | 2026-12-30 | B | Hot-pot waitress kneels and sobs before a customer; shop posts CCTV; police: serial food-complaint extortionist, 10+ cases, brought his own dead flies | 土嗨重庆老火锅 (Tuhai, Dalian), Wang (38), Shahekou police | 2026-12-20 | new |
 | 2026-12-30-B-2 | 2026-12-30 | B | Bride's 'wedding venue horror story' TikToks (14–20M views); venue answers with receipts, then sues couple for defamation | Seed & Sapling (Frankford, Delaware), Vanessa Postles, Dave Postles, Steve Benton, Michelle Benton | 2026-10-17 → 2026-12-16 | new |
 | 2026-12-30-B-3 | 2026-12-30 | B | Influencer-CEO says wine ruined her Hermès bag, NT$930K; restaurant posts CCTV + call recording at midnight; opinion flips | 富錦樹 Fujin Tree, 苗安妮 Annie Miao, Hermès | 2026-05 → 2026-10-12 | new |
+| 2026-12-31-B-1 | 2026-12-31 | B | 67-year-old owner's DIY ads called horror films ('Dark Web Galbi'); chair-breakdance clip 10.55M views; payoff unknown | 달동수제갈비 (Daldong handmade galbi, Ulsan), Dark Web Galbi | ~2026-11 → 2026-12-17 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |

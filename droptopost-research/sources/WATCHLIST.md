@@ -279,3 +279,10 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W53 (30 Dec) | Korean (Asiae / Nate) (B) | 3 | 0 | 0 | |
 | 2026-W53 (30 Dec) | Mothership (B) | 3 | 0 | 0 | |
 | 2026-W53 (30 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W53 (31 Dec) | Korean pattern (News1 / Newsis / Wikitree / Nate) (B) | 3 | 1 | 0 | |
+| 2026-W53 (31 Dec) | Mothership (B) | 5 | 0 | 0 | |
+| 2026-W53 (31 Dec) | Dexerto (B) | 1 | 0 | 0 | |
+| 2026-W53 (31 Dec) | Japanese pattern (ねとらぼ / Hokkaido Shimbun / J-CAST) (B) | 4 | 0 | 0 | |
+| 2026-W53 (31 Dec) | Chinese pattern (36Kr / yzwb / gmw) (B) | 4 | 0 | 0 | |
+| 2026-W53 (31 Dec) | English pattern (Yahoo / Fast Company / WBTV / Retail Gazette) (B) | 5 | 0 | 0 | |
+| 2026-W53 (31 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
