@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-30](business-research/reports/2026-12-30.md) (3 stories · A1: investors told their money ran Shopify stores, FBI suspects fake sales, promoter found dead in a pool, NBA player in the money trail; Thai septic-truck border influencer arrested over ~490M baht through his charity · A2: none today · A3: Plaud's Kickstarter AI recorder sold $280M before its first big VC round)
-- **Report B — DropToPost audience:** [2026-12-30](droptopost-research/reports/2026-12-30.md) (**No pick today** · 3 candidates: Dalian waitress kneels before a serial dead-fly extortionist (8); Delaware wedding venue sues bride over 20M-view TikToks (7.5); Taipei restaurant posts CCTV against NT$930K Hermès claim (7))
+- **Report A — Business & investment:** [2026-12-31](business-research/reports/2026-12-31.md) (1 story · A1: car-finance claims funder raised £300M+ from investors, had £254,734 in the bank at administration; FRC now probing its auditor · A2: none today · A3: none today)
+- **Report B — DropToPost audience:** [2026-12-31](droptopost-research/reports/2026-12-31.md) (**No pick today** · 1 candidate: 67-year-old Ulsan galbi owner's 'horror film' DIY ads become a meme, then her chair-breakdance clip passes 10M views (7))
 
 ## All reports
 - [Report A archive](business-research/reports/)
