@@ -173,6 +173,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-30-A1-1 | 2026-12-30 | A1 | Investors told their money ran Shopify stores; FBI suspects fake sales data; 24-year-old promoter found dead in a pool; NBA player in the money trail | Mohamed Coulibaly, Terance Mann, Jalen Carter, Nakobe Dean, FBI Philadelphia | 2026-07-31 → 2026-12-29 | new |
 | 2026-12-30-A1-2 | 2026-12-30 | A1 | Septic-truck border influencer (9M followers) arrested; ~490M baht through his charity, 46M frozen; claw-machine business | Gun Jompalang, Guntouch Pongpaiboonwet, Gun Jompalang Chuay Su Foundation, DSI | 2026-12-24 | new |
 | 2026-12-30-A3-1 | 2026-12-30 | A3 | Kickstarter AI recorder sold $280M in 2025 before its first big VC round; $73M Series A at $1B+; hardware + subscription | Plaud, Nathan Xu, Vertex Ventures, Carbide Ventures | 2023 → 2026-12-21 | new |
+| 2026-12-31-A1-1 | 2026-12-31 | A1 | Car-finance claims funder raised £300M+ in loan notes; owes £298M, had £254,734 at administration; £37M+ to director-linked firms; FRC probes auditor | Woodville Consultants, Peter Legge, Ann Marie Bell, Kroll, Xeinadin Audit, Integrity Protect | 2026-07-16 → 2026-12-10 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -317,3 +318,7 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-30 | Formicidae / Daniel Canubas (Rockville, 18 months) | too small |
 | 2026-12-30 | Gushwork ($100K → $10M ARR claim) | one tracker only |
 | 2026-12-30 | Helados La Azteca (CNBC Make It, $2.4M) | ordinary |
+| 2026-12-31 | SRN Advisors / Broad Street Capital (SEC, $68M) | technical, no twist |
+| 2026-12-31 | Eden Community 'Shinsoria' (Japan, ~¥3.6bn, 7 arrested) | single wire story, thin |
+| 2026-12-31 | Reed's / Fugazi short report | small, routine |
+| 2026-12-31 | Raphe mPhibr (India defence-drone unicorn) | funding story, no mechanism |
