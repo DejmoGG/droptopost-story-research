@@ -112,6 +112,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-30-B-2 | 2026-12-30 | B | Bride's 'wedding venue horror story' TikToks (14–20M views); venue answers with receipts, then sues couple for defamation | Seed & Sapling (Frankford, Delaware), Vanessa Postles, Dave Postles, Steve Benton, Michelle Benton | 2026-10-17 → 2026-12-16 | new |
 | 2026-12-30-B-3 | 2026-12-30 | B | Influencer-CEO says wine ruined her Hermès bag, NT$930K; restaurant posts CCTV + call recording at midnight; opinion flips | 富錦樹 Fujin Tree, 苗安妮 Annie Miao, Hermès | 2026-05 → 2026-10-12 | new |
 | 2026-12-31-B-1 | 2026-12-31 | B | 67-year-old owner's DIY ads called horror films ('Dark Web Galbi'); chair-breakdance clip 10.55M views; payoff unknown | 달동수제갈비 (Daldong handmade galbi, Ulsan), Dark Web Galbi | ~2026-11 → 2026-12-17 | new |
+| 2027-01-01-B-1 | 2027-01-01 | B | Hawker arrives at his stall in a borrowed Rolls-Royce on TikTok; says car is linked to S$3bn money-laundering case; sales S$600 → S$1,200/day | Seven Claypot, Muhammad Ezam Abdul Gani, Upper Boon Keng Market | 2026-09-15 → 10-07 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -206,3 +207,9 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-30 | Hoshino Coffee cleared half-eaten pancakes; apology burns more | chain, apology-backlash formula (6) |
 | 2026-12-30 | まちがった。〜人生〜 Kyoto onigiri owner vs critics | rude-reply formula (6) |
 | 2026-12-30 | 虎噗食多 Taipei mochi-contest post, Google 'permanently closed' | unclear ending (6) |
+| 2027-01-01 | Micun Bibimbap employee '罚站' in 4°C (Huzhou) | chain HR controversy (5.5) |
+| 2027-01-01 | Gunsan café owner 'social evil' insult, HQ apology | rude-owner formula (5.5) |
+| 2027-01-01 | Pura Vida Coffee Bar refuses 'mid' creator | already rejected, review → support formula |
+| 2027-01-01 | Lotteria Taiwan last store closes, queues | nostalgia closure, no turn (5) |
+| 2027-01-01 | Down-jacket 'freeloader' return video | Dec 2025, a year old (6) |
+| 2027-01-01 | Taylor Sam's / Brown Furniture owner TikToks | 2025, outside window |

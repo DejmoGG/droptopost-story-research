@@ -1,0 +1,30 @@
+{
+ "round": "1 Jan 2027",
+ "stories": [
+  {
+   "id": "2027-01-01-B-1",
+   "sort": 2027010198,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "Last 90 days (TikTok ~15 Sep, interview 7 Oct 2026)",
+   "evidence": "Medium",
+   "headline": "A hawker pulled up to his food stall in a Rolls-Royce. The car wasn't his. He says it's tied to a S$3 billion money-laundering case.",
+   "what": "Muhammad Ezam Abdul Gani, 52, helped his aunt relaunch Seven Claypot, a claypot assam-pedas stall at Upper Boon Keng Market & Food Centre in Singapore, on 15 Aug 2026. Takings were about S$600 a day. Around 15 Sep he posted a TikTok of himself arriving at the hawker centre in a Rolls-Royce Phantom, and viewers assumed he owned it.",
+   "twist": "He then told Mothership the car was borrowed from his former boss for the video, and said that Rolls-Royce is linked to Singapore's S$3bn money-laundering case (his own claim, not confirmed). Daily sales rose to over S$1,200, and customers came from across the island.",
+   "why": "A hawker in a Rolls-Royce, and the car may have a criminal past.",
+   "result": "Daily sales about S$600 to over S$1,200 (owner's figures, reported via VnExpress). Views: unknown.",
+   "dates": "Stall relaunched 15 Aug 2026 · TikTok ~15 Sep · latest 7 Oct 2026",
+   "proof": [
+    {
+     "label": "Mothership",
+     "url": "https://mothership.sg/2026/10/claypot-hawker-rolls-royce-money-laundering-case/"
+    },
+    {
+     "label": "VnExpress International",
+     "url": "https://e.vnexpress.net/news/travel/food-recipes/rolls-royce-stunt-helps-singapore-hawker-double-daily-sales-5129066.html"
+    }
+   ],
+   "note": "Entertainment 7 · Narrative 6 · Business 8 · Evidence 6 · Freshness 6. Candidate, not a pick: the money-laundering link is his claim only, the outlets disagree on who lent the car, and the original TikTok wasn't found. Never say the car belongs to a suspect; write 'he says it is linked'."
+  }
+ ]
+}
