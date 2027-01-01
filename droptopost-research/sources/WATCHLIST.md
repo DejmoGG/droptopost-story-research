@@ -286,10 +286,10 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W53 (31 Dec) | Chinese pattern (36Kr / yzwb / gmw) (B) | 4 | 0 | 0 | |
 | 2026-W53 (31 Dec) | English pattern (Yahoo / Fast Company / WBTV / Retail Gazette) (B) | 5 | 0 | 0 | |
 | 2026-W53 (31 Dec) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
-| 2027-W53 (1 Jan) | Mothership (B) | 3 | 0 | 0 | |
-| 2027-W53 (1 Jan) | VnExpress International (B) | 1 | 1 | 0 | |
-| 2027-W53 (1 Jan) | Chinese outlets (极目 / The Paper / yzwb / TVBS) (B) | 5 | 0 | 0 | |
-| 2027-W53 (1 Jan) | Japanese (J-CAST) (B) | 4 | 0 | 0 | |
-| 2027-W53 (1 Jan) | Korean pattern (Newsis / News1) (B) | 2 | 0 | 0 | |
-| 2027-W53 (1 Jan) | English pattern (Dexerto / Inc / Daily Dot / Patch / KCUR) (B) | 7 | 0 | 0 | |
-| 2027-W53 (1 Jan) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2026-W53 (1 Jan) | Mothership (B) | 3 | 0 | 0 | |
+| 2026-W53 (1 Jan) | VnExpress International (B) | 1 | 1 | 0 | |
+| 2026-W53 (1 Jan) | Chinese outlets (极目 / The Paper / yzwb / TVBS) (B) | 5 | 0 | 0 | |
+| 2026-W53 (1 Jan) | Japanese (J-CAST) (B) | 4 | 0 | 0 | |
+| 2026-W53 (1 Jan) | Korean pattern (Newsis / News1) (B) | 2 | 0 | 0 | |
+| 2026-W53 (1 Jan) | English pattern (Dexerto / Inc / Daily Dot / Patch / KCUR) (B) | 7 | 0 | 0 | |
+| 2026-W53 (1 Jan) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |

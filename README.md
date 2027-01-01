@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2026-12-31](business-research/reports/2026-12-31.md) (1 story · A1: car-finance claims funder raised £300M+ from investors, had £254,734 in the bank at administration; FRC now probing its auditor · A2: none today · A3: none today)
-- **Report B — DropToPost audience:** [2026-12-31](droptopost-research/reports/2026-12-31.md) (**No pick today** · 1 candidate: 67-year-old Ulsan galbi owner's 'horror film' DIY ads become a meme, then her chair-breakdance clip passes 10M views (7))
+- **Report A — Business & investment:** [2027-01-01](business-research/reports/2027-01-01.md) (3 stories · A1: pub boss invented six identities and faked cancer to stall his trial, 10 yrs 9 months; UPDATE: Character.AI sold for $24.7M over a $40M Justin Sun-backed bid · A2: none today · A3: Samyang's Buldak, the YouTube-challenge ramen with 83.5% of sales abroad and a ~25% margin)
+- **Report B — DropToPost audience:** [2027-01-01](droptopost-research/reports/2027-01-01.md) (**No pick today** · 1 candidate: Singapore hawker's borrowed-Rolls-Royce TikTok doubles his stall's takings; he says the car is linked to the S$3bn money-laundering case (7))
 
 ## All reports
 - [Report A archive](business-research/reports/)
