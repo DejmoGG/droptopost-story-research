@@ -174,6 +174,9 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-30-A1-2 | 2026-12-30 | A1 | Septic-truck border influencer (9M followers) arrested; ~490M baht through his charity, 46M frozen; claw-machine business | Gun Jompalang, Guntouch Pongpaiboonwet, Gun Jompalang Chuay Su Foundation, DSI | 2026-12-24 | new |
 | 2026-12-30-A3-1 | 2026-12-30 | A3 | Kickstarter AI recorder sold $280M in 2025 before its first big VC round; $73M Series A at $1B+; hardware + subscription | Plaud, Nathan Xu, Vertex Ventures, Carbide Ventures | 2023 → 2026-12-21 | new |
 | 2026-12-31-A1-1 | 2026-12-31 | A1 | Car-finance claims funder raised £300M+ in loan notes; owes £298M, had £254,734 at administration; £37M+ to director-linked firms; FRC probes auditor | Woodville Consultants, Peter Legge, Ann Marie Bell, Kroll, Xeinadin Audit, Integrity Protect | 2026-07-16 → 2026-12-10 | new |
+| 2027-01-01-A1-1 | 2027-01-01 | A1 | Pub boss invented six identities (incl. a 'cousin'), ran ~50 pubs via four failed companies, faked cancer; 10 yrs 9 months | Terence Kelly, Jonathan Hunt (fake identity), Insolvency Service | 2012–2019 → 2026-12-11 | new |
+| 2027-01-01-A1-2 | 2027-01-01 | A1 | UPDATE of 2026-12-14-A1-1: Character.AI sold for $24.7M over Justin Sun-backed $40M bid; adults opt in, minors' data excluded | Character.AI, Smirks and Pangs, Octave, Blackrand, Justin Sun, Brendan Shannon | 2026-12-16 → 12-22 | new |
+| 2027-01-01-A3-1 | 2027-01-01 | A3 | YouTube 'fire noodle challenge' ramen: 83.5% of sales abroad, 24.8% operating margin, worth more than twice-as-big rival | Samyang Foods, Buldak, Nongshim | 2012 → 2026-11 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -322,3 +325,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2026-12-31 | Eden Community 'Shinsoria' (Japan, ~¥3.6bn, 7 arrested) | single wire story, thin |
 | 2026-12-31 | Reed's / Fugazi short report | small, routine |
 | 2026-12-31 | Raphe mPhibr (India defence-drone unicorn) | funding story, no mechanism |
+| 2027-01-01 | Michael Coffey (posed as his son, Sheffield, 18 months) | small sums |
+| 2027-01-01 | Ninaniya Estates / Prateik Rao (ED, ₹165 crore) | generic developer fraud |
+| 2027-01-01 | Brasil Bitcoin hot-wallet hack ($6.7M) | industry news, no protagonist |
+| 2027-01-01 | Bamboo creditors' meeting (UPDATE check) | no findings reported |
+| 2027-01-01 | CVA Innovation / XTX HK debuts | chip IPOs, no mechanism |
