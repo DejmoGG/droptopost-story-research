@@ -7,8 +7,8 @@ Rate every new DropToPost story on your phone, no GitHub needed: **https://claud
 New stories appear there around 07:40 each morning: a scheduled task in the Claude app on the PC copies `reports/YYYY-MM-DD.desk.json` onto the Desk. If the PC is off, it catches up when the app next opens.
 
 ## Latest
-- **Report A — Business & investment:** [2027-01-01](business-research/reports/2027-01-01.md) (3 stories · A1: pub boss invented six identities and faked cancer to stall his trial, 10 yrs 9 months; UPDATE: Character.AI sold for $24.7M over a $40M Justin Sun-backed bid · A2: none today · A3: Samyang's Buldak, the YouTube-challenge ramen with 83.5% of sales abroad and a ~25% margin)
-- **Report B — DropToPost audience:** [2027-01-01](droptopost-research/reports/2027-01-01.md) (**No pick today** · 1 candidate: Singapore hawker's borrowed-Rolls-Royce TikTok doubles his stall's takings; he says the car is linked to the S$3bn money-laundering case (7))
+- **Report A — Business & investment:** [2027-01-02](business-research/reports/2027-01-02.md) (2 stories · A1: livestream 'top tipper' gave ¥30K in gifts, then allegedly took ¥1.22M from the streamer; £70M pension money into Costa Rican trees, directors jailed · A2: none today · A3: none today)
+- **Report B — DropToPost audience:** [2027-01-02](droptopost-research/reports/2027-01-02.md) (**No pick today** · 2 candidates: €11,333 letters for one Instagram reel's 'Sunny Bossa' track from Instagram's own library (7.5); Kyoto restaurant's no-show video accused of being staged (7))
 
 ## All reports
 - [Report A archive](business-research/reports/)
