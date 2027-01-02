@@ -113,6 +113,8 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2026-12-30-B-3 | 2026-12-30 | B | Influencer-CEO says wine ruined her Hermès bag, NT$930K; restaurant posts CCTV + call recording at midnight; opinion flips | 富錦樹 Fujin Tree, 苗安妮 Annie Miao, Hermès | 2026-05 → 2026-10-12 | new |
 | 2026-12-31-B-1 | 2026-12-31 | B | 67-year-old owner's DIY ads called horror films ('Dark Web Galbi'); chair-breakdance clip 10.55M views; payoff unknown | 달동수제갈비 (Daldong handmade galbi, Ulsan), Dark Web Galbi | ~2026-11 → 2026-12-17 | new |
 | 2027-01-01-B-1 | 2027-01-01 | B | Hawker arrives at his stall in a borrowed Rolls-Royce on TikTok; says car is linked to S$3bn money-laundering case; sales S$600 → S$1,200/day | Seven Claypot, Muhammad Ezam Abdul Gani, Upper Boon Keng Market | 2026-09-15 → 10-07 | new |
+| 2027-01-02-B-1 | 2027-01-02 | B | Candle maker's reel (1,204 views) and Vienna restaurant get ~€11,333 letters over 'Sunny Bossa', a track from Instagram's own library | Vienero, Vienna candle maker, Stefanie Zuckerstätter, Lohmeier.Partners, Sunny Bossa, Wirtschaftskammer Wien | 2026-09 → late 2026 | new |
+| 2027-01-02-B-2 | 2027-01-02 | B | Kyoto kaiseki restaurant's video on six no-show Taiwanese guests (¥170K); lawyer's doubts, 'staged' claims; chat screenshots | Kyōryōri Hamatoku (京料理 濱登久), Lu Chiu-yuan (呂秋遠) | 2026-12-19 → 22 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -213,3 +215,7 @@ Every story ever shown in Report B. **Status** is yours to edit: `new` → `appr
 | 2027-01-01 | Lotteria Taiwan last store closes, queues | nostalgia closure, no turn (5) |
 | 2027-01-01 | Down-jacket 'freeloader' return video | Dec 2025, a year old (6) |
 | 2027-01-01 | Taylor Sam's / Brown Furniture owner TikToks | 2025, outside window |
+| 2027-01-02 | Engaru station soba okami quits on X | Dec 2025, a year old (6) |
+| 2027-01-02 | Kwai Chung yarn shop, owner's cancer, sales doubled | feel-good (5) |
+| 2027-01-02 | Seamen's Okinawa 'no gift exchange' sign | joke, no consequence (5) |
+| 2027-01-02 | Just Love Coffee Café 'are you legal?' comment | weak source, review-bomb formula (5.5) |

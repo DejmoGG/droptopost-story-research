@@ -293,3 +293,11 @@ One row per run. Count where each story was **first found**, not where it was ve
 | 2026-W53 (1 Jan) | Korean pattern (Newsis / News1) (B) | 2 | 0 | 0 | |
 | 2026-W53 (1 Jan) | English pattern (Dexerto / Inc / Daily Dot / Patch / KCUR) (B) | 7 | 0 | 0 | |
 | 2026-W53 (1 Jan) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |
+| 2027-W53 (2 Jan) | German/Austrian pattern (derStandard / SN / echo24) (B) | 2 | 1 | 0 | |
+| 2027-W53 (2 Jan) | Taiwan outlets (ETtoday / LTN / SETN / Mirror) (B) | 2 | 1 | 0 | |
+| 2027-W53 (2 Jan) | HK outlets (HK01 / Sing Tao) (B) | 2 | 0 | 0 | |
+| 2027-W53 (2 Jan) | Japanese pattern (Hokkaido Shimbun / J-CAST / hashout) (B) | 4 | 0 | 0 | |
+| 2027-W53 (2 Jan) | Chinese pattern (gmw / chinaventure) (B) | 3 | 0 | 0 | |
+| 2027-W53 (2 Jan) | Korean pattern (Wikitree / Nocut) (B) | 2 | 0 | 0 | |
+| 2027-W53 (2 Jan) | English pattern (Dexerto / Nerd Stash / Fast Company / Bored Panda / Mothership) (B) | 7 | 0 | 0 | |
+| 2027-W53 (2 Jan) | Channel A feeds (Reddit/Trends RSS) | 0 (unreachable) | 0 | 0 | |

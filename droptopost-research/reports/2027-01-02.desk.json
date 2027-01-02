@@ -1,0 +1,71 @@
+{
+ "round": "2 Jan 2027",
+ "stories": [
+  {
+   "id": "2027-01-02-B-1",
+   "sort": 2027010298,
+   "tier": "candidate",
+   "score": 7.5,
+   "freshness": "Last 90 days (letters Sep–Oct 2026, still arriving late 2026)",
+   "evidence": "Medium",
+   "headline": "One Instagram reel. 1,204 views. 20 likes. The bill: €11,333.",
+   "what": "A small candle maker in Vienna and the Vienna restaurant Vienero each posted a reel with the instrumental 'Sunny Bossa'. Both then received a lawyer's warning letter demanding more than €11,000 (€11,333.66). The candle maker's reel had 1,204 views and 20 likes. A Salzburg florist got a similar demand of about €11,000–12,000.",
+   "twist": "Vienero says the song was picked from the music library inside Instagram's own business account. The Vienna Chamber of Commerce has handled the case since October and derStandard reports the wave isn't ebbing. No lawsuit has been served, no court has ruled, and the demands still stand.",
+   "why": "You post a 15-second video with a song the app gave you, and a stranger bills you the price of a car.",
+   "result": "Demands of about €11,000–12,000 per business (reported via derStandard and SN). Whether anyone paid: unknown. Number of businesses hit: unknown.",
+   "dates": "Letters Sep–Oct 2026 · Chamber involved from Oct 2026 · latest late 2026",
+   "proof": [
+    {
+     "label": "derStandard",
+     "url": "https://www.derstandard.at/story/3000000354856/sunny-bossa-abmahnwelle-ebbt-nicht-ab-wirtschaftskammer-wien-kr"
+    },
+    {
+     "label": "Salzburger Nachrichten",
+     "url": "https://www.sn.at/683620"
+    },
+    {
+     "label": "weekend.at",
+     "url": "https://www.weekend.at/bundesland/salzburg/instagram-musik-floristin-strafe"
+    },
+    {
+     "label": "anwalt.de",
+     "url": "https://www.anwalt.de/rechtstipps/oktober-2026-abmahnung-sunny-bossa-auf-instagram-lohmeier-partners-fordert-5-202-61-eur-das-sollten-sie-wissen-287061.html"
+    }
+   ],
+   "note": "Entertainment 7 · Narrative 7 · Business 10 · Evidence 7 · Freshness 7. Candidate, not a pick: no payoff yet (no court ruling, no settlement) and the original reels weren't found. Don't call the letters a scam; write 'the businesses say' and 'no court has ruled'."
+  },
+  {
+   "id": "2027-01-02-B-2",
+   "sort": 2027010297,
+   "tier": "candidate",
+   "score": 7,
+   "freshness": "This month (19–22 Dec 2026)",
+   "evidence": "Medium",
+   "headline": "A Kyoto restaurant posted a video about the guests who never came. Then people said the restaurant made it up.",
+   "what": "The proprietress of Kyōryōri Hamatoku, a century-old kaiseki restaurant in Kyoto, posted a video on Xiaohongshu and Bilibili: six Taiwanese guests booked a private room with geiko and maiko for lunch on 19 December, then cancelled at 3 a.m. and went silent. She said the restaurant absorbed almost ¥170,000.",
+   "twist": "A Taiwanese lawyer listed five doubts: the restaurant's own terms require full card payment up front. Netizens called the video staged. She then posted the WeChat chat logs and said she took no deposit because Japanese business runs on trust. No outcome yet.",
+   "why": "A restaurant accuses its guests online, and the internet turns the question back on the restaurant.",
+   "result": "Claimed loss about ¥170,000 (restaurant's figure). Business effect: unknown.",
+   "dates": "Booking 19 Dec 2026 · video ~20 Dec · screenshots 22 Dec 2026",
+   "proof": [
+    {
+     "label": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261222/3292900.htm"
+    },
+    {
+     "label": "Liberty Times",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5680186"
+    },
+    {
+     "label": "Mirror Media",
+     "url": "https://www.mirrormedia.mg/story/20261222edi077"
+    },
+    {
+     "label": "Sing Tao",
+     "url": "https://www.stheadline.com/travel/3651228/"
+    }
+   ],
+   "note": "Entertainment 7 · Narrative 7 · Business 7 · Evidence 7 · Freshness 9. Candidate, not a pick: no payoff and the original video wasn't reached. The guests' identity and the staging claim are both unproven; write 'the restaurant says'."
+  }
+ ]
+}
