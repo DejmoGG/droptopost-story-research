@@ -177,6 +177,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2027-01-01-A1-1 | 2027-01-01 | A1 | Pub boss invented six identities (incl. a 'cousin'), ran ~50 pubs via four failed companies, faked cancer; 10 yrs 9 months | Terence Kelly, Jonathan Hunt (fake identity), Insolvency Service | 2012–2019 → 2026-12-11 | new |
 | 2027-01-01-A1-2 | 2027-01-01 | A1 | UPDATE of 2026-12-14-A1-1: Character.AI sold for $24.7M over Justin Sun-backed $40M bid; adults opt in, minors' data excluded | Character.AI, Smirks and Pangs, Octave, Blackrand, Justin Sun, Brendan Shannon | 2026-12-16 → 12-22 | new |
 | 2027-01-01-A3-1 | 2027-01-01 | A3 | YouTube 'fire noodle challenge' ramen: 83.5% of sales abroad, 24.8% operating margin, worth more than twice-as-big rival | Samyang Foods, Buldak, Nongshim | 2012 → 2026-11 | new |
+| 2027-01-02-A1-1 | 2027-01-02 | A1 | Livestream 'top tipper' gave ~¥30K in gifts, then allegedly took ¥1.22M for fake construction projects; loan group reportedly his own alt accounts | Momo (沫沫), Luo (罗某, '偏爱'), Shanghai Hongkou police | 2026-02 → 2026-12-22 | new |
+| 2027-01-02-A1-2 | 2027-01-02 | A1 | £70M pension money into Costa Rican trees, no money for upkeep; directors took ~£14M (supercars, yacht); jailed 15 yrs combined | Ethical Forestry, Matthew Pickard, Stephen Greenaway, Paul Laver, Serious Fraud Office | 2026-01 pleas → 2026-09-03 | new |
 
 ## Checked but not used
 | Date | Story | Why skipped |
@@ -330,3 +332,8 @@ The 2026-11-03 report used old labels: card **A1–A10 = A1-1…A1-10**, **B1–
 | 2027-01-01 | Brasil Bitcoin hot-wallet hack ($6.7M) | industry news, no protagonist |
 | 2027-01-01 | Bamboo creditors' meeting (UPDATE check) | no findings reported |
 | 2027-01-01 | CVA Innovation / XTX HK debuts | chip IPOs, no mechanism |
+| 2027-01-02 | 港湾尊享 HK family-office bond (~HK$800M, 143 reports) | one outlet, no protagonist yet |
+| 2027-01-02 | MCL Capital / Adeniyi Ajoloko (SEC LR-26730) | routine small fund fraud |
+| 2027-01-02 | Austal USA ex-executives diversion/dismissal | no new twist |
+| 2027-01-02 | Bloom Nutrition growth (~$600M projected) | results only, widely covered |
+| 2027-01-02 | hello.app / Álvaro Pintado | 2025, thin sourcing |
